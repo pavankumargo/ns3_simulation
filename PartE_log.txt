@@ -1,0 +1,2051 @@
+Starting Part E: dual-path rerouting study (5 routers)...
+At time 1.01365s R1 sent 512 bytes
+At time 1.02582s R5 received 512 bytes from 10.2.1.1
+At time 1.02731s R1 sent 512 bytes
+At time 1.03947s R5 received 512 bytes from 10.2.1.1
+At time 1.04096s R1 sent 512 bytes
+At time 1.05313s R5 received 512 bytes from 10.2.1.1
+At time 1.05461s R1 sent 512 bytes
+At time 1.06678s R5 received 512 bytes from 10.2.1.1
+At time 1.06827s R1 sent 512 bytes
+At time 1.08043s R5 received 512 bytes from 10.2.1.1
+At time 1.08192s R1 sent 512 bytes
+At time 1.09409s R5 received 512 bytes from 10.2.1.1
+At time 1.09557s R1 sent 512 bytes
+At time 1.10774s R5 received 512 bytes from 10.2.1.1
+At time 1.10923s R1 sent 512 bytes
+At time 1.12139s R5 received 512 bytes from 10.2.1.1
+At time 1.12288s R1 sent 512 bytes
+At time 1.13505s R5 received 512 bytes from 10.2.1.1
+At time 1.13653s R1 sent 512 bytes
+At time 1.1487s R5 received 512 bytes from 10.2.1.1
+At time 1.15019s R1 sent 512 bytes
+At time 1.16235s R5 received 512 bytes from 10.2.1.1
+At time 1.16384s R1 sent 512 bytes
+At time 1.17601s R5 received 512 bytes from 10.2.1.1
+At time 1.17749s R1 sent 512 bytes
+At time 1.18966s R5 received 512 bytes from 10.2.1.1
+At time 1.19115s R1 sent 512 bytes
+At time 1.20331s R5 received 512 bytes from 10.2.1.1
+At time 1.2048s R1 sent 512 bytes
+At time 1.21697s R5 received 512 bytes from 10.2.1.1
+At time 1.21845s R1 sent 512 bytes
+At time 1.23062s R5 received 512 bytes from 10.2.1.1
+At time 1.23211s R1 sent 512 bytes
+At time 1.24427s R5 received 512 bytes from 10.2.1.1
+At time 1.24576s R1 sent 512 bytes
+At time 1.25793s R5 received 512 bytes from 10.2.1.1
+At time 1.25941s R1 sent 512 bytes
+At time 1.27158s R5 received 512 bytes from 10.2.1.1
+At time 1.27307s R1 sent 512 bytes
+At time 1.28523s R5 received 512 bytes from 10.2.1.1
+At time 1.28672s R1 sent 512 bytes
+At time 1.29889s R5 received 512 bytes from 10.2.1.1
+At time 1.30037s R1 sent 512 bytes
+At time 1.31254s R5 received 512 bytes from 10.2.1.1
+At time 1.31403s R1 sent 512 bytes
+At time 1.32619s R5 received 512 bytes from 10.2.1.1
+At time 1.32768s R1 sent 512 bytes
+At time 1.33985s R5 received 512 bytes from 10.2.1.1
+At time 1.34133s R1 sent 512 bytes
+At time 1.3535s R5 received 512 bytes from 10.2.1.1
+At time 1.35499s R1 sent 512 bytes
+At time 1.36715s R5 received 512 bytes from 10.2.1.1
+At time 1.36864s R1 sent 512 bytes
+At time 1.38081s R5 received 512 bytes from 10.2.1.1
+At time 1.38229s R1 sent 512 bytes
+At time 1.39446s R5 received 512 bytes from 10.2.1.1
+At time 1.39595s R1 sent 512 bytes
+At time 1.40811s R5 received 512 bytes from 10.2.1.1
+At time 1.4096s R1 sent 512 bytes
+At time 1.42177s R5 received 512 bytes from 10.2.1.1
+At time 1.42325s R1 sent 512 bytes
+At time 1.43542s R5 received 512 bytes from 10.2.1.1
+At time 1.43691s R1 sent 512 bytes
+At time 1.44907s R5 received 512 bytes from 10.2.1.1
+At time 1.45056s R1 sent 512 bytes
+At time 1.46273s R5 received 512 bytes from 10.2.1.1
+At time 1.46421s R1 sent 512 bytes
+At time 1.47638s R5 received 512 bytes from 10.2.1.1
+At time 1.47787s R1 sent 512 bytes
+At time 1.49003s R5 received 512 bytes from 10.2.1.1
+At time 1.49152s R1 sent 512 bytes
+At time 1.50369s R5 received 512 bytes from 10.2.1.1
+At time 1.50517s R1 sent 512 bytes
+At time 1.51734s R5 received 512 bytes from 10.2.1.1
+At time 1.51883s R1 sent 512 bytes
+At time 1.53099s R5 received 512 bytes from 10.2.1.1
+At time 1.53248s R1 sent 512 bytes
+At time 1.54465s R5 received 512 bytes from 10.2.1.1
+At time 1.54613s R1 sent 512 bytes
+At time 1.5583s R5 received 512 bytes from 10.2.1.1
+At time 1.55979s R1 sent 512 bytes
+At time 1.57195s R5 received 512 bytes from 10.2.1.1
+At time 1.57344s R1 sent 512 bytes
+At time 1.58561s R5 received 512 bytes from 10.2.1.1
+At time 1.58709s R1 sent 512 bytes
+At time 1.59926s R5 received 512 bytes from 10.2.1.1
+At time 1.60075s R1 sent 512 bytes
+At time 1.61291s R5 received 512 bytes from 10.2.1.1
+At time 1.6144s R1 sent 512 bytes
+At time 1.62657s R5 received 512 bytes from 10.2.1.1
+At time 1.62805s R1 sent 512 bytes
+At time 1.64022s R5 received 512 bytes from 10.2.1.1
+At time 1.64171s R1 sent 512 bytes
+At time 1.65387s R5 received 512 bytes from 10.2.1.1
+At time 1.65536s R1 sent 512 bytes
+At time 1.66753s R5 received 512 bytes from 10.2.1.1
+At time 1.66901s R1 sent 512 bytes
+At time 1.68118s R5 received 512 bytes from 10.2.1.1
+At time 1.68267s R1 sent 512 bytes
+At time 1.69483s R5 received 512 bytes from 10.2.1.1
+At time 1.69632s R1 sent 512 bytes
+At time 1.70849s R5 received 512 bytes from 10.2.1.1
+At time 1.70997s R1 sent 512 bytes
+At time 1.72214s R5 received 512 bytes from 10.2.1.1
+At time 1.72363s R1 sent 512 bytes
+At time 1.73579s R5 received 512 bytes from 10.2.1.1
+At time 1.73728s R1 sent 512 bytes
+At time 1.74945s R5 received 512 bytes from 10.2.1.1
+At time 1.75093s R1 sent 512 bytes
+At time 1.7631s R5 received 512 bytes from 10.2.1.1
+At time 1.76459s R1 sent 512 bytes
+At time 1.77675s R5 received 512 bytes from 10.2.1.1
+At time 1.77824s R1 sent 512 bytes
+At time 1.79041s R5 received 512 bytes from 10.2.1.1
+At time 1.79189s R1 sent 512 bytes
+At time 1.80406s R5 received 512 bytes from 10.2.1.1
+At time 1.80555s R1 sent 512 bytes
+At time 1.81771s R5 received 512 bytes from 10.2.1.1
+At time 1.8192s R1 sent 512 bytes
+At time 1.83137s R5 received 512 bytes from 10.2.1.1
+At time 1.83285s R1 sent 512 bytes
+At time 1.84502s R5 received 512 bytes from 10.2.1.1
+At time 1.84651s R1 sent 512 bytes
+At time 1.85867s R5 received 512 bytes from 10.2.1.1
+At time 1.86016s R1 sent 512 bytes
+At time 1.87233s R5 received 512 bytes from 10.2.1.1
+At time 1.87381s R1 sent 512 bytes
+At time 1.88598s R5 received 512 bytes from 10.2.1.1
+At time 1.88747s R1 sent 512 bytes
+At time 1.89963s R5 received 512 bytes from 10.2.1.1
+At time 1.90112s R1 sent 512 bytes
+At time 1.91329s R5 received 512 bytes from 10.2.1.1
+At time 1.91477s R1 sent 512 bytes
+At time 1.92694s R5 received 512 bytes from 10.2.1.1
+At time 1.92843s R1 sent 512 bytes
+At time 1.94059s R5 received 512 bytes from 10.2.1.1
+At time 1.94208s R1 sent 512 bytes
+At time 1.95425s R5 received 512 bytes from 10.2.1.1
+At time 1.95573s R1 sent 512 bytes
+At time 1.9679s R5 received 512 bytes from 10.2.1.1
+At time 1.96939s R1 sent 512 bytes
+At time 1.98155s R5 received 512 bytes from 10.2.1.1
+At time 1.98304s R1 sent 512 bytes
+At time 1.99521s R5 received 512 bytes from 10.2.1.1
+At time 1.99669s R1 sent 512 bytes
+At time 2.00886s R5 received 512 bytes from 10.2.1.1
+At time 2.01035s R1 sent 512 bytes
+At time 2.02251s R5 received 512 bytes from 10.2.1.1
+At time 2.024s R1 sent 512 bytes
+At time 2.03617s R5 received 512 bytes from 10.2.1.1
+At time 2.03765s R1 sent 512 bytes
+At time 2.04982s R5 received 512 bytes from 10.2.1.1
+At time 2.05131s R1 sent 512 bytes
+At time 2.06347s R5 received 512 bytes from 10.2.1.1
+At time 2.06496s R1 sent 512 bytes
+At time 2.07713s R5 received 512 bytes from 10.2.1.1
+At time 2.07861s R1 sent 512 bytes
+At time 2.09078s R5 received 512 bytes from 10.2.1.1
+At time 2.09227s R1 sent 512 bytes
+At time 2.10443s R5 received 512 bytes from 10.2.1.1
+At time 2.10592s R1 sent 512 bytes
+At time 2.11809s R5 received 512 bytes from 10.2.1.1
+At time 2.11957s R1 sent 512 bytes
+At time 2.13174s R5 received 512 bytes from 10.2.1.1
+At time 2.13323s R1 sent 512 bytes
+At time 2.14539s R5 received 512 bytes from 10.2.1.1
+At time 2.14688s R1 sent 512 bytes
+At time 2.15905s R5 received 512 bytes from 10.2.1.1
+At time 2.16053s R1 sent 512 bytes
+At time 2.1727s R5 received 512 bytes from 10.2.1.1
+At time 2.17419s R1 sent 512 bytes
+At time 2.18635s R5 received 512 bytes from 10.2.1.1
+At time 2.18784s R1 sent 512 bytes
+At time 2.20001s R5 received 512 bytes from 10.2.1.1
+At time 2.20149s R1 sent 512 bytes
+At time 2.21366s R5 received 512 bytes from 10.2.1.1
+At time 2.21515s R1 sent 512 bytes
+At time 2.22731s R5 received 512 bytes from 10.2.1.1
+At time 2.2288s R1 sent 512 bytes
+At time 2.24097s R5 received 512 bytes from 10.2.1.1
+At time 2.24245s R1 sent 512 bytes
+At time 2.25462s R5 received 512 bytes from 10.2.1.1
+At time 2.25611s R1 sent 512 bytes
+At time 2.26827s R5 received 512 bytes from 10.2.1.1
+At time 2.26976s R1 sent 512 bytes
+At time 2.28193s R5 received 512 bytes from 10.2.1.1
+At time 2.28341s R1 sent 512 bytes
+At time 2.29558s R5 received 512 bytes from 10.2.1.1
+At time 2.29707s R1 sent 512 bytes
+At time 2.30923s R5 received 512 bytes from 10.2.1.1
+At time 2.31072s R1 sent 512 bytes
+At time 2.32289s R5 received 512 bytes from 10.2.1.1
+At time 2.32437s R1 sent 512 bytes
+At time 2.33654s R5 received 512 bytes from 10.2.1.1
+At time 2.33803s R1 sent 512 bytes
+At time 2.35019s R5 received 512 bytes from 10.2.1.1
+At time 2.35168s R1 sent 512 bytes
+At time 2.36385s R5 received 512 bytes from 10.2.1.1
+At time 2.36533s R1 sent 512 bytes
+At time 2.3775s R5 received 512 bytes from 10.2.1.1
+At time 2.37899s R1 sent 512 bytes
+At time 2.39115s R5 received 512 bytes from 10.2.1.1
+At time 2.39264s R1 sent 512 bytes
+At time 2.40481s R5 received 512 bytes from 10.2.1.1
+At time 2.40629s R1 sent 512 bytes
+At time 2.41846s R5 received 512 bytes from 10.2.1.1
+At time 2.41995s R1 sent 512 bytes
+At time 2.43211s R5 received 512 bytes from 10.2.1.1
+At time 2.4336s R1 sent 512 bytes
+At time 2.44577s R5 received 512 bytes from 10.2.1.1
+At time 2.44725s R1 sent 512 bytes
+At time 2.45942s R5 received 512 bytes from 10.2.1.1
+At time 2.46091s R1 sent 512 bytes
+At time 2.47307s R5 received 512 bytes from 10.2.1.1
+At time 2.47456s R1 sent 512 bytes
+At time 2.48673s R5 received 512 bytes from 10.2.1.1
+At time 2.48821s R1 sent 512 bytes
+At time 2.50038s R5 received 512 bytes from 10.2.1.1
+At time 2.50187s R1 sent 512 bytes
+At time 2.51403s R5 received 512 bytes from 10.2.1.1
+At time 2.51552s R1 sent 512 bytes
+At time 2.52769s R5 received 512 bytes from 10.2.1.1
+At time 2.52917s R1 sent 512 bytes
+At time 2.54134s R5 received 512 bytes from 10.2.1.1
+At time 2.54283s R1 sent 512 bytes
+At time 2.55499s R5 received 512 bytes from 10.2.1.1
+At time 2.55648s R1 sent 512 bytes
+At time 2.56865s R5 received 512 bytes from 10.2.1.1
+At time 2.57013s R1 sent 512 bytes
+At time 2.5823s R5 received 512 bytes from 10.2.1.1
+At time 2.58379s R1 sent 512 bytes
+At time 2.59595s R5 received 512 bytes from 10.2.1.1
+At time 2.59744s R1 sent 512 bytes
+At time 2.60961s R5 received 512 bytes from 10.2.1.1
+At time 2.61109s R1 sent 512 bytes
+At time 2.62326s R5 received 512 bytes from 10.2.1.1
+At time 2.62475s R1 sent 512 bytes
+At time 2.63691s R5 received 512 bytes from 10.2.1.1
+At time 2.6384s R1 sent 512 bytes
+At time 2.65057s R5 received 512 bytes from 10.2.1.1
+At time 2.65205s R1 sent 512 bytes
+At time 2.66422s R5 received 512 bytes from 10.2.1.1
+At time 2.66571s R1 sent 512 bytes
+At time 2.67787s R5 received 512 bytes from 10.2.1.1
+At time 2.67936s R1 sent 512 bytes
+At time 2.69153s R5 received 512 bytes from 10.2.1.1
+At time 2.69301s R1 sent 512 bytes
+At time 2.70518s R5 received 512 bytes from 10.2.1.1
+At time 2.70667s R1 sent 512 bytes
+At time 2.71883s R5 received 512 bytes from 10.2.1.1
+At time 2.72032s R1 sent 512 bytes
+At time 2.73249s R5 received 512 bytes from 10.2.1.1
+At time 2.73397s R1 sent 512 bytes
+At time 2.74614s R5 received 512 bytes from 10.2.1.1
+At time 2.74763s R1 sent 512 bytes
+At time 2.75979s R5 received 512 bytes from 10.2.1.1
+At time 2.76128s R1 sent 512 bytes
+At time 2.77345s R5 received 512 bytes from 10.2.1.1
+At time 2.77493s R1 sent 512 bytes
+At time 2.7871s R5 received 512 bytes from 10.2.1.1
+At time 2.78859s R1 sent 512 bytes
+At time 2.80075s R5 received 512 bytes from 10.2.1.1
+At time 2.80224s R1 sent 512 bytes
+At time 2.81441s R5 received 512 bytes from 10.2.1.1
+At time 2.81589s R1 sent 512 bytes
+At time 2.82806s R5 received 512 bytes from 10.2.1.1
+At time 2.82955s R1 sent 512 bytes
+At time 2.84171s R5 received 512 bytes from 10.2.1.1
+At time 2.8432s R1 sent 512 bytes
+At time 2.85537s R5 received 512 bytes from 10.2.1.1
+At time 2.85685s R1 sent 512 bytes
+At time 2.86902s R5 received 512 bytes from 10.2.1.1
+At time 2.87051s R1 sent 512 bytes
+At time 2.88267s R5 received 512 bytes from 10.2.1.1
+At time 2.88416s R1 sent 512 bytes
+At time 2.89633s R5 received 512 bytes from 10.2.1.1
+At time 2.89781s R1 sent 512 bytes
+At time 2.90998s R5 received 512 bytes from 10.2.1.1
+At time 2.91147s R1 sent 512 bytes
+At time 2.92363s R5 received 512 bytes from 10.2.1.1
+At time 2.92512s R1 sent 512 bytes
+At time 2.93729s R5 received 512 bytes from 10.2.1.1
+At time 2.93877s R1 sent 512 bytes
+At time 2.95094s R5 received 512 bytes from 10.2.1.1
+At time 2.95243s R1 sent 512 bytes
+At time 2.96459s R5 received 512 bytes from 10.2.1.1
+At time 2.96608s R1 sent 512 bytes
+At time 2.97825s R5 received 512 bytes from 10.2.1.1
+At time 2.97973s R1 sent 512 bytes
+At time 2.9919s R5 received 512 bytes from 10.2.1.1
+At time 2.99339s R1 sent 512 bytes
+At time 3.00555s R5 received 512 bytes from 10.2.1.1
+At time 3.00704s R1 sent 512 bytes
+At time 3.01921s R5 received 512 bytes from 10.2.1.1
+At time 3.02069s R1 sent 512 bytes
+At time 3.03286s R5 received 512 bytes from 10.2.1.1
+At time 3.03435s R1 sent 512 bytes
+At time 3.04651s R5 received 512 bytes from 10.2.1.1
+At time 3.048s R1 sent 512 bytes
+At time 3.06017s R5 received 512 bytes from 10.2.1.1
+At time 3.06165s R1 sent 512 bytes
+At time 3.07382s R5 received 512 bytes from 10.2.1.1
+At time 3.07531s R1 sent 512 bytes
+At time 3.08747s R5 received 512 bytes from 10.2.1.1
+At time 3.08896s R1 sent 512 bytes
+At time 3.10113s R5 received 512 bytes from 10.2.1.1
+At time 3.10261s R1 sent 512 bytes
+At time 3.11478s R5 received 512 bytes from 10.2.1.1
+At time 3.11627s R1 sent 512 bytes
+At time 3.12843s R5 received 512 bytes from 10.2.1.1
+At time 3.12992s R1 sent 512 bytes
+At time 3.14209s R5 received 512 bytes from 10.2.1.1
+At time 3.14357s R1 sent 512 bytes
+At time 3.15574s R5 received 512 bytes from 10.2.1.1
+At time 3.15723s R1 sent 512 bytes
+At time 3.16939s R5 received 512 bytes from 10.2.1.1
+At time 3.17088s R1 sent 512 bytes
+At time 3.18305s R5 received 512 bytes from 10.2.1.1
+At time 3.18453s R1 sent 512 bytes
+At time 3.1967s R5 received 512 bytes from 10.2.1.1
+At time 3.19819s R1 sent 512 bytes
+At time 3.21035s R5 received 512 bytes from 10.2.1.1
+At time 3.21184s R1 sent 512 bytes
+At time 3.22401s R5 received 512 bytes from 10.2.1.1
+At time 3.22549s R1 sent 512 bytes
+At time 3.23766s R5 received 512 bytes from 10.2.1.1
+At time 3.23915s R1 sent 512 bytes
+At time 3.25131s R5 received 512 bytes from 10.2.1.1
+At time 3.2528s R1 sent 512 bytes
+At time 3.26497s R5 received 512 bytes from 10.2.1.1
+At time 3.26645s R1 sent 512 bytes
+At time 3.27862s R5 received 512 bytes from 10.2.1.1
+At time 3.28011s R1 sent 512 bytes
+At time 3.29227s R5 received 512 bytes from 10.2.1.1
+At time 3.29376s R1 sent 512 bytes
+At time 3.30593s R5 received 512 bytes from 10.2.1.1
+At time 3.30741s R1 sent 512 bytes
+At time 3.31958s R5 received 512 bytes from 10.2.1.1
+At time 3.32107s R1 sent 512 bytes
+At time 3.33323s R5 received 512 bytes from 10.2.1.1
+At time 3.33472s R1 sent 512 bytes
+At time 3.34689s R5 received 512 bytes from 10.2.1.1
+At time 3.34837s R1 sent 512 bytes
+At time 3.36054s R5 received 512 bytes from 10.2.1.1
+At time 3.36203s R1 sent 512 bytes
+At time 3.37419s R5 received 512 bytes from 10.2.1.1
+At time 3.37568s R1 sent 512 bytes
+At time 3.38785s R5 received 512 bytes from 10.2.1.1
+At time 3.38933s R1 sent 512 bytes
+At time 3.4015s R5 received 512 bytes from 10.2.1.1
+At time 3.40299s R1 sent 512 bytes
+At time 3.41515s R5 received 512 bytes from 10.2.1.1
+At time 3.41664s R1 sent 512 bytes
+At time 3.42881s R5 received 512 bytes from 10.2.1.1
+At time 3.43029s R1 sent 512 bytes
+At time 3.44246s R5 received 512 bytes from 10.2.1.1
+At time 3.44395s R1 sent 512 bytes
+At time 3.45611s R5 received 512 bytes from 10.2.1.1
+At time 3.4576s R1 sent 512 bytes
+At time 3.46977s R5 received 512 bytes from 10.2.1.1
+At time 3.47125s R1 sent 512 bytes
+At time 3.48342s R5 received 512 bytes from 10.2.1.1
+At time 3.48491s R1 sent 512 bytes
+At time 3.49707s R5 received 512 bytes from 10.2.1.1
+At time 3.49856s R1 sent 512 bytes
+At time 3.51073s R5 received 512 bytes from 10.2.1.1
+At time 3.51221s R1 sent 512 bytes
+At time 3.52438s R5 received 512 bytes from 10.2.1.1
+At time 3.52587s R1 sent 512 bytes
+At time 3.53803s R5 received 512 bytes from 10.2.1.1
+At time 3.53952s R1 sent 512 bytes
+At time 3.55169s R5 received 512 bytes from 10.2.1.1
+At time 3.55317s R1 sent 512 bytes
+At time 3.56534s R5 received 512 bytes from 10.2.1.1
+At time 3.56683s R1 sent 512 bytes
+At time 3.57899s R5 received 512 bytes from 10.2.1.1
+At time 3.58048s R1 sent 512 bytes
+At time 3.59265s R5 received 512 bytes from 10.2.1.1
+At time 3.59413s R1 sent 512 bytes
+At time 3.6063s R5 received 512 bytes from 10.2.1.1
+At time 3.60779s R1 sent 512 bytes
+At time 3.61995s R5 received 512 bytes from 10.2.1.1
+At time 3.62144s R1 sent 512 bytes
+At time 3.63361s R5 received 512 bytes from 10.2.1.1
+At time 3.63509s R1 sent 512 bytes
+At time 3.64726s R5 received 512 bytes from 10.2.1.1
+At time 3.64875s R1 sent 512 bytes
+At time 3.66091s R5 received 512 bytes from 10.2.1.1
+At time 3.6624s R1 sent 512 bytes
+At time 3.67457s R5 received 512 bytes from 10.2.1.1
+At time 3.67605s R1 sent 512 bytes
+At time 3.68822s R5 received 512 bytes from 10.2.1.1
+At time 3.68971s R1 sent 512 bytes
+At time 3.70187s R5 received 512 bytes from 10.2.1.1
+At time 3.70336s R1 sent 512 bytes
+At time 3.71553s R5 received 512 bytes from 10.2.1.1
+At time 3.71701s R1 sent 512 bytes
+At time 3.72918s R5 received 512 bytes from 10.2.1.1
+At time 3.73067s R1 sent 512 bytes
+At time 3.74283s R5 received 512 bytes from 10.2.1.1
+At time 3.74432s R1 sent 512 bytes
+At time 3.75649s R5 received 512 bytes from 10.2.1.1
+At time 3.75797s R1 sent 512 bytes
+At time 3.77014s R5 received 512 bytes from 10.2.1.1
+At time 3.77163s R1 sent 512 bytes
+At time 3.78379s R5 received 512 bytes from 10.2.1.1
+At time 3.78528s R1 sent 512 bytes
+At time 3.79745s R5 received 512 bytes from 10.2.1.1
+At time 3.79893s R1 sent 512 bytes
+At time 3.8111s R5 received 512 bytes from 10.2.1.1
+At time 3.81259s R1 sent 512 bytes
+At time 3.82475s R5 received 512 bytes from 10.2.1.1
+At time 3.82624s R1 sent 512 bytes
+At time 3.83841s R5 received 512 bytes from 10.2.1.1
+At time 3.83989s R1 sent 512 bytes
+At time 3.85206s R5 received 512 bytes from 10.2.1.1
+At time 3.85355s R1 sent 512 bytes
+At time 3.86571s R5 received 512 bytes from 10.2.1.1
+At time 3.8672s R1 sent 512 bytes
+At time 3.87937s R5 received 512 bytes from 10.2.1.1
+At time 3.88085s R1 sent 512 bytes
+At time 3.89302s R5 received 512 bytes from 10.2.1.1
+At time 3.89451s R1 sent 512 bytes
+At time 3.90667s R5 received 512 bytes from 10.2.1.1
+At time 3.90816s R1 sent 512 bytes
+At time 3.92033s R5 received 512 bytes from 10.2.1.1
+At time 3.92181s R1 sent 512 bytes
+At time 3.93398s R5 received 512 bytes from 10.2.1.1
+At time 3.93547s R1 sent 512 bytes
+At time 3.94763s R5 received 512 bytes from 10.2.1.1
+At time 3.94912s R1 sent 512 bytes
+At time 3.96129s R5 received 512 bytes from 10.2.1.1
+At time 3.96277s R1 sent 512 bytes
+At time 3.97494s R5 received 512 bytes from 10.2.1.1
+At time 3.97643s R1 sent 512 bytes
+At time 3.98859s R5 received 512 bytes from 10.2.1.1
+At time 3.99008s R1 sent 512 bytes
+At time 4.00225s R5 received 512 bytes from 10.2.1.1
+At time 4.00373s R1 sent 512 bytes
+At time 4.0159s R5 received 512 bytes from 10.2.1.1
+At time 4.01739s R1 sent 512 bytes
+At time 4.02955s R5 received 512 bytes from 10.2.1.1
+At time 4.03104s R1 sent 512 bytes
+At time 4.04321s R5 received 512 bytes from 10.2.1.1
+At time 4.04469s R1 sent 512 bytes
+At time 4.05686s R5 received 512 bytes from 10.2.1.1
+At time 4.05835s R1 sent 512 bytes
+At time 4.07051s R5 received 512 bytes from 10.2.1.1
+At time 4.072s R1 sent 512 bytes
+At time 4.08417s R5 received 512 bytes from 10.2.1.1
+At time 4.08565s R1 sent 512 bytes
+At time 4.09782s R5 received 512 bytes from 10.2.1.1
+At time 4.09931s R1 sent 512 bytes
+At time 4.11147s R5 received 512 bytes from 10.2.1.1
+At time 4.11296s R1 sent 512 bytes
+At time 4.12513s R5 received 512 bytes from 10.2.1.1
+At time 4.12661s R1 sent 512 bytes
+At time 4.13878s R5 received 512 bytes from 10.2.1.1
+At time 4.14027s R1 sent 512 bytes
+At time 4.15243s R5 received 512 bytes from 10.2.1.1
+At time 4.15392s R1 sent 512 bytes
+At time 4.16609s R5 received 512 bytes from 10.2.1.1
+At time 4.16757s R1 sent 512 bytes
+At time 4.17974s R5 received 512 bytes from 10.2.1.1
+At time 4.18123s R1 sent 512 bytes
+At time 4.19339s R5 received 512 bytes from 10.2.1.1
+At time 4.19488s R1 sent 512 bytes
+At time 4.20705s R5 received 512 bytes from 10.2.1.1
+At time 4.20853s R1 sent 512 bytes
+At time 4.2207s R5 received 512 bytes from 10.2.1.1
+At time 4.22219s R1 sent 512 bytes
+At time 4.23435s R5 received 512 bytes from 10.2.1.1
+At time 4.23584s R1 sent 512 bytes
+At time 4.24801s R5 received 512 bytes from 10.2.1.1
+At time 4.24949s R1 sent 512 bytes
+At time 4.26166s R5 received 512 bytes from 10.2.1.1
+At time 4.26315s R1 sent 512 bytes
+At time 4.27531s R5 received 512 bytes from 10.2.1.1
+At time 4.2768s R1 sent 512 bytes
+At time 4.28897s R5 received 512 bytes from 10.2.1.1
+At time 4.29045s R1 sent 512 bytes
+At time 4.30262s R5 received 512 bytes from 10.2.1.1
+At time 4.30411s R1 sent 512 bytes
+At time 4.31627s R5 received 512 bytes from 10.2.1.1
+At time 4.31776s R1 sent 512 bytes
+At time 4.32993s R5 received 512 bytes from 10.2.1.1
+At time 4.33141s R1 sent 512 bytes
+At time 4.34358s R5 received 512 bytes from 10.2.1.1
+At time 4.34507s R1 sent 512 bytes
+At time 4.35723s R5 received 512 bytes from 10.2.1.1
+At time 4.35872s R1 sent 512 bytes
+At time 4.37089s R5 received 512 bytes from 10.2.1.1
+At time 4.37237s R1 sent 512 bytes
+At time 4.38454s R5 received 512 bytes from 10.2.1.1
+At time 4.38603s R1 sent 512 bytes
+At time 4.39819s R5 received 512 bytes from 10.2.1.1
+At time 4.39968s R1 sent 512 bytes
+At time 4.41185s R5 received 512 bytes from 10.2.1.1
+At time 4.41333s R1 sent 512 bytes
+At time 4.4255s R5 received 512 bytes from 10.2.1.1
+At time 4.42699s R1 sent 512 bytes
+At time 4.43915s R5 received 512 bytes from 10.2.1.1
+At time 4.44064s R1 sent 512 bytes
+At time 4.45281s R5 received 512 bytes from 10.2.1.1
+At time 4.45429s R1 sent 512 bytes
+At time 4.46646s R5 received 512 bytes from 10.2.1.1
+At time 4.46795s R1 sent 512 bytes
+At time 4.48011s R5 received 512 bytes from 10.2.1.1
+At time 4.4816s R1 sent 512 bytes
+At time 4.49377s R5 received 512 bytes from 10.2.1.1
+At time 4.49525s R1 sent 512 bytes
+At time 4.50742s R5 received 512 bytes from 10.2.1.1
+At time 4.50891s R1 sent 512 bytes
+At time 4.52107s R5 received 512 bytes from 10.2.1.1
+At time 4.52256s R1 sent 512 bytes
+At time 4.53473s R5 received 512 bytes from 10.2.1.1
+At time 4.53621s R1 sent 512 bytes
+At time 4.54838s R5 received 512 bytes from 10.2.1.1
+At time 4.54987s R1 sent 512 bytes
+At time 4.56203s R5 received 512 bytes from 10.2.1.1
+At time 4.56352s R1 sent 512 bytes
+At time 4.57569s R5 received 512 bytes from 10.2.1.1
+At time 4.57717s R1 sent 512 bytes
+At time 4.58934s R5 received 512 bytes from 10.2.1.1
+At time 4.59083s R1 sent 512 bytes
+At time 4.60299s R5 received 512 bytes from 10.2.1.1
+At time 4.60448s R1 sent 512 bytes
+At time 4.61665s R5 received 512 bytes from 10.2.1.1
+At time 4.61813s R1 sent 512 bytes
+At time 4.6303s R5 received 512 bytes from 10.2.1.1
+At time 4.63179s R1 sent 512 bytes
+At time 4.64395s R5 received 512 bytes from 10.2.1.1
+At time 4.64544s R1 sent 512 bytes
+At time 4.65761s R5 received 512 bytes from 10.2.1.1
+At time 4.65909s R1 sent 512 bytes
+At time 4.67126s R5 received 512 bytes from 10.2.1.1
+At time 4.67275s R1 sent 512 bytes
+At time 4.68491s R5 received 512 bytes from 10.2.1.1
+At time 4.6864s R1 sent 512 bytes
+At time 4.69857s R5 received 512 bytes from 10.2.1.1
+At time 4.70005s R1 sent 512 bytes
+At time 4.71222s R5 received 512 bytes from 10.2.1.1
+At time 4.71371s R1 sent 512 bytes
+At time 4.72587s R5 received 512 bytes from 10.2.1.1
+At time 4.72736s R1 sent 512 bytes
+At time 4.73953s R5 received 512 bytes from 10.2.1.1
+At time 4.74101s R1 sent 512 bytes
+At time 4.75318s R5 received 512 bytes from 10.2.1.1
+At time 4.75467s R1 sent 512 bytes
+At time 4.76683s R5 received 512 bytes from 10.2.1.1
+At time 4.76832s R1 sent 512 bytes
+At time 4.78049s R5 received 512 bytes from 10.2.1.1
+At time 4.78197s R1 sent 512 bytes
+At time 4.79414s R5 received 512 bytes from 10.2.1.1
+At time 4.79563s R1 sent 512 bytes
+At time 4.80779s R5 received 512 bytes from 10.2.1.1
+At time 4.80928s R1 sent 512 bytes
+At time 4.82145s R5 received 512 bytes from 10.2.1.1
+At time 4.82293s R1 sent 512 bytes
+At time 4.8351s R5 received 512 bytes from 10.2.1.1
+At time 4.83659s R1 sent 512 bytes
+At time 4.84875s R5 received 512 bytes from 10.2.1.1
+At time 4.85024s R1 sent 512 bytes
+At time 4.86241s R5 received 512 bytes from 10.2.1.1
+At time 4.86389s R1 sent 512 bytes
+At time 4.87606s R5 received 512 bytes from 10.2.1.1
+At time 4.87755s R1 sent 512 bytes
+At time 4.88971s R5 received 512 bytes from 10.2.1.1
+At time 4.8912s R1 sent 512 bytes
+At time 4.90337s R5 received 512 bytes from 10.2.1.1
+At time 4.90485s R1 sent 512 bytes
+At time 4.91702s R5 received 512 bytes from 10.2.1.1
+At time 4.91851s R1 sent 512 bytes
+At time 4.93067s R5 received 512 bytes from 10.2.1.1
+At time 4.93216s R1 sent 512 bytes
+At time 4.94433s R5 received 512 bytes from 10.2.1.1
+At time 4.94581s R1 sent 512 bytes
+At time 4.95798s R5 received 512 bytes from 10.2.1.1
+At time 4.95947s R1 sent 512 bytes
+At time 4.97163s R5 received 512 bytes from 10.2.1.1
+At time 4.97312s R1 sent 512 bytes
+At time 4.98529s R5 received 512 bytes from 10.2.1.1
+At time 4.98677s R1 sent 512 bytes
+At time 4.99894s R5 received 512 bytes from 10.2.1.1
+At time 5.00043s R1 sent 512 bytes
+At time 5.01259s R5 received 512 bytes from 10.2.1.1
+At time 5.01408s R1 sent 512 bytes
+At time 5.02625s R5 received 512 bytes from 10.2.1.1
+At time 5.02773s R1 sent 512 bytes
+At time 5.0399s R5 received 512 bytes from 10.2.1.1
+At time 5.04139s R1 sent 512 bytes
+At time 5.05355s R5 received 512 bytes from 10.2.1.1
+At time 5.05504s R1 sent 512 bytes
+At time 5.06721s R5 received 512 bytes from 10.2.1.1
+At time 5.06869s R1 sent 512 bytes
+At time 5.08086s R5 received 512 bytes from 10.2.1.1
+At time 5.08235s R1 sent 512 bytes
+At time 5.09451s R5 received 512 bytes from 10.2.1.1
+At time 5.096s R1 sent 512 bytes
+At time 5.10817s R5 received 512 bytes from 10.2.1.1
+At time 5.10965s R1 sent 512 bytes
+At time 5.12182s R5 received 512 bytes from 10.2.1.1
+At time 5.12331s R1 sent 512 bytes
+At time 5.13547s R5 received 512 bytes from 10.2.1.1
+At time 5.13696s R1 sent 512 bytes
+At time 5.14913s R5 received 512 bytes from 10.2.1.1
+At time 5.15061s R1 sent 512 bytes
+At time 5.16278s R5 received 512 bytes from 10.2.1.1
+At time 5.16427s R1 sent 512 bytes
+At time 5.17643s R5 received 512 bytes from 10.2.1.1
+At time 5.17792s R1 sent 512 bytes
+At time 5.19009s R5 received 512 bytes from 10.2.1.1
+At time 5.19157s R1 sent 512 bytes
+At time 5.20374s R5 received 512 bytes from 10.2.1.1
+At time 5.20523s R1 sent 512 bytes
+At time 5.21739s R5 received 512 bytes from 10.2.1.1
+At time 5.21888s R1 sent 512 bytes
+At time 5.23105s R5 received 512 bytes from 10.2.1.1
+At time 5.23253s R1 sent 512 bytes
+At time 5.2447s R5 received 512 bytes from 10.2.1.1
+At time 5.24619s R1 sent 512 bytes
+At time 5.25835s R5 received 512 bytes from 10.2.1.1
+At time 5.25984s R1 sent 512 bytes
+At time 5.27201s R5 received 512 bytes from 10.2.1.1
+At time 5.27349s R1 sent 512 bytes
+At time 5.28566s R5 received 512 bytes from 10.2.1.1
+At time 5.28715s R1 sent 512 bytes
+At time 5.29931s R5 received 512 bytes from 10.2.1.1
+At time 5.3008s R1 sent 512 bytes
+At time 5.31297s R5 received 512 bytes from 10.2.1.1
+At time 5.31445s R1 sent 512 bytes
+At time 5.32662s R5 received 512 bytes from 10.2.1.1
+At time 5.32811s R1 sent 512 bytes
+At time 5.34027s R5 received 512 bytes from 10.2.1.1
+At time 5.34176s R1 sent 512 bytes
+At time 5.35393s R5 received 512 bytes from 10.2.1.1
+At time 5.35541s R1 sent 512 bytes
+At time 5.36758s R5 received 512 bytes from 10.2.1.1
+At time 5.36907s R1 sent 512 bytes
+At time 5.38123s R5 received 512 bytes from 10.2.1.1
+At time 5.38272s R1 sent 512 bytes
+At time 5.39489s R5 received 512 bytes from 10.2.1.1
+At time 5.39637s R1 sent 512 bytes
+At time 5.40854s R5 received 512 bytes from 10.2.1.1
+At time 5.41003s R1 sent 512 bytes
+At time 5.42219s R5 received 512 bytes from 10.2.1.1
+At time 5.42368s R1 sent 512 bytes
+At time 5.43585s R5 received 512 bytes from 10.2.1.1
+At time 5.43733s R1 sent 512 bytes
+At time 5.4495s R5 received 512 bytes from 10.2.1.1
+At time 5.45099s R1 sent 512 bytes
+At time 5.46315s R5 received 512 bytes from 10.2.1.1
+At time 5.46464s R1 sent 512 bytes
+At time 5.47681s R5 received 512 bytes from 10.2.1.1
+At time 5.47829s R1 sent 512 bytes
+At time 5.49046s R5 received 512 bytes from 10.2.1.1
+At time 5.49195s R1 sent 512 bytes
+At time 5.50411s R5 received 512 bytes from 10.2.1.1
+At time 5.5056s R1 sent 512 bytes
+At time 5.51777s R5 received 512 bytes from 10.2.1.1
+At time 5.51925s R1 sent 512 bytes
+At time 5.53142s R5 received 512 bytes from 10.2.1.1
+At time 5.53291s R1 sent 512 bytes
+At time 5.54507s R5 received 512 bytes from 10.2.1.1
+At time 5.54656s R1 sent 512 bytes
+At time 5.55873s R5 received 512 bytes from 10.2.1.1
+At time 5.56021s R1 sent 512 bytes
+At time 5.57238s R5 received 512 bytes from 10.2.1.1
+At time 5.57387s R1 sent 512 bytes
+At time 5.58603s R5 received 512 bytes from 10.2.1.1
+At time 5.58752s R1 sent 512 bytes
+At time 5.59969s R5 received 512 bytes from 10.2.1.1
+At time 5.60117s R1 sent 512 bytes
+At time 5.61334s R5 received 512 bytes from 10.2.1.1
+At time 5.61483s R1 sent 512 bytes
+At time 5.62699s R5 received 512 bytes from 10.2.1.1
+At time 5.62848s R1 sent 512 bytes
+At time 5.64065s R5 received 512 bytes from 10.2.1.1
+At time 5.64213s R1 sent 512 bytes
+At time 5.6543s R5 received 512 bytes from 10.2.1.1
+At time 5.65579s R1 sent 512 bytes
+At time 5.66795s R5 received 512 bytes from 10.2.1.1
+At time 5.66944s R1 sent 512 bytes
+At time 5.68161s R5 received 512 bytes from 10.2.1.1
+At time 5.68309s R1 sent 512 bytes
+At time 5.69526s R5 received 512 bytes from 10.2.1.1
+At time 5.69675s R1 sent 512 bytes
+At time 5.70891s R5 received 512 bytes from 10.2.1.1
+At time 5.7104s R1 sent 512 bytes
+At time 5.72257s R5 received 512 bytes from 10.2.1.1
+At time 5.72405s R1 sent 512 bytes
+At time 5.73622s R5 received 512 bytes from 10.2.1.1
+At time 5.73771s R1 sent 512 bytes
+At time 5.74987s R5 received 512 bytes from 10.2.1.1
+At time 5.75136s R1 sent 512 bytes
+At time 5.76353s R5 received 512 bytes from 10.2.1.1
+At time 5.76501s R1 sent 512 bytes
+At time 5.77718s R5 received 512 bytes from 10.2.1.1
+At time 5.77867s R1 sent 512 bytes
+At time 5.79083s R5 received 512 bytes from 10.2.1.1
+At time 5.79232s R1 sent 512 bytes
+At time 5.80449s R5 received 512 bytes from 10.2.1.1
+At time 5.80597s R1 sent 512 bytes
+At time 5.81814s R5 received 512 bytes from 10.2.1.1
+At time 5.81963s R1 sent 512 bytes
+At time 5.83179s R5 received 512 bytes from 10.2.1.1
+At time 5.83328s R1 sent 512 bytes
+At time 5.84545s R5 received 512 bytes from 10.2.1.1
+At time 5.84693s R1 sent 512 bytes
+At time 5.8591s R5 received 512 bytes from 10.2.1.1
+At time 5.86059s R1 sent 512 bytes
+At time 5.87275s R5 received 512 bytes from 10.2.1.1
+At time 5.87424s R1 sent 512 bytes
+At time 5.88641s R5 received 512 bytes from 10.2.1.1
+At time 5.88789s R1 sent 512 bytes
+At time 5.90006s R5 received 512 bytes from 10.2.1.1
+At time 5.90155s R1 sent 512 bytes
+At time 5.91371s R5 received 512 bytes from 10.2.1.1
+At time 5.9152s R1 sent 512 bytes
+At time 5.92737s R5 received 512 bytes from 10.2.1.1
+At time 5.92885s R1 sent 512 bytes
+At time 5.94102s R5 received 512 bytes from 10.2.1.1
+At time 5.94251s R1 sent 512 bytes
+At time 5.95467s R5 received 512 bytes from 10.2.1.1
+At time 5.95616s R1 sent 512 bytes
+At time 5.96833s R5 received 512 bytes from 10.2.1.1
+At time 5.96981s R1 sent 512 bytes
+At time 5.98198s R5 received 512 bytes from 10.2.1.1
+At time 5.98347s R1 sent 512 bytes
+At time 5.99563s R5 received 512 bytes from 10.2.1.1
+At time 5.99712s R1 sent 512 bytes
+>>> At time 6s: R1-R4 link FAILS <<<
+At time 6.01077s R1 sent 512 bytes
+At time 6.01507s R5 received 512 bytes from 10.1.1.1
+At time 6.02443s R1 sent 512 bytes
+At time 6.02873s R5 received 512 bytes from 10.1.1.1
+At time 6.03808s R1 sent 512 bytes
+At time 6.04238s R5 received 512 bytes from 10.1.1.1
+At time 6.05173s R1 sent 512 bytes
+At time 6.05603s R5 received 512 bytes from 10.1.1.1
+At time 6.06539s R1 sent 512 bytes
+At time 6.06969s R5 received 512 bytes from 10.1.1.1
+At time 6.07904s R1 sent 512 bytes
+At time 6.08334s R5 received 512 bytes from 10.1.1.1
+At time 6.09269s R1 sent 512 bytes
+At time 6.09699s R5 received 512 bytes from 10.1.1.1
+At time 6.10635s R1 sent 512 bytes
+At time 6.11065s R5 received 512 bytes from 10.1.1.1
+At time 6.12s R1 sent 512 bytes
+At time 6.1243s R5 received 512 bytes from 10.1.1.1
+At time 6.13365s R1 sent 512 bytes
+At time 6.13795s R5 received 512 bytes from 10.1.1.1
+At time 6.14731s R1 sent 512 bytes
+At time 6.15161s R5 received 512 bytes from 10.1.1.1
+At time 6.16096s R1 sent 512 bytes
+At time 6.16526s R5 received 512 bytes from 10.1.1.1
+At time 6.17461s R1 sent 512 bytes
+At time 6.17891s R5 received 512 bytes from 10.1.1.1
+At time 6.18827s R1 sent 512 bytes
+At time 6.19257s R5 received 512 bytes from 10.1.1.1
+At time 6.20192s R1 sent 512 bytes
+At time 6.20622s R5 received 512 bytes from 10.1.1.1
+At time 6.21557s R1 sent 512 bytes
+At time 6.21987s R5 received 512 bytes from 10.1.1.1
+At time 6.22923s R1 sent 512 bytes
+At time 6.23353s R5 received 512 bytes from 10.1.1.1
+At time 6.24288s R1 sent 512 bytes
+At time 6.24718s R5 received 512 bytes from 10.1.1.1
+At time 6.25653s R1 sent 512 bytes
+At time 6.26083s R5 received 512 bytes from 10.1.1.1
+At time 6.27019s R1 sent 512 bytes
+At time 6.27449s R5 received 512 bytes from 10.1.1.1
+At time 6.28384s R1 sent 512 bytes
+At time 6.28814s R5 received 512 bytes from 10.1.1.1
+At time 6.29749s R1 sent 512 bytes
+At time 6.30179s R5 received 512 bytes from 10.1.1.1
+At time 6.31115s R1 sent 512 bytes
+At time 6.31545s R5 received 512 bytes from 10.1.1.1
+At time 6.3248s R1 sent 512 bytes
+At time 6.3291s R5 received 512 bytes from 10.1.1.1
+At time 6.33845s R1 sent 512 bytes
+At time 6.34275s R5 received 512 bytes from 10.1.1.1
+At time 6.35211s R1 sent 512 bytes
+At time 6.35641s R5 received 512 bytes from 10.1.1.1
+At time 6.36576s R1 sent 512 bytes
+At time 6.37006s R5 received 512 bytes from 10.1.1.1
+At time 6.37941s R1 sent 512 bytes
+At time 6.38371s R5 received 512 bytes from 10.1.1.1
+At time 6.39307s R1 sent 512 bytes
+At time 6.39737s R5 received 512 bytes from 10.1.1.1
+At time 6.40672s R1 sent 512 bytes
+At time 6.41102s R5 received 512 bytes from 10.1.1.1
+At time 6.42037s R1 sent 512 bytes
+At time 6.42467s R5 received 512 bytes from 10.1.1.1
+At time 6.43403s R1 sent 512 bytes
+At time 6.43833s R5 received 512 bytes from 10.1.1.1
+At time 6.44768s R1 sent 512 bytes
+At time 6.45198s R5 received 512 bytes from 10.1.1.1
+At time 6.46133s R1 sent 512 bytes
+At time 6.46563s R5 received 512 bytes from 10.1.1.1
+At time 6.47499s R1 sent 512 bytes
+At time 6.47929s R5 received 512 bytes from 10.1.1.1
+At time 6.48864s R1 sent 512 bytes
+At time 6.49294s R5 received 512 bytes from 10.1.1.1
+At time 6.50229s R1 sent 512 bytes
+At time 6.50659s R5 received 512 bytes from 10.1.1.1
+At time 6.51595s R1 sent 512 bytes
+At time 6.52025s R5 received 512 bytes from 10.1.1.1
+At time 6.5296s R1 sent 512 bytes
+At time 6.5339s R5 received 512 bytes from 10.1.1.1
+At time 6.54325s R1 sent 512 bytes
+At time 6.54755s R5 received 512 bytes from 10.1.1.1
+At time 6.55691s R1 sent 512 bytes
+At time 6.56121s R5 received 512 bytes from 10.1.1.1
+At time 6.57056s R1 sent 512 bytes
+At time 6.57486s R5 received 512 bytes from 10.1.1.1
+At time 6.58421s R1 sent 512 bytes
+At time 6.58851s R5 received 512 bytes from 10.1.1.1
+At time 6.59787s R1 sent 512 bytes
+At time 6.60217s R5 received 512 bytes from 10.1.1.1
+At time 6.61152s R1 sent 512 bytes
+At time 6.61582s R5 received 512 bytes from 10.1.1.1
+At time 6.62517s R1 sent 512 bytes
+At time 6.62947s R5 received 512 bytes from 10.1.1.1
+At time 6.63883s R1 sent 512 bytes
+At time 6.64313s R5 received 512 bytes from 10.1.1.1
+At time 6.65248s R1 sent 512 bytes
+At time 6.65678s R5 received 512 bytes from 10.1.1.1
+At time 6.66613s R1 sent 512 bytes
+At time 6.67043s R5 received 512 bytes from 10.1.1.1
+At time 6.67979s R1 sent 512 bytes
+At time 6.68409s R5 received 512 bytes from 10.1.1.1
+At time 6.69344s R1 sent 512 bytes
+At time 6.69774s R5 received 512 bytes from 10.1.1.1
+At time 6.70709s R1 sent 512 bytes
+At time 6.71139s R5 received 512 bytes from 10.1.1.1
+At time 6.72075s R1 sent 512 bytes
+At time 6.72505s R5 received 512 bytes from 10.1.1.1
+At time 6.7344s R1 sent 512 bytes
+At time 6.7387s R5 received 512 bytes from 10.1.1.1
+At time 6.74805s R1 sent 512 bytes
+At time 6.75235s R5 received 512 bytes from 10.1.1.1
+At time 6.76171s R1 sent 512 bytes
+At time 6.76601s R5 received 512 bytes from 10.1.1.1
+At time 6.77536s R1 sent 512 bytes
+At time 6.77966s R5 received 512 bytes from 10.1.1.1
+At time 6.78901s R1 sent 512 bytes
+At time 6.79331s R5 received 512 bytes from 10.1.1.1
+At time 6.80267s R1 sent 512 bytes
+At time 6.80697s R5 received 512 bytes from 10.1.1.1
+At time 6.81632s R1 sent 512 bytes
+At time 6.82062s R5 received 512 bytes from 10.1.1.1
+At time 6.82997s R1 sent 512 bytes
+At time 6.83427s R5 received 512 bytes from 10.1.1.1
+At time 6.84363s R1 sent 512 bytes
+At time 6.84793s R5 received 512 bytes from 10.1.1.1
+At time 6.85728s R1 sent 512 bytes
+At time 6.86158s R5 received 512 bytes from 10.1.1.1
+At time 6.87093s R1 sent 512 bytes
+At time 6.87523s R5 received 512 bytes from 10.1.1.1
+At time 6.88459s R1 sent 512 bytes
+At time 6.88889s R5 received 512 bytes from 10.1.1.1
+At time 6.89824s R1 sent 512 bytes
+At time 6.90254s R5 received 512 bytes from 10.1.1.1
+At time 6.91189s R1 sent 512 bytes
+At time 6.91619s R5 received 512 bytes from 10.1.1.1
+At time 6.92555s R1 sent 512 bytes
+At time 6.92985s R5 received 512 bytes from 10.1.1.1
+At time 6.9392s R1 sent 512 bytes
+At time 6.9435s R5 received 512 bytes from 10.1.1.1
+At time 6.95285s R1 sent 512 bytes
+At time 6.95715s R5 received 512 bytes from 10.1.1.1
+At time 6.96651s R1 sent 512 bytes
+At time 6.97081s R5 received 512 bytes from 10.1.1.1
+At time 6.98016s R1 sent 512 bytes
+At time 6.98446s R5 received 512 bytes from 10.1.1.1
+At time 6.99381s R1 sent 512 bytes
+At time 6.99811s R5 received 512 bytes from 10.1.1.1
+At time 7.00747s R1 sent 512 bytes
+At time 7.01177s R5 received 512 bytes from 10.1.1.1
+At time 7.02112s R1 sent 512 bytes
+At time 7.02542s R5 received 512 bytes from 10.1.1.1
+At time 7.03477s R1 sent 512 bytes
+At time 7.03907s R5 received 512 bytes from 10.1.1.1
+At time 7.04843s R1 sent 512 bytes
+At time 7.05273s R5 received 512 bytes from 10.1.1.1
+At time 7.06208s R1 sent 512 bytes
+At time 7.06638s R5 received 512 bytes from 10.1.1.1
+At time 7.07573s R1 sent 512 bytes
+At time 7.08003s R5 received 512 bytes from 10.1.1.1
+At time 7.08939s R1 sent 512 bytes
+At time 7.09369s R5 received 512 bytes from 10.1.1.1
+At time 7.10304s R1 sent 512 bytes
+At time 7.10734s R5 received 512 bytes from 10.1.1.1
+At time 7.11669s R1 sent 512 bytes
+At time 7.12099s R5 received 512 bytes from 10.1.1.1
+At time 7.13035s R1 sent 512 bytes
+At time 7.13465s R5 received 512 bytes from 10.1.1.1
+At time 7.144s R1 sent 512 bytes
+At time 7.1483s R5 received 512 bytes from 10.1.1.1
+At time 7.15765s R1 sent 512 bytes
+At time 7.16195s R5 received 512 bytes from 10.1.1.1
+At time 7.17131s R1 sent 512 bytes
+At time 7.17561s R5 received 512 bytes from 10.1.1.1
+At time 7.18496s R1 sent 512 bytes
+At time 7.18926s R5 received 512 bytes from 10.1.1.1
+At time 7.19861s R1 sent 512 bytes
+At time 7.20291s R5 received 512 bytes from 10.1.1.1
+At time 7.21227s R1 sent 512 bytes
+At time 7.21657s R5 received 512 bytes from 10.1.1.1
+At time 7.22592s R1 sent 512 bytes
+At time 7.23022s R5 received 512 bytes from 10.1.1.1
+At time 7.23957s R1 sent 512 bytes
+At time 7.24387s R5 received 512 bytes from 10.1.1.1
+At time 7.25323s R1 sent 512 bytes
+At time 7.25753s R5 received 512 bytes from 10.1.1.1
+At time 7.26688s R1 sent 512 bytes
+At time 7.27118s R5 received 512 bytes from 10.1.1.1
+At time 7.28053s R1 sent 512 bytes
+At time 7.28483s R5 received 512 bytes from 10.1.1.1
+At time 7.29419s R1 sent 512 bytes
+At time 7.29849s R5 received 512 bytes from 10.1.1.1
+At time 7.30784s R1 sent 512 bytes
+At time 7.31214s R5 received 512 bytes from 10.1.1.1
+At time 7.32149s R1 sent 512 bytes
+At time 7.32579s R5 received 512 bytes from 10.1.1.1
+At time 7.33515s R1 sent 512 bytes
+At time 7.33945s R5 received 512 bytes from 10.1.1.1
+At time 7.3488s R1 sent 512 bytes
+At time 7.3531s R5 received 512 bytes from 10.1.1.1
+At time 7.36245s R1 sent 512 bytes
+At time 7.36675s R5 received 512 bytes from 10.1.1.1
+At time 7.37611s R1 sent 512 bytes
+At time 7.38041s R5 received 512 bytes from 10.1.1.1
+At time 7.38976s R1 sent 512 bytes
+At time 7.39406s R5 received 512 bytes from 10.1.1.1
+At time 7.40341s R1 sent 512 bytes
+At time 7.40771s R5 received 512 bytes from 10.1.1.1
+At time 7.41707s R1 sent 512 bytes
+At time 7.42137s R5 received 512 bytes from 10.1.1.1
+At time 7.43072s R1 sent 512 bytes
+At time 7.43502s R5 received 512 bytes from 10.1.1.1
+At time 7.44437s R1 sent 512 bytes
+At time 7.44867s R5 received 512 bytes from 10.1.1.1
+At time 7.45803s R1 sent 512 bytes
+At time 7.46233s R5 received 512 bytes from 10.1.1.1
+At time 7.47168s R1 sent 512 bytes
+At time 7.47598s R5 received 512 bytes from 10.1.1.1
+At time 7.48533s R1 sent 512 bytes
+At time 7.48963s R5 received 512 bytes from 10.1.1.1
+At time 7.49899s R1 sent 512 bytes
+At time 7.50329s R5 received 512 bytes from 10.1.1.1
+At time 7.51264s R1 sent 512 bytes
+At time 7.51694s R5 received 512 bytes from 10.1.1.1
+At time 7.52629s R1 sent 512 bytes
+At time 7.53059s R5 received 512 bytes from 10.1.1.1
+At time 7.53995s R1 sent 512 bytes
+At time 7.54425s R5 received 512 bytes from 10.1.1.1
+At time 7.5536s R1 sent 512 bytes
+At time 7.5579s R5 received 512 bytes from 10.1.1.1
+At time 7.56725s R1 sent 512 bytes
+At time 7.57155s R5 received 512 bytes from 10.1.1.1
+At time 7.58091s R1 sent 512 bytes
+At time 7.58521s R5 received 512 bytes from 10.1.1.1
+At time 7.59456s R1 sent 512 bytes
+At time 7.59886s R5 received 512 bytes from 10.1.1.1
+At time 7.60821s R1 sent 512 bytes
+At time 7.61251s R5 received 512 bytes from 10.1.1.1
+At time 7.62187s R1 sent 512 bytes
+At time 7.62617s R5 received 512 bytes from 10.1.1.1
+At time 7.63552s R1 sent 512 bytes
+At time 7.63982s R5 received 512 bytes from 10.1.1.1
+At time 7.64917s R1 sent 512 bytes
+At time 7.65347s R5 received 512 bytes from 10.1.1.1
+At time 7.66283s R1 sent 512 bytes
+At time 7.66713s R5 received 512 bytes from 10.1.1.1
+At time 7.67648s R1 sent 512 bytes
+At time 7.68078s R5 received 512 bytes from 10.1.1.1
+At time 7.69013s R1 sent 512 bytes
+At time 7.69443s R5 received 512 bytes from 10.1.1.1
+At time 7.70379s R1 sent 512 bytes
+At time 7.70809s R5 received 512 bytes from 10.1.1.1
+At time 7.71744s R1 sent 512 bytes
+At time 7.72174s R5 received 512 bytes from 10.1.1.1
+At time 7.73109s R1 sent 512 bytes
+At time 7.73539s R5 received 512 bytes from 10.1.1.1
+At time 7.74475s R1 sent 512 bytes
+At time 7.74905s R5 received 512 bytes from 10.1.1.1
+At time 7.7584s R1 sent 512 bytes
+At time 7.7627s R5 received 512 bytes from 10.1.1.1
+At time 7.77205s R1 sent 512 bytes
+At time 7.77635s R5 received 512 bytes from 10.1.1.1
+At time 7.78571s R1 sent 512 bytes
+At time 7.79001s R5 received 512 bytes from 10.1.1.1
+At time 7.79936s R1 sent 512 bytes
+At time 7.80366s R5 received 512 bytes from 10.1.1.1
+At time 7.81301s R1 sent 512 bytes
+At time 7.81731s R5 received 512 bytes from 10.1.1.1
+At time 7.82667s R1 sent 512 bytes
+At time 7.83097s R5 received 512 bytes from 10.1.1.1
+At time 7.84032s R1 sent 512 bytes
+At time 7.84462s R5 received 512 bytes from 10.1.1.1
+At time 7.85397s R1 sent 512 bytes
+At time 7.85827s R5 received 512 bytes from 10.1.1.1
+At time 7.86763s R1 sent 512 bytes
+At time 7.87193s R5 received 512 bytes from 10.1.1.1
+At time 7.88128s R1 sent 512 bytes
+At time 7.88558s R5 received 512 bytes from 10.1.1.1
+At time 7.89493s R1 sent 512 bytes
+At time 7.89923s R5 received 512 bytes from 10.1.1.1
+At time 7.90859s R1 sent 512 bytes
+At time 7.91289s R5 received 512 bytes from 10.1.1.1
+At time 7.92224s R1 sent 512 bytes
+At time 7.92654s R5 received 512 bytes from 10.1.1.1
+At time 7.93589s R1 sent 512 bytes
+At time 7.94019s R5 received 512 bytes from 10.1.1.1
+At time 7.94955s R1 sent 512 bytes
+At time 7.95385s R5 received 512 bytes from 10.1.1.1
+At time 7.9632s R1 sent 512 bytes
+At time 7.9675s R5 received 512 bytes from 10.1.1.1
+At time 7.97685s R1 sent 512 bytes
+At time 7.98115s R5 received 512 bytes from 10.1.1.1
+At time 7.99051s R1 sent 512 bytes
+At time 7.99481s R5 received 512 bytes from 10.1.1.1
+At time 8.00416s R1 sent 512 bytes
+At time 8.00846s R5 received 512 bytes from 10.1.1.1
+At time 8.01781s R1 sent 512 bytes
+At time 8.02211s R5 received 512 bytes from 10.1.1.1
+At time 8.03147s R1 sent 512 bytes
+At time 8.03577s R5 received 512 bytes from 10.1.1.1
+At time 8.04512s R1 sent 512 bytes
+At time 8.04942s R5 received 512 bytes from 10.1.1.1
+At time 8.05877s R1 sent 512 bytes
+At time 8.06307s R5 received 512 bytes from 10.1.1.1
+At time 8.07243s R1 sent 512 bytes
+At time 8.07673s R5 received 512 bytes from 10.1.1.1
+At time 8.08608s R1 sent 512 bytes
+At time 8.09038s R5 received 512 bytes from 10.1.1.1
+At time 8.09973s R1 sent 512 bytes
+At time 8.10403s R5 received 512 bytes from 10.1.1.1
+At time 8.11339s R1 sent 512 bytes
+At time 8.11769s R5 received 512 bytes from 10.1.1.1
+At time 8.12704s R1 sent 512 bytes
+At time 8.13134s R5 received 512 bytes from 10.1.1.1
+At time 8.14069s R1 sent 512 bytes
+At time 8.14499s R5 received 512 bytes from 10.1.1.1
+At time 8.15435s R1 sent 512 bytes
+At time 8.15865s R5 received 512 bytes from 10.1.1.1
+At time 8.168s R1 sent 512 bytes
+At time 8.1723s R5 received 512 bytes from 10.1.1.1
+At time 8.18165s R1 sent 512 bytes
+At time 8.18595s R5 received 512 bytes from 10.1.1.1
+At time 8.19531s R1 sent 512 bytes
+At time 8.19961s R5 received 512 bytes from 10.1.1.1
+At time 8.20896s R1 sent 512 bytes
+At time 8.21326s R5 received 512 bytes from 10.1.1.1
+At time 8.22261s R1 sent 512 bytes
+At time 8.22691s R5 received 512 bytes from 10.1.1.1
+At time 8.23627s R1 sent 512 bytes
+At time 8.24057s R5 received 512 bytes from 10.1.1.1
+At time 8.24992s R1 sent 512 bytes
+At time 8.25422s R5 received 512 bytes from 10.1.1.1
+At time 8.26357s R1 sent 512 bytes
+At time 8.26787s R5 received 512 bytes from 10.1.1.1
+At time 8.27723s R1 sent 512 bytes
+At time 8.28153s R5 received 512 bytes from 10.1.1.1
+At time 8.29088s R1 sent 512 bytes
+At time 8.29518s R5 received 512 bytes from 10.1.1.1
+At time 8.30453s R1 sent 512 bytes
+At time 8.30883s R5 received 512 bytes from 10.1.1.1
+At time 8.31819s R1 sent 512 bytes
+At time 8.32249s R5 received 512 bytes from 10.1.1.1
+At time 8.33184s R1 sent 512 bytes
+At time 8.33614s R5 received 512 bytes from 10.1.1.1
+At time 8.34549s R1 sent 512 bytes
+At time 8.34979s R5 received 512 bytes from 10.1.1.1
+At time 8.35915s R1 sent 512 bytes
+At time 8.36345s R5 received 512 bytes from 10.1.1.1
+At time 8.3728s R1 sent 512 bytes
+At time 8.3771s R5 received 512 bytes from 10.1.1.1
+At time 8.38645s R1 sent 512 bytes
+At time 8.39075s R5 received 512 bytes from 10.1.1.1
+At time 8.40011s R1 sent 512 bytes
+At time 8.40441s R5 received 512 bytes from 10.1.1.1
+At time 8.41376s R1 sent 512 bytes
+At time 8.41806s R5 received 512 bytes from 10.1.1.1
+At time 8.42741s R1 sent 512 bytes
+At time 8.43171s R5 received 512 bytes from 10.1.1.1
+At time 8.44107s R1 sent 512 bytes
+At time 8.44537s R5 received 512 bytes from 10.1.1.1
+At time 8.45472s R1 sent 512 bytes
+At time 8.45902s R5 received 512 bytes from 10.1.1.1
+At time 8.46837s R1 sent 512 bytes
+At time 8.47267s R5 received 512 bytes from 10.1.1.1
+At time 8.48203s R1 sent 512 bytes
+At time 8.48633s R5 received 512 bytes from 10.1.1.1
+At time 8.49568s R1 sent 512 bytes
+At time 8.49998s R5 received 512 bytes from 10.1.1.1
+At time 8.50933s R1 sent 512 bytes
+At time 8.51363s R5 received 512 bytes from 10.1.1.1
+At time 8.52299s R1 sent 512 bytes
+At time 8.52729s R5 received 512 bytes from 10.1.1.1
+At time 8.53664s R1 sent 512 bytes
+At time 8.54094s R5 received 512 bytes from 10.1.1.1
+At time 8.55029s R1 sent 512 bytes
+At time 8.55459s R5 received 512 bytes from 10.1.1.1
+At time 8.56395s R1 sent 512 bytes
+At time 8.56825s R5 received 512 bytes from 10.1.1.1
+At time 8.5776s R1 sent 512 bytes
+At time 8.5819s R5 received 512 bytes from 10.1.1.1
+At time 8.59125s R1 sent 512 bytes
+At time 8.59555s R5 received 512 bytes from 10.1.1.1
+At time 8.60491s R1 sent 512 bytes
+At time 8.60921s R5 received 512 bytes from 10.1.1.1
+At time 8.61856s R1 sent 512 bytes
+At time 8.62286s R5 received 512 bytes from 10.1.1.1
+At time 8.63221s R1 sent 512 bytes
+At time 8.63651s R5 received 512 bytes from 10.1.1.1
+At time 8.64587s R1 sent 512 bytes
+At time 8.65017s R5 received 512 bytes from 10.1.1.1
+At time 8.65952s R1 sent 512 bytes
+At time 8.66382s R5 received 512 bytes from 10.1.1.1
+At time 8.67317s R1 sent 512 bytes
+At time 8.67747s R5 received 512 bytes from 10.1.1.1
+At time 8.68683s R1 sent 512 bytes
+At time 8.69113s R5 received 512 bytes from 10.1.1.1
+At time 8.70048s R1 sent 512 bytes
+At time 8.70478s R5 received 512 bytes from 10.1.1.1
+At time 8.71413s R1 sent 512 bytes
+At time 8.71843s R5 received 512 bytes from 10.1.1.1
+At time 8.72779s R1 sent 512 bytes
+At time 8.73209s R5 received 512 bytes from 10.1.1.1
+At time 8.74144s R1 sent 512 bytes
+At time 8.74574s R5 received 512 bytes from 10.1.1.1
+At time 8.75509s R1 sent 512 bytes
+At time 8.75939s R5 received 512 bytes from 10.1.1.1
+At time 8.76875s R1 sent 512 bytes
+At time 8.77305s R5 received 512 bytes from 10.1.1.1
+At time 8.7824s R1 sent 512 bytes
+At time 8.7867s R5 received 512 bytes from 10.1.1.1
+At time 8.79605s R1 sent 512 bytes
+At time 8.80035s R5 received 512 bytes from 10.1.1.1
+At time 8.80971s R1 sent 512 bytes
+At time 8.81401s R5 received 512 bytes from 10.1.1.1
+At time 8.82336s R1 sent 512 bytes
+At time 8.82766s R5 received 512 bytes from 10.1.1.1
+At time 8.83701s R1 sent 512 bytes
+At time 8.84131s R5 received 512 bytes from 10.1.1.1
+At time 8.85067s R1 sent 512 bytes
+At time 8.85497s R5 received 512 bytes from 10.1.1.1
+At time 8.86432s R1 sent 512 bytes
+At time 8.86862s R5 received 512 bytes from 10.1.1.1
+At time 8.87797s R1 sent 512 bytes
+At time 8.88227s R5 received 512 bytes from 10.1.1.1
+At time 8.89163s R1 sent 512 bytes
+At time 8.89593s R5 received 512 bytes from 10.1.1.1
+At time 8.90528s R1 sent 512 bytes
+At time 8.90958s R5 received 512 bytes from 10.1.1.1
+At time 8.91893s R1 sent 512 bytes
+At time 8.92323s R5 received 512 bytes from 10.1.1.1
+At time 8.93259s R1 sent 512 bytes
+At time 8.93689s R5 received 512 bytes from 10.1.1.1
+At time 8.94624s R1 sent 512 bytes
+At time 8.95054s R5 received 512 bytes from 10.1.1.1
+At time 8.95989s R1 sent 512 bytes
+At time 8.96419s R5 received 512 bytes from 10.1.1.1
+At time 8.97355s R1 sent 512 bytes
+At time 8.97785s R5 received 512 bytes from 10.1.1.1
+At time 8.9872s R1 sent 512 bytes
+At time 8.9915s R5 received 512 bytes from 10.1.1.1
+>>> At time 9s: R1-R4 link RESTORED <<<
+At time 9.00085s R1 sent 512 bytes
+At time 9.00515s R5 received 512 bytes from 10.1.1.1
+At time 9.01451s R1 sent 512 bytes
+At time 9.02667s R5 received 512 bytes from 10.2.1.1
+At time 9.02816s R1 sent 512 bytes
+At time 9.04033s R5 received 512 bytes from 10.2.1.1
+At time 9.04181s R1 sent 512 bytes
+At time 9.05398s R5 received 512 bytes from 10.2.1.1
+At time 9.05547s R1 sent 512 bytes
+At time 9.06763s R5 received 512 bytes from 10.2.1.1
+At time 9.06912s R1 sent 512 bytes
+At time 9.08129s R5 received 512 bytes from 10.2.1.1
+At time 9.08277s R1 sent 512 bytes
+At time 9.09494s R5 received 512 bytes from 10.2.1.1
+At time 9.09643s R1 sent 512 bytes
+At time 9.10859s R5 received 512 bytes from 10.2.1.1
+At time 9.11008s R1 sent 512 bytes
+At time 9.12225s R5 received 512 bytes from 10.2.1.1
+At time 9.12373s R1 sent 512 bytes
+At time 9.1359s R5 received 512 bytes from 10.2.1.1
+At time 9.13739s R1 sent 512 bytes
+At time 9.14955s R5 received 512 bytes from 10.2.1.1
+At time 9.15104s R1 sent 512 bytes
+At time 9.16321s R5 received 512 bytes from 10.2.1.1
+At time 9.16469s R1 sent 512 bytes
+At time 9.17686s R5 received 512 bytes from 10.2.1.1
+At time 9.17835s R1 sent 512 bytes
+At time 9.19051s R5 received 512 bytes from 10.2.1.1
+At time 9.192s R1 sent 512 bytes
+At time 9.20417s R5 received 512 bytes from 10.2.1.1
+At time 9.20565s R1 sent 512 bytes
+At time 9.21782s R5 received 512 bytes from 10.2.1.1
+At time 9.21931s R1 sent 512 bytes
+At time 9.23147s R5 received 512 bytes from 10.2.1.1
+At time 9.23296s R1 sent 512 bytes
+At time 9.24513s R5 received 512 bytes from 10.2.1.1
+At time 9.24661s R1 sent 512 bytes
+At time 9.25878s R5 received 512 bytes from 10.2.1.1
+At time 9.26027s R1 sent 512 bytes
+At time 9.27243s R5 received 512 bytes from 10.2.1.1
+At time 9.27392s R1 sent 512 bytes
+At time 9.28609s R5 received 512 bytes from 10.2.1.1
+At time 9.28757s R1 sent 512 bytes
+At time 9.29974s R5 received 512 bytes from 10.2.1.1
+At time 9.30123s R1 sent 512 bytes
+At time 9.31339s R5 received 512 bytes from 10.2.1.1
+At time 9.31488s R1 sent 512 bytes
+At time 9.32705s R5 received 512 bytes from 10.2.1.1
+At time 9.32853s R1 sent 512 bytes
+At time 9.3407s R5 received 512 bytes from 10.2.1.1
+At time 9.34219s R1 sent 512 bytes
+At time 9.35435s R5 received 512 bytes from 10.2.1.1
+At time 9.35584s R1 sent 512 bytes
+At time 9.36801s R5 received 512 bytes from 10.2.1.1
+At time 9.36949s R1 sent 512 bytes
+At time 9.38166s R5 received 512 bytes from 10.2.1.1
+At time 9.38315s R1 sent 512 bytes
+At time 9.39531s R5 received 512 bytes from 10.2.1.1
+At time 9.3968s R1 sent 512 bytes
+At time 9.40897s R5 received 512 bytes from 10.2.1.1
+At time 9.41045s R1 sent 512 bytes
+At time 9.42262s R5 received 512 bytes from 10.2.1.1
+At time 9.42411s R1 sent 512 bytes
+At time 9.43627s R5 received 512 bytes from 10.2.1.1
+At time 9.43776s R1 sent 512 bytes
+At time 9.44993s R5 received 512 bytes from 10.2.1.1
+At time 9.45141s R1 sent 512 bytes
+At time 9.46358s R5 received 512 bytes from 10.2.1.1
+At time 9.46507s R1 sent 512 bytes
+At time 9.47723s R5 received 512 bytes from 10.2.1.1
+At time 9.47872s R1 sent 512 bytes
+At time 9.49089s R5 received 512 bytes from 10.2.1.1
+At time 9.49237s R1 sent 512 bytes
+At time 9.50454s R5 received 512 bytes from 10.2.1.1
+At time 9.50603s R1 sent 512 bytes
+At time 9.51819s R5 received 512 bytes from 10.2.1.1
+At time 9.51968s R1 sent 512 bytes
+At time 9.53185s R5 received 512 bytes from 10.2.1.1
+At time 9.53333s R1 sent 512 bytes
+At time 9.5455s R5 received 512 bytes from 10.2.1.1
+At time 9.54699s R1 sent 512 bytes
+At time 9.55915s R5 received 512 bytes from 10.2.1.1
+At time 9.56064s R1 sent 512 bytes
+At time 9.57281s R5 received 512 bytes from 10.2.1.1
+At time 9.57429s R1 sent 512 bytes
+At time 9.58646s R5 received 512 bytes from 10.2.1.1
+At time 9.58795s R1 sent 512 bytes
+At time 9.60011s R5 received 512 bytes from 10.2.1.1
+At time 9.6016s R1 sent 512 bytes
+At time 9.61377s R5 received 512 bytes from 10.2.1.1
+At time 9.61525s R1 sent 512 bytes
+At time 9.62742s R5 received 512 bytes from 10.2.1.1
+At time 9.62891s R1 sent 512 bytes
+At time 9.64107s R5 received 512 bytes from 10.2.1.1
+At time 9.64256s R1 sent 512 bytes
+At time 9.65473s R5 received 512 bytes from 10.2.1.1
+At time 9.65621s R1 sent 512 bytes
+At time 9.66838s R5 received 512 bytes from 10.2.1.1
+At time 9.66987s R1 sent 512 bytes
+At time 9.68203s R5 received 512 bytes from 10.2.1.1
+At time 9.68352s R1 sent 512 bytes
+At time 9.69569s R5 received 512 bytes from 10.2.1.1
+At time 9.69717s R1 sent 512 bytes
+At time 9.70934s R5 received 512 bytes from 10.2.1.1
+At time 9.71083s R1 sent 512 bytes
+At time 9.72299s R5 received 512 bytes from 10.2.1.1
+At time 9.72448s R1 sent 512 bytes
+At time 9.73665s R5 received 512 bytes from 10.2.1.1
+At time 9.73813s R1 sent 512 bytes
+At time 9.7503s R5 received 512 bytes from 10.2.1.1
+At time 9.75179s R1 sent 512 bytes
+At time 9.76395s R5 received 512 bytes from 10.2.1.1
+At time 9.76544s R1 sent 512 bytes
+At time 9.77761s R5 received 512 bytes from 10.2.1.1
+At time 9.77909s R1 sent 512 bytes
+At time 9.79126s R5 received 512 bytes from 10.2.1.1
+At time 9.79275s R1 sent 512 bytes
+At time 9.80491s R5 received 512 bytes from 10.2.1.1
+At time 9.8064s R1 sent 512 bytes
+At time 9.81857s R5 received 512 bytes from 10.2.1.1
+At time 9.82005s R1 sent 512 bytes
+At time 9.83222s R5 received 512 bytes from 10.2.1.1
+At time 9.83371s R1 sent 512 bytes
+At time 9.84587s R5 received 512 bytes from 10.2.1.1
+At time 9.84736s R1 sent 512 bytes
+At time 9.85953s R5 received 512 bytes from 10.2.1.1
+At time 9.86101s R1 sent 512 bytes
+At time 9.87318s R5 received 512 bytes from 10.2.1.1
+At time 9.87467s R1 sent 512 bytes
+At time 9.88683s R5 received 512 bytes from 10.2.1.1
+At time 9.88832s R1 sent 512 bytes
+At time 9.90049s R5 received 512 bytes from 10.2.1.1
+At time 9.90197s R1 sent 512 bytes
+At time 9.91414s R5 received 512 bytes from 10.2.1.1
+At time 9.91563s R1 sent 512 bytes
+At time 9.92779s R5 received 512 bytes from 10.2.1.1
+At time 9.92928s R1 sent 512 bytes
+At time 9.94145s R5 received 512 bytes from 10.2.1.1
+At time 9.94293s R1 sent 512 bytes
+At time 9.9551s R5 received 512 bytes from 10.2.1.1
+At time 9.95659s R1 sent 512 bytes
+At time 9.96875s R5 received 512 bytes from 10.2.1.1
+At time 9.97024s R1 sent 512 bytes
+At time 9.98241s R5 received 512 bytes from 10.2.1.1
+At time 9.98389s R1 sent 512 bytes
+At time 9.99606s R5 received 512 bytes from 10.2.1.1
+At time 9.99755s R1 sent 512 bytes
+At time 10.0097s R5 received 512 bytes from 10.2.1.1
+At time 10.0112s R1 sent 512 bytes
+At time 10.0234s R5 received 512 bytes from 10.2.1.1
+At time 10.0249s R1 sent 512 bytes
+At time 10.037s R5 received 512 bytes from 10.2.1.1
+At time 10.0385s R1 sent 512 bytes
+At time 10.0507s R5 received 512 bytes from 10.2.1.1
+At time 10.0522s R1 sent 512 bytes
+At time 10.0643s R5 received 512 bytes from 10.2.1.1
+At time 10.0658s R1 sent 512 bytes
+At time 10.078s R5 received 512 bytes from 10.2.1.1
+At time 10.0795s R1 sent 512 bytes
+At time 10.0916s R5 received 512 bytes from 10.2.1.1
+At time 10.0931s R1 sent 512 bytes
+At time 10.1053s R5 received 512 bytes from 10.2.1.1
+At time 10.1068s R1 sent 512 bytes
+At time 10.1189s R5 received 512 bytes from 10.2.1.1
+At time 10.1204s R1 sent 512 bytes
+At time 10.1326s R5 received 512 bytes from 10.2.1.1
+At time 10.1341s R1 sent 512 bytes
+At time 10.1462s R5 received 512 bytes from 10.2.1.1
+At time 10.1477s R1 sent 512 bytes
+At time 10.1599s R5 received 512 bytes from 10.2.1.1
+At time 10.1614s R1 sent 512 bytes
+At time 10.1736s R5 received 512 bytes from 10.2.1.1
+At time 10.175s R1 sent 512 bytes
+At time 10.1872s R5 received 512 bytes from 10.2.1.1
+At time 10.1887s R1 sent 512 bytes
+At time 10.2009s R5 received 512 bytes from 10.2.1.1
+At time 10.2023s R1 sent 512 bytes
+At time 10.2145s R5 received 512 bytes from 10.2.1.1
+At time 10.216s R1 sent 512 bytes
+At time 10.2282s R5 received 512 bytes from 10.2.1.1
+At time 10.2297s R1 sent 512 bytes
+At time 10.2418s R5 received 512 bytes from 10.2.1.1
+At time 10.2433s R1 sent 512 bytes
+At time 10.2555s R5 received 512 bytes from 10.2.1.1
+At time 10.257s R1 sent 512 bytes
+At time 10.2691s R5 received 512 bytes from 10.2.1.1
+At time 10.2706s R1 sent 512 bytes
+At time 10.2828s R5 received 512 bytes from 10.2.1.1
+At time 10.2843s R1 sent 512 bytes
+At time 10.2964s R5 received 512 bytes from 10.2.1.1
+At time 10.2979s R1 sent 512 bytes
+At time 10.3101s R5 received 512 bytes from 10.2.1.1
+At time 10.3116s R1 sent 512 bytes
+At time 10.3237s R5 received 512 bytes from 10.2.1.1
+At time 10.3252s R1 sent 512 bytes
+At time 10.3374s R5 received 512 bytes from 10.2.1.1
+At time 10.3389s R1 sent 512 bytes
+At time 10.351s R5 received 512 bytes from 10.2.1.1
+At time 10.3525s R1 sent 512 bytes
+At time 10.3647s R5 received 512 bytes from 10.2.1.1
+At time 10.3662s R1 sent 512 bytes
+At time 10.3784s R5 received 512 bytes from 10.2.1.1
+At time 10.3798s R1 sent 512 bytes
+At time 10.392s R5 received 512 bytes from 10.2.1.1
+At time 10.3935s R1 sent 512 bytes
+At time 10.4057s R5 received 512 bytes from 10.2.1.1
+At time 10.4071s R1 sent 512 bytes
+At time 10.4193s R5 received 512 bytes from 10.2.1.1
+At time 10.4208s R1 sent 512 bytes
+At time 10.433s R5 received 512 bytes from 10.2.1.1
+At time 10.4345s R1 sent 512 bytes
+At time 10.4466s R5 received 512 bytes from 10.2.1.1
+At time 10.4481s R1 sent 512 bytes
+At time 10.4603s R5 received 512 bytes from 10.2.1.1
+At time 10.4618s R1 sent 512 bytes
+At time 10.4739s R5 received 512 bytes from 10.2.1.1
+At time 10.4754s R1 sent 512 bytes
+At time 10.4876s R5 received 512 bytes from 10.2.1.1
+At time 10.4891s R1 sent 512 bytes
+At time 10.5012s R5 received 512 bytes from 10.2.1.1
+At time 10.5027s R1 sent 512 bytes
+At time 10.5149s R5 received 512 bytes from 10.2.1.1
+At time 10.5164s R1 sent 512 bytes
+At time 10.5285s R5 received 512 bytes from 10.2.1.1
+At time 10.53s R1 sent 512 bytes
+At time 10.5422s R5 received 512 bytes from 10.2.1.1
+At time 10.5437s R1 sent 512 bytes
+At time 10.5558s R5 received 512 bytes from 10.2.1.1
+At time 10.5573s R1 sent 512 bytes
+At time 10.5695s R5 received 512 bytes from 10.2.1.1
+At time 10.571s R1 sent 512 bytes
+At time 10.5832s R5 received 512 bytes from 10.2.1.1
+At time 10.5846s R1 sent 512 bytes
+At time 10.5968s R5 received 512 bytes from 10.2.1.1
+At time 10.5983s R1 sent 512 bytes
+At time 10.6105s R5 received 512 bytes from 10.2.1.1
+At time 10.6119s R1 sent 512 bytes
+At time 10.6241s R5 received 512 bytes from 10.2.1.1
+At time 10.6256s R1 sent 512 bytes
+At time 10.6378s R5 received 512 bytes from 10.2.1.1
+At time 10.6393s R1 sent 512 bytes
+At time 10.6514s R5 received 512 bytes from 10.2.1.1
+At time 10.6529s R1 sent 512 bytes
+At time 10.6651s R5 received 512 bytes from 10.2.1.1
+At time 10.6666s R1 sent 512 bytes
+At time 10.6787s R5 received 512 bytes from 10.2.1.1
+At time 10.6802s R1 sent 512 bytes
+At time 10.6924s R5 received 512 bytes from 10.2.1.1
+At time 10.6939s R1 sent 512 bytes
+At time 10.706s R5 received 512 bytes from 10.2.1.1
+At time 10.7075s R1 sent 512 bytes
+At time 10.7197s R5 received 512 bytes from 10.2.1.1
+At time 10.7212s R1 sent 512 bytes
+At time 10.7333s R5 received 512 bytes from 10.2.1.1
+At time 10.7348s R1 sent 512 bytes
+At time 10.747s R5 received 512 bytes from 10.2.1.1
+At time 10.7485s R1 sent 512 bytes
+At time 10.7606s R5 received 512 bytes from 10.2.1.1
+At time 10.7621s R1 sent 512 bytes
+At time 10.7743s R5 received 512 bytes from 10.2.1.1
+At time 10.7758s R1 sent 512 bytes
+At time 10.788s R5 received 512 bytes from 10.2.1.1
+At time 10.7894s R1 sent 512 bytes
+At time 10.8016s R5 received 512 bytes from 10.2.1.1
+At time 10.8031s R1 sent 512 bytes
+At time 10.8153s R5 received 512 bytes from 10.2.1.1
+At time 10.8167s R1 sent 512 bytes
+At time 10.8289s R5 received 512 bytes from 10.2.1.1
+At time 10.8304s R1 sent 512 bytes
+At time 10.8426s R5 received 512 bytes from 10.2.1.1
+At time 10.8441s R1 sent 512 bytes
+At time 10.8562s R5 received 512 bytes from 10.2.1.1
+At time 10.8577s R1 sent 512 bytes
+At time 10.8699s R5 received 512 bytes from 10.2.1.1
+At time 10.8714s R1 sent 512 bytes
+At time 10.8835s R5 received 512 bytes from 10.2.1.1
+At time 10.885s R1 sent 512 bytes
+At time 10.8972s R5 received 512 bytes from 10.2.1.1
+At time 10.8987s R1 sent 512 bytes
+At time 10.9108s R5 received 512 bytes from 10.2.1.1
+At time 10.9123s R1 sent 512 bytes
+At time 10.9245s R5 received 512 bytes from 10.2.1.1
+At time 10.926s R1 sent 512 bytes
+At time 10.9381s R5 received 512 bytes from 10.2.1.1
+At time 10.9396s R1 sent 512 bytes
+At time 10.9518s R5 received 512 bytes from 10.2.1.1
+At time 10.9533s R1 sent 512 bytes
+At time 10.9654s R5 received 512 bytes from 10.2.1.1
+At time 10.9669s R1 sent 512 bytes
+At time 10.9791s R5 received 512 bytes from 10.2.1.1
+At time 10.9806s R1 sent 512 bytes
+At time 10.9928s R5 received 512 bytes from 10.2.1.1
+At time 10.9942s R1 sent 512 bytes
+At time 11.0064s R5 received 512 bytes from 10.2.1.1
+At time 11.0079s R1 sent 512 bytes
+At time 11.0201s R5 received 512 bytes from 10.2.1.1
+At time 11.0215s R1 sent 512 bytes
+At time 11.0337s R5 received 512 bytes from 10.2.1.1
+At time 11.0352s R1 sent 512 bytes
+At time 11.0474s R5 received 512 bytes from 10.2.1.1
+At time 11.0489s R1 sent 512 bytes
+At time 11.061s R5 received 512 bytes from 10.2.1.1
+At time 11.0625s R1 sent 512 bytes
+At time 11.0747s R5 received 512 bytes from 10.2.1.1
+At time 11.0762s R1 sent 512 bytes
+At time 11.0883s R5 received 512 bytes from 10.2.1.1
+At time 11.0898s R1 sent 512 bytes
+At time 11.102s R5 received 512 bytes from 10.2.1.1
+At time 11.1035s R1 sent 512 bytes
+At time 11.1156s R5 received 512 bytes from 10.2.1.1
+At time 11.1171s R1 sent 512 bytes
+At time 11.1293s R5 received 512 bytes from 10.2.1.1
+At time 11.1308s R1 sent 512 bytes
+At time 11.1429s R5 received 512 bytes from 10.2.1.1
+At time 11.1444s R1 sent 512 bytes
+At time 11.1566s R5 received 512 bytes from 10.2.1.1
+At time 11.1581s R1 sent 512 bytes
+At time 11.1702s R5 received 512 bytes from 10.2.1.1
+At time 11.1717s R1 sent 512 bytes
+At time 11.1839s R5 received 512 bytes from 10.2.1.1
+At time 11.1854s R1 sent 512 bytes
+At time 11.1976s R5 received 512 bytes from 10.2.1.1
+At time 11.199s R1 sent 512 bytes
+At time 11.2112s R5 received 512 bytes from 10.2.1.1
+At time 11.2127s R1 sent 512 bytes
+At time 11.2249s R5 received 512 bytes from 10.2.1.1
+At time 11.2263s R1 sent 512 bytes
+At time 11.2385s R5 received 512 bytes from 10.2.1.1
+At time 11.24s R1 sent 512 bytes
+At time 11.2522s R5 received 512 bytes from 10.2.1.1
+At time 11.2537s R1 sent 512 bytes
+At time 11.2658s R5 received 512 bytes from 10.2.1.1
+At time 11.2673s R1 sent 512 bytes
+At time 11.2795s R5 received 512 bytes from 10.2.1.1
+At time 11.281s R1 sent 512 bytes
+At time 11.2931s R5 received 512 bytes from 10.2.1.1
+At time 11.2946s R1 sent 512 bytes
+At time 11.3068s R5 received 512 bytes from 10.2.1.1
+At time 11.3083s R1 sent 512 bytes
+At time 11.3204s R5 received 512 bytes from 10.2.1.1
+At time 11.3219s R1 sent 512 bytes
+At time 11.3341s R5 received 512 bytes from 10.2.1.1
+At time 11.3356s R1 sent 512 bytes
+At time 11.3477s R5 received 512 bytes from 10.2.1.1
+At time 11.3492s R1 sent 512 bytes
+At time 11.3614s R5 received 512 bytes from 10.2.1.1
+At time 11.3629s R1 sent 512 bytes
+At time 11.375s R5 received 512 bytes from 10.2.1.1
+At time 11.3765s R1 sent 512 bytes
+At time 11.3887s R5 received 512 bytes from 10.2.1.1
+At time 11.3902s R1 sent 512 bytes
+At time 11.4024s R5 received 512 bytes from 10.2.1.1
+At time 11.4038s R1 sent 512 bytes
+At time 11.416s R5 received 512 bytes from 10.2.1.1
+At time 11.4175s R1 sent 512 bytes
+At time 11.4297s R5 received 512 bytes from 10.2.1.1
+At time 11.4311s R1 sent 512 bytes
+At time 11.4433s R5 received 512 bytes from 10.2.1.1
+At time 11.4448s R1 sent 512 bytes
+At time 11.457s R5 received 512 bytes from 10.2.1.1
+At time 11.4585s R1 sent 512 bytes
+At time 11.4706s R5 received 512 bytes from 10.2.1.1
+At time 11.4721s R1 sent 512 bytes
+At time 11.4843s R5 received 512 bytes from 10.2.1.1
+At time 11.4858s R1 sent 512 bytes
+At time 11.4979s R5 received 512 bytes from 10.2.1.1
+At time 11.4994s R1 sent 512 bytes
+At time 11.5116s R5 received 512 bytes from 10.2.1.1
+At time 11.5131s R1 sent 512 bytes
+At time 11.5252s R5 received 512 bytes from 10.2.1.1
+At time 11.5267s R1 sent 512 bytes
+At time 11.5389s R5 received 512 bytes from 10.2.1.1
+At time 11.5404s R1 sent 512 bytes
+At time 11.5525s R5 received 512 bytes from 10.2.1.1
+At time 11.554s R1 sent 512 bytes
+At time 11.5662s R5 received 512 bytes from 10.2.1.1
+At time 11.5677s R1 sent 512 bytes
+At time 11.5798s R5 received 512 bytes from 10.2.1.1
+At time 11.5813s R1 sent 512 bytes
+At time 11.5935s R5 received 512 bytes from 10.2.1.1
+At time 11.595s R1 sent 512 bytes
+At time 11.6072s R5 received 512 bytes from 10.2.1.1
+At time 11.6086s R1 sent 512 bytes
+At time 11.6208s R5 received 512 bytes from 10.2.1.1
+At time 11.6223s R1 sent 512 bytes
+At time 11.6345s R5 received 512 bytes from 10.2.1.1
+At time 11.6359s R1 sent 512 bytes
+At time 11.6481s R5 received 512 bytes from 10.2.1.1
+At time 11.6496s R1 sent 512 bytes
+At time 11.6618s R5 received 512 bytes from 10.2.1.1
+At time 11.6633s R1 sent 512 bytes
+At time 11.6754s R5 received 512 bytes from 10.2.1.1
+At time 11.6769s R1 sent 512 bytes
+At time 11.6891s R5 received 512 bytes from 10.2.1.1
+At time 11.6906s R1 sent 512 bytes
+At time 11.7027s R5 received 512 bytes from 10.2.1.1
+At time 11.7042s R1 sent 512 bytes
+At time 11.7164s R5 received 512 bytes from 10.2.1.1
+At time 11.7179s R1 sent 512 bytes
+At time 11.73s R5 received 512 bytes from 10.2.1.1
+At time 11.7315s R1 sent 512 bytes
+At time 11.7437s R5 received 512 bytes from 10.2.1.1
+At time 11.7452s R1 sent 512 bytes
+At time 11.7573s R5 received 512 bytes from 10.2.1.1
+At time 11.7588s R1 sent 512 bytes
+At time 11.771s R5 received 512 bytes from 10.2.1.1
+At time 11.7725s R1 sent 512 bytes
+At time 11.7846s R5 received 512 bytes from 10.2.1.1
+At time 11.7861s R1 sent 512 bytes
+At time 11.7983s R5 received 512 bytes from 10.2.1.1
+At time 11.7998s R1 sent 512 bytes
+At time 11.812s R5 received 512 bytes from 10.2.1.1
+At time 11.8134s R1 sent 512 bytes
+At time 11.8256s R5 received 512 bytes from 10.2.1.1
+At time 11.8271s R1 sent 512 bytes
+At time 11.8393s R5 received 512 bytes from 10.2.1.1
+At time 11.8407s R1 sent 512 bytes
+At time 11.8529s R5 received 512 bytes from 10.2.1.1
+At time 11.8544s R1 sent 512 bytes
+At time 11.8666s R5 received 512 bytes from 10.2.1.1
+At time 11.8681s R1 sent 512 bytes
+At time 11.8802s R5 received 512 bytes from 10.2.1.1
+At time 11.8817s R1 sent 512 bytes
+At time 11.8939s R5 received 512 bytes from 10.2.1.1
+At time 11.8954s R1 sent 512 bytes
+At time 11.9075s R5 received 512 bytes from 10.2.1.1
+At time 11.909s R1 sent 512 bytes
+At time 11.9212s R5 received 512 bytes from 10.2.1.1
+At time 11.9227s R1 sent 512 bytes
+At time 11.9348s R5 received 512 bytes from 10.2.1.1
+At time 11.9363s R1 sent 512 bytes
+At time 11.9485s R5 received 512 bytes from 10.2.1.1
+At time 11.95s R1 sent 512 bytes
+At time 11.9621s R5 received 512 bytes from 10.2.1.1
+At time 11.9636s R1 sent 512 bytes
+At time 11.9758s R5 received 512 bytes from 10.2.1.1
+At time 11.9773s R1 sent 512 bytes
+At time 11.9894s R5 received 512 bytes from 10.2.1.1
+At time 11.9909s R1 sent 512 bytes
+At time 12.0031s R5 received 512 bytes from 10.2.1.1
+At time 12.0046s R1 sent 512 bytes
+At time 12.0168s R5 received 512 bytes from 10.2.1.1
+At time 12.0182s R1 sent 512 bytes
+At time 12.0304s R5 received 512 bytes from 10.2.1.1
+At time 12.0319s R1 sent 512 bytes
+At time 12.0441s R5 received 512 bytes from 10.2.1.1
+At time 12.0455s R1 sent 512 bytes
+At time 12.0577s R5 received 512 bytes from 10.2.1.1
+At time 12.0592s R1 sent 512 bytes
+At time 12.0714s R5 received 512 bytes from 10.2.1.1
+At time 12.0729s R1 sent 512 bytes
+At time 12.085s R5 received 512 bytes from 10.2.1.1
+At time 12.0865s R1 sent 512 bytes
+At time 12.0987s R5 received 512 bytes from 10.2.1.1
+At time 12.1002s R1 sent 512 bytes
+At time 12.1123s R5 received 512 bytes from 10.2.1.1
+At time 12.1138s R1 sent 512 bytes
+At time 12.126s R5 received 512 bytes from 10.2.1.1
+At time 12.1275s R1 sent 512 bytes
+At time 12.1396s R5 received 512 bytes from 10.2.1.1
+At time 12.1411s R1 sent 512 bytes
+At time 12.1533s R5 received 512 bytes from 10.2.1.1
+At time 12.1548s R1 sent 512 bytes
+At time 12.1669s R5 received 512 bytes from 10.2.1.1
+At time 12.1684s R1 sent 512 bytes
+At time 12.1806s R5 received 512 bytes from 10.2.1.1
+At time 12.1821s R1 sent 512 bytes
+At time 12.1942s R5 received 512 bytes from 10.2.1.1
+At time 12.1957s R1 sent 512 bytes
+At time 12.2079s R5 received 512 bytes from 10.2.1.1
+At time 12.2094s R1 sent 512 bytes
+At time 12.2216s R5 received 512 bytes from 10.2.1.1
+At time 12.223s R1 sent 512 bytes
+At time 12.2352s R5 received 512 bytes from 10.2.1.1
+At time 12.2367s R1 sent 512 bytes
+At time 12.2489s R5 received 512 bytes from 10.2.1.1
+At time 12.2503s R1 sent 512 bytes
+At time 12.2625s R5 received 512 bytes from 10.2.1.1
+At time 12.264s R1 sent 512 bytes
+At time 12.2762s R5 received 512 bytes from 10.2.1.1
+At time 12.2777s R1 sent 512 bytes
+At time 12.2898s R5 received 512 bytes from 10.2.1.1
+At time 12.2913s R1 sent 512 bytes
+At time 12.3035s R5 received 512 bytes from 10.2.1.1
+At time 12.305s R1 sent 512 bytes
+At time 12.3171s R5 received 512 bytes from 10.2.1.1
+At time 12.3186s R1 sent 512 bytes
+At time 12.3308s R5 received 512 bytes from 10.2.1.1
+At time 12.3323s R1 sent 512 bytes
+At time 12.3444s R5 received 512 bytes from 10.2.1.1
+At time 12.3459s R1 sent 512 bytes
+At time 12.3581s R5 received 512 bytes from 10.2.1.1
+At time 12.3596s R1 sent 512 bytes
+At time 12.3717s R5 received 512 bytes from 10.2.1.1
+At time 12.3732s R1 sent 512 bytes
+At time 12.3854s R5 received 512 bytes from 10.2.1.1
+At time 12.3869s R1 sent 512 bytes
+At time 12.399s R5 received 512 bytes from 10.2.1.1
+At time 12.4005s R1 sent 512 bytes
+At time 12.4127s R5 received 512 bytes from 10.2.1.1
+At time 12.4142s R1 sent 512 bytes
+At time 12.4264s R5 received 512 bytes from 10.2.1.1
+At time 12.4278s R1 sent 512 bytes
+At time 12.44s R5 received 512 bytes from 10.2.1.1
+At time 12.4415s R1 sent 512 bytes
+At time 12.4537s R5 received 512 bytes from 10.2.1.1
+At time 12.4551s R1 sent 512 bytes
+At time 12.4673s R5 received 512 bytes from 10.2.1.1
+At time 12.4688s R1 sent 512 bytes
+At time 12.481s R5 received 512 bytes from 10.2.1.1
+At time 12.4825s R1 sent 512 bytes
+At time 12.4946s R5 received 512 bytes from 10.2.1.1
+At time 12.4961s R1 sent 512 bytes
+At time 12.5083s R5 received 512 bytes from 10.2.1.1
+At time 12.5098s R1 sent 512 bytes
+At time 12.5219s R5 received 512 bytes from 10.2.1.1
+At time 12.5234s R1 sent 512 bytes
+At time 12.5356s R5 received 512 bytes from 10.2.1.1
+At time 12.5371s R1 sent 512 bytes
+At time 12.5492s R5 received 512 bytes from 10.2.1.1
+At time 12.5507s R1 sent 512 bytes
+At time 12.5629s R5 received 512 bytes from 10.2.1.1
+At time 12.5644s R1 sent 512 bytes
+At time 12.5765s R5 received 512 bytes from 10.2.1.1
+At time 12.578s R1 sent 512 bytes
+At time 12.5902s R5 received 512 bytes from 10.2.1.1
+At time 12.5917s R1 sent 512 bytes
+At time 12.6038s R5 received 512 bytes from 10.2.1.1
+At time 12.6053s R1 sent 512 bytes
+At time 12.6175s R5 received 512 bytes from 10.2.1.1
+At time 12.619s R1 sent 512 bytes
+At time 12.6312s R5 received 512 bytes from 10.2.1.1
+At time 12.6326s R1 sent 512 bytes
+At time 12.6448s R5 received 512 bytes from 10.2.1.1
+At time 12.6463s R1 sent 512 bytes
+At time 12.6585s R5 received 512 bytes from 10.2.1.1
+At time 12.6599s R1 sent 512 bytes
+At time 12.6721s R5 received 512 bytes from 10.2.1.1
+At time 12.6736s R1 sent 512 bytes
+At time 12.6858s R5 received 512 bytes from 10.2.1.1
+At time 12.6873s R1 sent 512 bytes
+At time 12.6994s R5 received 512 bytes from 10.2.1.1
+At time 12.7009s R1 sent 512 bytes
+At time 12.7131s R5 received 512 bytes from 10.2.1.1
+At time 12.7146s R1 sent 512 bytes
+At time 12.7267s R5 received 512 bytes from 10.2.1.1
+At time 12.7282s R1 sent 512 bytes
+At time 12.7404s R5 received 512 bytes from 10.2.1.1
+At time 12.7419s R1 sent 512 bytes
+At time 12.754s R5 received 512 bytes from 10.2.1.1
+At time 12.7555s R1 sent 512 bytes
+At time 12.7677s R5 received 512 bytes from 10.2.1.1
+At time 12.7692s R1 sent 512 bytes
+At time 12.7813s R5 received 512 bytes from 10.2.1.1
+At time 12.7828s R1 sent 512 bytes
+At time 12.795s R5 received 512 bytes from 10.2.1.1
+At time 12.7965s R1 sent 512 bytes
+At time 12.8086s R5 received 512 bytes from 10.2.1.1
+At time 12.8101s R1 sent 512 bytes
+At time 12.8223s R5 received 512 bytes from 10.2.1.1
+At time 12.8238s R1 sent 512 bytes
+At time 12.836s R5 received 512 bytes from 10.2.1.1
+At time 12.8374s R1 sent 512 bytes
+At time 12.8496s R5 received 512 bytes from 10.2.1.1
+At time 12.8511s R1 sent 512 bytes
+At time 12.8633s R5 received 512 bytes from 10.2.1.1
+At time 12.8647s R1 sent 512 bytes
+At time 12.8769s R5 received 512 bytes from 10.2.1.1
+At time 12.8784s R1 sent 512 bytes
+At time 12.8906s R5 received 512 bytes from 10.2.1.1
+At time 12.8921s R1 sent 512 bytes
+At time 12.9042s R5 received 512 bytes from 10.2.1.1
+At time 12.9057s R1 sent 512 bytes
+At time 12.9179s R5 received 512 bytes from 10.2.1.1
+At time 12.9194s R1 sent 512 bytes
+At time 12.9315s R5 received 512 bytes from 10.2.1.1
+At time 12.933s R1 sent 512 bytes
+At time 12.9452s R5 received 512 bytes from 10.2.1.1
+At time 12.9467s R1 sent 512 bytes
+At time 12.9588s R5 received 512 bytes from 10.2.1.1
+At time 12.9603s R1 sent 512 bytes
+At time 12.9725s R5 received 512 bytes from 10.2.1.1
+At time 12.974s R1 sent 512 bytes
+At time 12.9861s R5 received 512 bytes from 10.2.1.1
+At time 12.9876s R1 sent 512 bytes
+At time 12.9998s R5 received 512 bytes from 10.2.1.1
+At time 13.0013s R1 sent 512 bytes
+At time 13.0134s R5 received 512 bytes from 10.2.1.1
+At time 13.0149s R1 sent 512 bytes
+At time 13.0271s R5 received 512 bytes from 10.2.1.1
+At time 13.0286s R1 sent 512 bytes
+At time 13.0408s R5 received 512 bytes from 10.2.1.1
+At time 13.0422s R1 sent 512 bytes
+At time 13.0544s R5 received 512 bytes from 10.2.1.1
+At time 13.0559s R1 sent 512 bytes
+At time 13.0681s R5 received 512 bytes from 10.2.1.1
+At time 13.0695s R1 sent 512 bytes
+At time 13.0817s R5 received 512 bytes from 10.2.1.1
+At time 13.0832s R1 sent 512 bytes
+At time 13.0954s R5 received 512 bytes from 10.2.1.1
+At time 13.0969s R1 sent 512 bytes
+At time 13.109s R5 received 512 bytes from 10.2.1.1
+At time 13.1105s R1 sent 512 bytes
+At time 13.1227s R5 received 512 bytes from 10.2.1.1
+At time 13.1242s R1 sent 512 bytes
+At time 13.1363s R5 received 512 bytes from 10.2.1.1
+At time 13.1378s R1 sent 512 bytes
+At time 13.15s R5 received 512 bytes from 10.2.1.1
+At time 13.1515s R1 sent 512 bytes
+At time 13.1636s R5 received 512 bytes from 10.2.1.1
+At time 13.1651s R1 sent 512 bytes
+At time 13.1773s R5 received 512 bytes from 10.2.1.1
+At time 13.1788s R1 sent 512 bytes
+At time 13.1909s R5 received 512 bytes from 10.2.1.1
+At time 13.1924s R1 sent 512 bytes
+At time 13.2046s R5 received 512 bytes from 10.2.1.1
+At time 13.2061s R1 sent 512 bytes
+At time 13.2182s R5 received 512 bytes from 10.2.1.1
+At time 13.2197s R1 sent 512 bytes
+At time 13.2319s R5 received 512 bytes from 10.2.1.1
+At time 13.2334s R1 sent 512 bytes
+At time 13.2456s R5 received 512 bytes from 10.2.1.1
+At time 13.247s R1 sent 512 bytes
+At time 13.2592s R5 received 512 bytes from 10.2.1.1
+At time 13.2607s R1 sent 512 bytes
+At time 13.2729s R5 received 512 bytes from 10.2.1.1
+At time 13.2743s R1 sent 512 bytes
+At time 13.2865s R5 received 512 bytes from 10.2.1.1
+At time 13.288s R1 sent 512 bytes
+At time 13.3002s R5 received 512 bytes from 10.2.1.1
+At time 13.3017s R1 sent 512 bytes
+At time 13.3138s R5 received 512 bytes from 10.2.1.1
+At time 13.3153s R1 sent 512 bytes
+At time 13.3275s R5 received 512 bytes from 10.2.1.1
+At time 13.329s R1 sent 512 bytes
+At time 13.3411s R5 received 512 bytes from 10.2.1.1
+At time 13.3426s R1 sent 512 bytes
+At time 13.3548s R5 received 512 bytes from 10.2.1.1
+At time 13.3563s R1 sent 512 bytes
+At time 13.3684s R5 received 512 bytes from 10.2.1.1
+At time 13.3699s R1 sent 512 bytes
+At time 13.3821s R5 received 512 bytes from 10.2.1.1
+At time 13.3836s R1 sent 512 bytes
+At time 13.3957s R5 received 512 bytes from 10.2.1.1
+At time 13.3972s R1 sent 512 bytes
+At time 13.4094s R5 received 512 bytes from 10.2.1.1
+At time 13.4109s R1 sent 512 bytes
+At time 13.423s R5 received 512 bytes from 10.2.1.1
+At time 13.4245s R1 sent 512 bytes
+At time 13.4367s R5 received 512 bytes from 10.2.1.1
+At time 13.4382s R1 sent 512 bytes
+At time 13.4504s R5 received 512 bytes from 10.2.1.1
+At time 13.4518s R1 sent 512 bytes
+At time 13.464s R5 received 512 bytes from 10.2.1.1
+At time 13.4655s R1 sent 512 bytes
+At time 13.4777s R5 received 512 bytes from 10.2.1.1
+At time 13.4791s R1 sent 512 bytes
+At time 13.4913s R5 received 512 bytes from 10.2.1.1
+At time 13.4928s R1 sent 512 bytes
+At time 13.505s R5 received 512 bytes from 10.2.1.1
+At time 13.5065s R1 sent 512 bytes
+At time 13.5186s R5 received 512 bytes from 10.2.1.1
+At time 13.5201s R1 sent 512 bytes
+At time 13.5323s R5 received 512 bytes from 10.2.1.1
+At time 13.5338s R1 sent 512 bytes
+At time 13.5459s R5 received 512 bytes from 10.2.1.1
+At time 13.5474s R1 sent 512 bytes
+At time 13.5596s R5 received 512 bytes from 10.2.1.1
+At time 13.5611s R1 sent 512 bytes
+At time 13.5732s R5 received 512 bytes from 10.2.1.1
+At time 13.5747s R1 sent 512 bytes
+At time 13.5869s R5 received 512 bytes from 10.2.1.1
+At time 13.5884s R1 sent 512 bytes
+At time 13.6005s R5 received 512 bytes from 10.2.1.1
+At time 13.602s R1 sent 512 bytes
+At time 13.6142s R5 received 512 bytes from 10.2.1.1
+At time 13.6157s R1 sent 512 bytes
+At time 13.6278s R5 received 512 bytes from 10.2.1.1
+At time 13.6293s R1 sent 512 bytes
+At time 13.6415s R5 received 512 bytes from 10.2.1.1
+At time 13.643s R1 sent 512 bytes
+At time 13.6552s R5 received 512 bytes from 10.2.1.1
+At time 13.6566s R1 sent 512 bytes
+At time 13.6688s R5 received 512 bytes from 10.2.1.1
+At time 13.6703s R1 sent 512 bytes
+At time 13.6825s R5 received 512 bytes from 10.2.1.1
+At time 13.6839s R1 sent 512 bytes
+At time 13.6961s R5 received 512 bytes from 10.2.1.1
+At time 13.6976s R1 sent 512 bytes
+At time 13.7098s R5 received 512 bytes from 10.2.1.1
+At time 13.7113s R1 sent 512 bytes
+At time 13.7234s R5 received 512 bytes from 10.2.1.1
+At time 13.7249s R1 sent 512 bytes
+At time 13.7371s R5 received 512 bytes from 10.2.1.1
+At time 13.7386s R1 sent 512 bytes
+At time 13.7507s R5 received 512 bytes from 10.2.1.1
+At time 13.7522s R1 sent 512 bytes
+At time 13.7644s R5 received 512 bytes from 10.2.1.1
+At time 13.7659s R1 sent 512 bytes
+At time 13.778s R5 received 512 bytes from 10.2.1.1
+At time 13.7795s R1 sent 512 bytes
+At time 13.7917s R5 received 512 bytes from 10.2.1.1
+At time 13.7932s R1 sent 512 bytes
+At time 13.8053s R5 received 512 bytes from 10.2.1.1
+At time 13.8068s R1 sent 512 bytes
+At time 13.819s R5 received 512 bytes from 10.2.1.1
+At time 13.8205s R1 sent 512 bytes
+At time 13.8326s R5 received 512 bytes from 10.2.1.1
+At time 13.8341s R1 sent 512 bytes
+At time 13.8463s R5 received 512 bytes from 10.2.1.1
+At time 13.8478s R1 sent 512 bytes
+At time 13.86s R5 received 512 bytes from 10.2.1.1
+At time 13.8614s R1 sent 512 bytes
+At time 13.8736s R5 received 512 bytes from 10.2.1.1
+At time 13.8751s R1 sent 512 bytes
+At time 13.8873s R5 received 512 bytes from 10.2.1.1
+At time 13.8887s R1 sent 512 bytes
+At time 13.9009s R5 received 512 bytes from 10.2.1.1
+At time 13.9024s R1 sent 512 bytes
+At time 13.9146s R5 received 512 bytes from 10.2.1.1
+At time 13.9161s R1 sent 512 bytes
+At time 13.9282s R5 received 512 bytes from 10.2.1.1
+At time 13.9297s R1 sent 512 bytes
+At time 13.9419s R5 received 512 bytes from 10.2.1.1
+At time 13.9434s R1 sent 512 bytes
+At time 13.9555s R5 received 512 bytes from 10.2.1.1
+At time 13.957s R1 sent 512 bytes
+At time 13.9692s R5 received 512 bytes from 10.2.1.1
+At time 13.9707s R1 sent 512 bytes
+At time 13.9828s R5 received 512 bytes from 10.2.1.1
+At time 13.9843s R1 sent 512 bytes
+At time 13.9965s R5 received 512 bytes from 10.2.1.1
+At time 13.998s R1 sent 512 bytes
+At time 14.0101s R5 received 512 bytes from 10.2.1.1
+At time 14.0116s R1 sent 512 bytes
+At time 14.0238s R5 received 512 bytes from 10.2.1.1
+At time 14.0253s R1 sent 512 bytes
+At time 14.0374s R5 received 512 bytes from 10.2.1.1
+At time 14.0389s R1 sent 512 bytes
+At time 14.0511s R5 received 512 bytes from 10.2.1.1
+At time 14.0526s R1 sent 512 bytes
+At time 14.0648s R5 received 512 bytes from 10.2.1.1
+At time 14.0662s R1 sent 512 bytes
+At time 14.0784s R5 received 512 bytes from 10.2.1.1
+At time 14.0799s R1 sent 512 bytes
+At time 14.0921s R5 received 512 bytes from 10.2.1.1
+At time 14.0935s R1 sent 512 bytes
+At time 14.1057s R5 received 512 bytes from 10.2.1.1
+At time 14.1072s R1 sent 512 bytes
+At time 14.1194s R5 received 512 bytes from 10.2.1.1
+At time 14.1209s R1 sent 512 bytes
+At time 14.133s R5 received 512 bytes from 10.2.1.1
+At time 14.1345s R1 sent 512 bytes
+At time 14.1467s R5 received 512 bytes from 10.2.1.1
+At time 14.1482s R1 sent 512 bytes
+At time 14.1603s R5 received 512 bytes from 10.2.1.1
+At time 14.1618s R1 sent 512 bytes
+At time 14.174s R5 received 512 bytes from 10.2.1.1
+At time 14.1755s R1 sent 512 bytes
+At time 14.1876s R5 received 512 bytes from 10.2.1.1
+At time 14.1891s R1 sent 512 bytes
+At time 14.2013s R5 received 512 bytes from 10.2.1.1
+At time 14.2028s R1 sent 512 bytes
+At time 14.2149s R5 received 512 bytes from 10.2.1.1
+At time 14.2164s R1 sent 512 bytes
+At time 14.2286s R5 received 512 bytes from 10.2.1.1
+At time 14.2301s R1 sent 512 bytes
+At time 14.2422s R5 received 512 bytes from 10.2.1.1
+At time 14.2437s R1 sent 512 bytes
+At time 14.2559s R5 received 512 bytes from 10.2.1.1
+At time 14.2574s R1 sent 512 bytes
+At time 14.2696s R5 received 512 bytes from 10.2.1.1
+At time 14.271s R1 sent 512 bytes
+At time 14.2832s R5 received 512 bytes from 10.2.1.1
+At time 14.2847s R1 sent 512 bytes
+At time 14.2969s R5 received 512 bytes from 10.2.1.1
+At time 14.2983s R1 sent 512 bytes
+At time 14.3105s R5 received 512 bytes from 10.2.1.1
+At time 14.312s R1 sent 512 bytes
+At time 14.3242s R5 received 512 bytes from 10.2.1.1
+At time 14.3257s R1 sent 512 bytes
+At time 14.3378s R5 received 512 bytes from 10.2.1.1
+At time 14.3393s R1 sent 512 bytes
+At time 14.3515s R5 received 512 bytes from 10.2.1.1
+At time 14.353s R1 sent 512 bytes
+At time 14.3651s R5 received 512 bytes from 10.2.1.1
+At time 14.3666s R1 sent 512 bytes
+At time 14.3788s R5 received 512 bytes from 10.2.1.1
+At time 14.3803s R1 sent 512 bytes
+At time 14.3924s R5 received 512 bytes from 10.2.1.1
+At time 14.3939s R1 sent 512 bytes
+At time 14.4061s R5 received 512 bytes from 10.2.1.1
+At time 14.4076s R1 sent 512 bytes
+At time 14.4197s R5 received 512 bytes from 10.2.1.1
+At time 14.4212s R1 sent 512 bytes
+At time 14.4334s R5 received 512 bytes from 10.2.1.1
+At time 14.4349s R1 sent 512 bytes
+At time 14.447s R5 received 512 bytes from 10.2.1.1
+At time 14.4485s R1 sent 512 bytes
+At time 14.4607s R5 received 512 bytes from 10.2.1.1
+At time 14.4622s R1 sent 512 bytes
+At time 14.4744s R5 received 512 bytes from 10.2.1.1
+At time 14.4758s R1 sent 512 bytes
+At time 14.488s R5 received 512 bytes from 10.2.1.1
+At time 14.4895s R1 sent 512 bytes
+At time 14.5017s R5 received 512 bytes from 10.2.1.1
+At time 14.5031s R1 sent 512 bytes
+At time 14.5153s R5 received 512 bytes from 10.2.1.1
+At time 14.5168s R1 sent 512 bytes
+At time 14.529s R5 received 512 bytes from 10.2.1.1
+At time 14.5305s R1 sent 512 bytes
+At time 14.5426s R5 received 512 bytes from 10.2.1.1
+At time 14.5441s R1 sent 512 bytes
+At time 14.5563s R5 received 512 bytes from 10.2.1.1
+At time 14.5578s R1 sent 512 bytes
+At time 14.5699s R5 received 512 bytes from 10.2.1.1
+At time 14.5714s R1 sent 512 bytes
+At time 14.5836s R5 received 512 bytes from 10.2.1.1
+At time 14.5851s R1 sent 512 bytes
+At time 14.5972s R5 received 512 bytes from 10.2.1.1
+At time 14.5987s R1 sent 512 bytes
+At time 14.6109s R5 received 512 bytes from 10.2.1.1
+At time 14.6124s R1 sent 512 bytes
+At time 14.6245s R5 received 512 bytes from 10.2.1.1
+At time 14.626s R1 sent 512 bytes
+At time 14.6382s R5 received 512 bytes from 10.2.1.1
+At time 14.6397s R1 sent 512 bytes
+At time 14.6518s R5 received 512 bytes from 10.2.1.1
+At time 14.6533s R1 sent 512 bytes
+At time 14.6655s R5 received 512 bytes from 10.2.1.1
+At time 14.667s R1 sent 512 bytes
+At time 14.6792s R5 received 512 bytes from 10.2.1.1
+At time 14.6806s R1 sent 512 bytes
+At time 14.6928s R5 received 512 bytes from 10.2.1.1
+At time 14.6943s R1 sent 512 bytes
+At time 14.7065s R5 received 512 bytes from 10.2.1.1
+At time 14.7079s R1 sent 512 bytes
+At time 14.7201s R5 received 512 bytes from 10.2.1.1
+At time 14.7216s R1 sent 512 bytes
+At time 14.7338s R5 received 512 bytes from 10.2.1.1
+At time 14.7353s R1 sent 512 bytes
+At time 14.7474s R5 received 512 bytes from 10.2.1.1
+At time 14.7489s R1 sent 512 bytes
+At time 14.7611s R5 received 512 bytes from 10.2.1.1
+At time 14.7626s R1 sent 512 bytes
+At time 14.7747s R5 received 512 bytes from 10.2.1.1
+At time 14.7762s R1 sent 512 bytes
+At time 14.7884s R5 received 512 bytes from 10.2.1.1
+At time 14.7899s R1 sent 512 bytes
+At time 14.802s R5 received 512 bytes from 10.2.1.1
+At time 14.8035s R1 sent 512 bytes
+At time 14.8157s R5 received 512 bytes from 10.2.1.1
+At time 14.8172s R1 sent 512 bytes
+At time 14.8293s R5 received 512 bytes from 10.2.1.1
+At time 14.8308s R1 sent 512 bytes
+At time 14.843s R5 received 512 bytes from 10.2.1.1
+At time 14.8445s R1 sent 512 bytes
+At time 14.8566s R5 received 512 bytes from 10.2.1.1
+At time 14.8581s R1 sent 512 bytes
+At time 14.8703s R5 received 512 bytes from 10.2.1.1
+At time 14.8718s R1 sent 512 bytes
+At time 14.884s R5 received 512 bytes from 10.2.1.1
+At time 14.8854s R1 sent 512 bytes
+At time 14.8976s R5 received 512 bytes from 10.2.1.1
+At time 14.8991s R1 sent 512 bytes
+At time 14.9113s R5 received 512 bytes from 10.2.1.1
+At time 14.9127s R1 sent 512 bytes
+At time 14.9249s R5 received 512 bytes from 10.2.1.1
+At time 14.9264s R1 sent 512 bytes
+At time 14.9386s R5 received 512 bytes from 10.2.1.1
+At time 14.9401s R1 sent 512 bytes
+At time 14.9522s R5 received 512 bytes from 10.2.1.1
+At time 14.9537s R1 sent 512 bytes
+At time 14.9659s R5 received 512 bytes from 10.2.1.1
+At time 14.9674s R1 sent 512 bytes
+At time 14.9795s R5 received 512 bytes from 10.2.1.1
+At time 14.981s R1 sent 512 bytes
+At time 14.9932s R5 received 512 bytes from 10.2.1.1
+At time 14.9947s R1 sent 512 bytes

@@ -1,0 +1,3424 @@
+-- Configuring done (9.8s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/pavan_kumar/ns-3.48/cmake-cache
+[0/4] Re-checking globbed directories...
+[2/5] Linking CXX executable /home/pavan_kumar/ns-3.48/build/scratch/ns3.48-bgp_partD-default
+Starting Inter-AS routing simulation - Part D (link failure/recovery on AS1-AS4)...
+At time 1.00819s client sent 512 bytes
+At time 1.00941s server received 512 bytes from 192.168.4.1
+At time 1.01638s client sent 512 bytes
+At time 1.0176s server received 512 bytes from 192.168.4.1
+At time 1.02458s client sent 512 bytes
+At time 1.02579s server received 512 bytes from 192.168.4.1
+At time 1.03277s client sent 512 bytes
+At time 1.03398s server received 512 bytes from 192.168.4.1
+At time 1.04096s client sent 512 bytes
+At time 1.04218s server received 512 bytes from 192.168.4.1
+At time 1.04915s client sent 512 bytes
+At time 1.05037s server received 512 bytes from 192.168.4.1
+At time 1.05734s client sent 512 bytes
+At time 1.05856s server received 512 bytes from 192.168.4.1
+At time 1.06554s client sent 512 bytes
+At time 1.06675s server received 512 bytes from 192.168.4.1
+At time 1.07373s client sent 512 bytes
+At time 1.07494s server received 512 bytes from 192.168.4.1
+At time 1.08192s client sent 512 bytes
+At time 1.08314s server received 512 bytes from 192.168.4.1
+At time 1.09011s client sent 512 bytes
+At time 1.09133s server received 512 bytes from 192.168.4.1
+At time 1.0983s client sent 512 bytes
+At time 1.09952s server received 512 bytes from 192.168.4.1
+At time 1.1065s client sent 512 bytes
+At time 1.10771s server received 512 bytes from 192.168.4.1
+At time 1.11469s client sent 512 bytes
+At time 1.1159s server received 512 bytes from 192.168.4.1
+At time 1.12288s client sent 512 bytes
+At time 1.1241s server received 512 bytes from 192.168.4.1
+At time 1.13107s client sent 512 bytes
+At time 1.13229s server received 512 bytes from 192.168.4.1
+At time 1.13926s client sent 512 bytes
+At time 1.14048s server received 512 bytes from 192.168.4.1
+At time 1.14746s client sent 512 bytes
+At time 1.14867s server received 512 bytes from 192.168.4.1
+At time 1.15565s client sent 512 bytes
+At time 1.15686s server received 512 bytes from 192.168.4.1
+At time 1.16384s client sent 512 bytes
+At time 1.16506s server received 512 bytes from 192.168.4.1
+At time 1.17203s client sent 512 bytes
+At time 1.17325s server received 512 bytes from 192.168.4.1
+At time 1.18022s client sent 512 bytes
+At time 1.18144s server received 512 bytes from 192.168.4.1
+At time 1.18842s client sent 512 bytes
+At time 1.18963s server received 512 bytes from 192.168.4.1
+At time 1.19661s client sent 512 bytes
+At time 1.19782s server received 512 bytes from 192.168.4.1
+At time 1.2048s client sent 512 bytes
+At time 1.20602s server received 512 bytes from 192.168.4.1
+At time 1.21299s client sent 512 bytes
+At time 1.21421s server received 512 bytes from 192.168.4.1
+At time 1.22118s client sent 512 bytes
+At time 1.2224s server received 512 bytes from 192.168.4.1
+At time 1.22938s client sent 512 bytes
+At time 1.23059s server received 512 bytes from 192.168.4.1
+At time 1.23757s client sent 512 bytes
+At time 1.23878s server received 512 bytes from 192.168.4.1
+At time 1.24576s client sent 512 bytes
+At time 1.24698s server received 512 bytes from 192.168.4.1
+At time 1.25395s client sent 512 bytes
+At time 1.25517s server received 512 bytes from 192.168.4.1
+At time 1.26214s client sent 512 bytes
+At time 1.26336s server received 512 bytes from 192.168.4.1
+At time 1.27034s client sent 512 bytes
+At time 1.27155s server received 512 bytes from 192.168.4.1
+At time 1.27853s client sent 512 bytes
+At time 1.27974s server received 512 bytes from 192.168.4.1
+At time 1.28672s client sent 512 bytes
+At time 1.28794s server received 512 bytes from 192.168.4.1
+At time 1.29491s client sent 512 bytes
+At time 1.29613s server received 512 bytes from 192.168.4.1
+At time 1.3031s client sent 512 bytes
+At time 1.30432s server received 512 bytes from 192.168.4.1
+At time 1.3113s client sent 512 bytes
+At time 1.31251s server received 512 bytes from 192.168.4.1
+At time 1.31949s client sent 512 bytes
+At time 1.3207s server received 512 bytes from 192.168.4.1
+At time 1.32768s client sent 512 bytes
+At time 1.3289s server received 512 bytes from 192.168.4.1
+At time 1.33587s client sent 512 bytes
+At time 1.33709s server received 512 bytes from 192.168.4.1
+At time 1.34406s client sent 512 bytes
+At time 1.34528s server received 512 bytes from 192.168.4.1
+At time 1.35226s client sent 512 bytes
+At time 1.35347s server received 512 bytes from 192.168.4.1
+At time 1.36045s client sent 512 bytes
+At time 1.36166s server received 512 bytes from 192.168.4.1
+At time 1.36864s client sent 512 bytes
+At time 1.36986s server received 512 bytes from 192.168.4.1
+At time 1.37683s client sent 512 bytes
+At time 1.37805s server received 512 bytes from 192.168.4.1
+At time 1.38502s client sent 512 bytes
+At time 1.38624s server received 512 bytes from 192.168.4.1
+At time 1.39322s client sent 512 bytes
+At time 1.39443s server received 512 bytes from 192.168.4.1
+At time 1.40141s client sent 512 bytes
+At time 1.40262s server received 512 bytes from 192.168.4.1
+At time 1.4096s client sent 512 bytes
+At time 1.41082s server received 512 bytes from 192.168.4.1
+At time 1.41779s client sent 512 bytes
+At time 1.41901s server received 512 bytes from 192.168.4.1
+At time 1.42598s client sent 512 bytes
+At time 1.4272s server received 512 bytes from 192.168.4.1
+At time 1.43418s client sent 512 bytes
+At time 1.43539s server received 512 bytes from 192.168.4.1
+At time 1.44237s client sent 512 bytes
+At time 1.44358s server received 512 bytes from 192.168.4.1
+At time 1.45056s client sent 512 bytes
+At time 1.45178s server received 512 bytes from 192.168.4.1
+At time 1.45875s client sent 512 bytes
+At time 1.45997s server received 512 bytes from 192.168.4.1
+At time 1.46694s client sent 512 bytes
+At time 1.46816s server received 512 bytes from 192.168.4.1
+At time 1.47514s client sent 512 bytes
+At time 1.47635s server received 512 bytes from 192.168.4.1
+At time 1.48333s client sent 512 bytes
+At time 1.48454s server received 512 bytes from 192.168.4.1
+At time 1.49152s client sent 512 bytes
+At time 1.49274s server received 512 bytes from 192.168.4.1
+At time 1.49971s client sent 512 bytes
+At time 1.50093s server received 512 bytes from 192.168.4.1
+At time 1.5079s client sent 512 bytes
+At time 1.50912s server received 512 bytes from 192.168.4.1
+At time 1.5161s client sent 512 bytes
+At time 1.51731s server received 512 bytes from 192.168.4.1
+At time 1.52429s client sent 512 bytes
+At time 1.5255s server received 512 bytes from 192.168.4.1
+At time 1.53248s client sent 512 bytes
+At time 1.5337s server received 512 bytes from 192.168.4.1
+At time 1.54067s client sent 512 bytes
+At time 1.54189s server received 512 bytes from 192.168.4.1
+At time 1.54886s client sent 512 bytes
+At time 1.55008s server received 512 bytes from 192.168.4.1
+At time 1.55706s client sent 512 bytes
+At time 1.55827s server received 512 bytes from 192.168.4.1
+At time 1.56525s client sent 512 bytes
+At time 1.56646s server received 512 bytes from 192.168.4.1
+At time 1.57344s client sent 512 bytes
+At time 1.57466s server received 512 bytes from 192.168.4.1
+At time 1.58163s client sent 512 bytes
+At time 1.58285s server received 512 bytes from 192.168.4.1
+At time 1.58982s client sent 512 bytes
+At time 1.59104s server received 512 bytes from 192.168.4.1
+At time 1.59802s client sent 512 bytes
+At time 1.59923s server received 512 bytes from 192.168.4.1
+At time 1.60621s client sent 512 bytes
+At time 1.60742s server received 512 bytes from 192.168.4.1
+At time 1.6144s client sent 512 bytes
+At time 1.61562s server received 512 bytes from 192.168.4.1
+At time 1.62259s client sent 512 bytes
+At time 1.62381s server received 512 bytes from 192.168.4.1
+At time 1.63078s client sent 512 bytes
+At time 1.632s server received 512 bytes from 192.168.4.1
+At time 1.63898s client sent 512 bytes
+At time 1.64019s server received 512 bytes from 192.168.4.1
+At time 1.64717s client sent 512 bytes
+At time 1.64838s server received 512 bytes from 192.168.4.1
+At time 1.65536s client sent 512 bytes
+At time 1.65658s server received 512 bytes from 192.168.4.1
+At time 1.66355s client sent 512 bytes
+At time 1.66477s server received 512 bytes from 192.168.4.1
+At time 1.67174s client sent 512 bytes
+At time 1.67296s server received 512 bytes from 192.168.4.1
+At time 1.67994s client sent 512 bytes
+At time 1.68115s server received 512 bytes from 192.168.4.1
+At time 1.68813s client sent 512 bytes
+At time 1.68934s server received 512 bytes from 192.168.4.1
+At time 1.69632s client sent 512 bytes
+At time 1.69754s server received 512 bytes from 192.168.4.1
+At time 1.70451s client sent 512 bytes
+At time 1.70573s server received 512 bytes from 192.168.4.1
+At time 1.7127s client sent 512 bytes
+At time 1.71392s server received 512 bytes from 192.168.4.1
+At time 1.7209s client sent 512 bytes
+At time 1.72211s server received 512 bytes from 192.168.4.1
+At time 1.72909s client sent 512 bytes
+At time 1.7303s server received 512 bytes from 192.168.4.1
+At time 1.73728s client sent 512 bytes
+At time 1.7385s server received 512 bytes from 192.168.4.1
+At time 1.74547s client sent 512 bytes
+At time 1.74669s server received 512 bytes from 192.168.4.1
+At time 1.75366s client sent 512 bytes
+At time 1.75488s server received 512 bytes from 192.168.4.1
+At time 1.76186s client sent 512 bytes
+At time 1.76307s server received 512 bytes from 192.168.4.1
+At time 1.77005s client sent 512 bytes
+At time 1.77126s server received 512 bytes from 192.168.4.1
+At time 1.77824s client sent 512 bytes
+At time 1.77946s server received 512 bytes from 192.168.4.1
+At time 1.78643s client sent 512 bytes
+At time 1.78765s server received 512 bytes from 192.168.4.1
+At time 1.79462s client sent 512 bytes
+At time 1.79584s server received 512 bytes from 192.168.4.1
+At time 1.80282s client sent 512 bytes
+At time 1.80403s server received 512 bytes from 192.168.4.1
+At time 1.81101s client sent 512 bytes
+At time 1.81222s server received 512 bytes from 192.168.4.1
+At time 1.8192s client sent 512 bytes
+At time 1.82042s server received 512 bytes from 192.168.4.1
+At time 1.82739s client sent 512 bytes
+At time 1.82861s server received 512 bytes from 192.168.4.1
+At time 1.83558s client sent 512 bytes
+At time 1.8368s server received 512 bytes from 192.168.4.1
+At time 1.84378s client sent 512 bytes
+At time 1.84499s server received 512 bytes from 192.168.4.1
+At time 1.85197s client sent 512 bytes
+At time 1.85318s server received 512 bytes from 192.168.4.1
+At time 1.86016s client sent 512 bytes
+At time 1.86138s server received 512 bytes from 192.168.4.1
+At time 1.86835s client sent 512 bytes
+At time 1.86957s server received 512 bytes from 192.168.4.1
+At time 1.87654s client sent 512 bytes
+At time 1.87776s server received 512 bytes from 192.168.4.1
+At time 1.88474s client sent 512 bytes
+At time 1.88595s server received 512 bytes from 192.168.4.1
+At time 1.89293s client sent 512 bytes
+At time 1.89414s server received 512 bytes from 192.168.4.1
+At time 1.90112s client sent 512 bytes
+At time 1.90234s server received 512 bytes from 192.168.4.1
+At time 1.90931s client sent 512 bytes
+At time 1.91053s server received 512 bytes from 192.168.4.1
+At time 1.9175s client sent 512 bytes
+At time 1.91872s server received 512 bytes from 192.168.4.1
+At time 1.9257s client sent 512 bytes
+At time 1.92691s server received 512 bytes from 192.168.4.1
+At time 1.93389s client sent 512 bytes
+At time 1.9351s server received 512 bytes from 192.168.4.1
+At time 1.94208s client sent 512 bytes
+At time 1.9433s server received 512 bytes from 192.168.4.1
+At time 1.95027s client sent 512 bytes
+At time 1.95149s server received 512 bytes from 192.168.4.1
+At time 1.95846s client sent 512 bytes
+At time 1.95968s server received 512 bytes from 192.168.4.1
+At time 1.96666s client sent 512 bytes
+At time 1.96787s server received 512 bytes from 192.168.4.1
+At time 1.97485s client sent 512 bytes
+At time 1.97606s server received 512 bytes from 192.168.4.1
+At time 1.98304s client sent 512 bytes
+At time 1.98426s server received 512 bytes from 192.168.4.1
+At time 1.99123s client sent 512 bytes
+At time 1.99245s server received 512 bytes from 192.168.4.1
+At time 1.99942s client sent 512 bytes
+At time 2.00064s server received 512 bytes from 192.168.4.1
+At time 2.00762s client sent 512 bytes
+At time 2.00883s server received 512 bytes from 192.168.4.1
+At time 2.01581s client sent 512 bytes
+At time 2.01702s server received 512 bytes from 192.168.4.1
+At time 2.024s client sent 512 bytes
+At time 2.02522s server received 512 bytes from 192.168.4.1
+At time 2.03219s client sent 512 bytes
+At time 2.03341s server received 512 bytes from 192.168.4.1
+At time 2.04038s client sent 512 bytes
+At time 2.0416s server received 512 bytes from 192.168.4.1
+At time 2.04858s client sent 512 bytes
+At time 2.04979s server received 512 bytes from 192.168.4.1
+At time 2.05677s client sent 512 bytes
+At time 2.05798s server received 512 bytes from 192.168.4.1
+At time 2.06496s client sent 512 bytes
+At time 2.06618s server received 512 bytes from 192.168.4.1
+At time 2.07315s client sent 512 bytes
+At time 2.07437s server received 512 bytes from 192.168.4.1
+At time 2.08134s client sent 512 bytes
+At time 2.08256s server received 512 bytes from 192.168.4.1
+At time 2.08954s client sent 512 bytes
+At time 2.09075s server received 512 bytes from 192.168.4.1
+At time 2.09773s client sent 512 bytes
+At time 2.09894s server received 512 bytes from 192.168.4.1
+At time 2.10592s client sent 512 bytes
+At time 2.10714s server received 512 bytes from 192.168.4.1
+At time 2.11411s client sent 512 bytes
+At time 2.11533s server received 512 bytes from 192.168.4.1
+At time 2.1223s client sent 512 bytes
+At time 2.12352s server received 512 bytes from 192.168.4.1
+At time 2.1305s client sent 512 bytes
+At time 2.13171s server received 512 bytes from 192.168.4.1
+At time 2.13869s client sent 512 bytes
+At time 2.1399s server received 512 bytes from 192.168.4.1
+At time 2.14688s client sent 512 bytes
+At time 2.1481s server received 512 bytes from 192.168.4.1
+At time 2.15507s client sent 512 bytes
+At time 2.15629s server received 512 bytes from 192.168.4.1
+At time 2.16326s client sent 512 bytes
+At time 2.16448s server received 512 bytes from 192.168.4.1
+At time 2.17146s client sent 512 bytes
+At time 2.17267s server received 512 bytes from 192.168.4.1
+At time 2.17965s client sent 512 bytes
+At time 2.18086s server received 512 bytes from 192.168.4.1
+At time 2.18784s client sent 512 bytes
+At time 2.18906s server received 512 bytes from 192.168.4.1
+At time 2.19603s client sent 512 bytes
+At time 2.19725s server received 512 bytes from 192.168.4.1
+At time 2.20422s client sent 512 bytes
+At time 2.20544s server received 512 bytes from 192.168.4.1
+At time 2.21242s client sent 512 bytes
+At time 2.21363s server received 512 bytes from 192.168.4.1
+At time 2.22061s client sent 512 bytes
+At time 2.22182s server received 512 bytes from 192.168.4.1
+At time 2.2288s client sent 512 bytes
+At time 2.23002s server received 512 bytes from 192.168.4.1
+At time 2.23699s client sent 512 bytes
+At time 2.23821s server received 512 bytes from 192.168.4.1
+At time 2.24518s client sent 512 bytes
+At time 2.2464s server received 512 bytes from 192.168.4.1
+At time 2.25338s client sent 512 bytes
+At time 2.25459s server received 512 bytes from 192.168.4.1
+At time 2.26157s client sent 512 bytes
+At time 2.26278s server received 512 bytes from 192.168.4.1
+At time 2.26976s client sent 512 bytes
+At time 2.27098s server received 512 bytes from 192.168.4.1
+At time 2.27795s client sent 512 bytes
+At time 2.27917s server received 512 bytes from 192.168.4.1
+At time 2.28614s client sent 512 bytes
+At time 2.28736s server received 512 bytes from 192.168.4.1
+At time 2.29434s client sent 512 bytes
+At time 2.29555s server received 512 bytes from 192.168.4.1
+At time 2.30253s client sent 512 bytes
+At time 2.30374s server received 512 bytes from 192.168.4.1
+At time 2.31072s client sent 512 bytes
+At time 2.31194s server received 512 bytes from 192.168.4.1
+At time 2.31891s client sent 512 bytes
+At time 2.32013s server received 512 bytes from 192.168.4.1
+At time 2.3271s client sent 512 bytes
+At time 2.32832s server received 512 bytes from 192.168.4.1
+At time 2.3353s client sent 512 bytes
+At time 2.33651s server received 512 bytes from 192.168.4.1
+At time 2.34349s client sent 512 bytes
+At time 2.3447s server received 512 bytes from 192.168.4.1
+At time 2.35168s client sent 512 bytes
+At time 2.3529s server received 512 bytes from 192.168.4.1
+At time 2.35987s client sent 512 bytes
+At time 2.36109s server received 512 bytes from 192.168.4.1
+At time 2.36806s client sent 512 bytes
+At time 2.36928s server received 512 bytes from 192.168.4.1
+At time 2.37626s client sent 512 bytes
+At time 2.37747s server received 512 bytes from 192.168.4.1
+At time 2.38445s client sent 512 bytes
+At time 2.38566s server received 512 bytes from 192.168.4.1
+At time 2.39264s client sent 512 bytes
+At time 2.39386s server received 512 bytes from 192.168.4.1
+At time 2.40083s client sent 512 bytes
+At time 2.40205s server received 512 bytes from 192.168.4.1
+At time 2.40902s client sent 512 bytes
+At time 2.41024s server received 512 bytes from 192.168.4.1
+At time 2.41722s client sent 512 bytes
+At time 2.41843s server received 512 bytes from 192.168.4.1
+At time 2.42541s client sent 512 bytes
+At time 2.42662s server received 512 bytes from 192.168.4.1
+At time 2.4336s client sent 512 bytes
+At time 2.43482s server received 512 bytes from 192.168.4.1
+At time 2.44179s client sent 512 bytes
+At time 2.44301s server received 512 bytes from 192.168.4.1
+At time 2.44998s client sent 512 bytes
+At time 2.4512s server received 512 bytes from 192.168.4.1
+At time 2.45818s client sent 512 bytes
+At time 2.45939s server received 512 bytes from 192.168.4.1
+At time 2.46637s client sent 512 bytes
+At time 2.46758s server received 512 bytes from 192.168.4.1
+At time 2.47456s client sent 512 bytes
+At time 2.47578s server received 512 bytes from 192.168.4.1
+At time 2.48275s client sent 512 bytes
+At time 2.48397s server received 512 bytes from 192.168.4.1
+At time 2.49094s client sent 512 bytes
+At time 2.49216s server received 512 bytes from 192.168.4.1
+At time 2.49914s client sent 512 bytes
+At time 2.50035s server received 512 bytes from 192.168.4.1
+At time 2.50733s client sent 512 bytes
+At time 2.50854s server received 512 bytes from 192.168.4.1
+At time 2.51552s client sent 512 bytes
+At time 2.51674s server received 512 bytes from 192.168.4.1
+At time 2.52371s client sent 512 bytes
+At time 2.52493s server received 512 bytes from 192.168.4.1
+At time 2.5319s client sent 512 bytes
+At time 2.53312s server received 512 bytes from 192.168.4.1
+At time 2.5401s client sent 512 bytes
+At time 2.54131s server received 512 bytes from 192.168.4.1
+At time 2.54829s client sent 512 bytes
+At time 2.5495s server received 512 bytes from 192.168.4.1
+At time 2.55648s client sent 512 bytes
+At time 2.5577s server received 512 bytes from 192.168.4.1
+At time 2.56467s client sent 512 bytes
+At time 2.56589s server received 512 bytes from 192.168.4.1
+At time 2.57286s client sent 512 bytes
+At time 2.57408s server received 512 bytes from 192.168.4.1
+At time 2.58106s client sent 512 bytes
+At time 2.58227s server received 512 bytes from 192.168.4.1
+At time 2.58925s client sent 512 bytes
+At time 2.59046s server received 512 bytes from 192.168.4.1
+At time 2.59744s client sent 512 bytes
+At time 2.59866s server received 512 bytes from 192.168.4.1
+At time 2.60563s client sent 512 bytes
+At time 2.60685s server received 512 bytes from 192.168.4.1
+At time 2.61382s client sent 512 bytes
+At time 2.61504s server received 512 bytes from 192.168.4.1
+At time 2.62202s client sent 512 bytes
+At time 2.62323s server received 512 bytes from 192.168.4.1
+At time 2.63021s client sent 512 bytes
+At time 2.63142s server received 512 bytes from 192.168.4.1
+At time 2.6384s client sent 512 bytes
+At time 2.63962s server received 512 bytes from 192.168.4.1
+At time 2.64659s client sent 512 bytes
+At time 2.64781s server received 512 bytes from 192.168.4.1
+At time 2.65478s client sent 512 bytes
+At time 2.656s server received 512 bytes from 192.168.4.1
+At time 2.66298s client sent 512 bytes
+At time 2.66419s server received 512 bytes from 192.168.4.1
+At time 2.67117s client sent 512 bytes
+At time 2.67238s server received 512 bytes from 192.168.4.1
+At time 2.67936s client sent 512 bytes
+At time 2.68058s server received 512 bytes from 192.168.4.1
+At time 2.68755s client sent 512 bytes
+At time 2.68877s server received 512 bytes from 192.168.4.1
+At time 2.69574s client sent 512 bytes
+At time 2.69696s server received 512 bytes from 192.168.4.1
+At time 2.70394s client sent 512 bytes
+At time 2.70515s server received 512 bytes from 192.168.4.1
+At time 2.71213s client sent 512 bytes
+At time 2.71334s server received 512 bytes from 192.168.4.1
+At time 2.72032s client sent 512 bytes
+At time 2.72154s server received 512 bytes from 192.168.4.1
+At time 2.72851s client sent 512 bytes
+At time 2.72973s server received 512 bytes from 192.168.4.1
+At time 2.7367s client sent 512 bytes
+At time 2.73792s server received 512 bytes from 192.168.4.1
+At time 2.7449s client sent 512 bytes
+At time 2.74611s server received 512 bytes from 192.168.4.1
+At time 2.75309s client sent 512 bytes
+At time 2.7543s server received 512 bytes from 192.168.4.1
+At time 2.76128s client sent 512 bytes
+At time 2.7625s server received 512 bytes from 192.168.4.1
+At time 2.76947s client sent 512 bytes
+At time 2.77069s server received 512 bytes from 192.168.4.1
+At time 2.77766s client sent 512 bytes
+At time 2.77888s server received 512 bytes from 192.168.4.1
+At time 2.78586s client sent 512 bytes
+At time 2.78707s server received 512 bytes from 192.168.4.1
+At time 2.79405s client sent 512 bytes
+At time 2.79526s server received 512 bytes from 192.168.4.1
+At time 2.80224s client sent 512 bytes
+At time 2.80346s server received 512 bytes from 192.168.4.1
+At time 2.81043s client sent 512 bytes
+At time 2.81165s server received 512 bytes from 192.168.4.1
+At time 2.81862s client sent 512 bytes
+At time 2.81984s server received 512 bytes from 192.168.4.1
+At time 2.82682s client sent 512 bytes
+At time 2.82803s server received 512 bytes from 192.168.4.1
+At time 2.83501s client sent 512 bytes
+At time 2.83622s server received 512 bytes from 192.168.4.1
+At time 2.8432s client sent 512 bytes
+At time 2.84442s server received 512 bytes from 192.168.4.1
+At time 2.85139s client sent 512 bytes
+At time 2.85261s server received 512 bytes from 192.168.4.1
+At time 2.85958s client sent 512 bytes
+At time 2.8608s server received 512 bytes from 192.168.4.1
+At time 2.86778s client sent 512 bytes
+At time 2.86899s server received 512 bytes from 192.168.4.1
+At time 2.87597s client sent 512 bytes
+At time 2.87718s server received 512 bytes from 192.168.4.1
+At time 2.88416s client sent 512 bytes
+At time 2.88538s server received 512 bytes from 192.168.4.1
+At time 2.89235s client sent 512 bytes
+At time 2.89357s server received 512 bytes from 192.168.4.1
+At time 2.90054s client sent 512 bytes
+At time 2.90176s server received 512 bytes from 192.168.4.1
+At time 2.90874s client sent 512 bytes
+At time 2.90995s server received 512 bytes from 192.168.4.1
+At time 2.91693s client sent 512 bytes
+At time 2.91814s server received 512 bytes from 192.168.4.1
+At time 2.92512s client sent 512 bytes
+At time 2.92634s server received 512 bytes from 192.168.4.1
+At time 2.93331s client sent 512 bytes
+At time 2.93453s server received 512 bytes from 192.168.4.1
+At time 2.9415s client sent 512 bytes
+At time 2.94272s server received 512 bytes from 192.168.4.1
+At time 2.9497s client sent 512 bytes
+At time 2.95091s server received 512 bytes from 192.168.4.1
+At time 2.95789s client sent 512 bytes
+At time 2.9591s server received 512 bytes from 192.168.4.1
+At time 2.96608s client sent 512 bytes
+At time 2.9673s server received 512 bytes from 192.168.4.1
+At time 2.97427s client sent 512 bytes
+At time 2.97549s server received 512 bytes from 192.168.4.1
+At time 2.98246s client sent 512 bytes
+At time 2.98368s server received 512 bytes from 192.168.4.1
+At time 2.99066s client sent 512 bytes
+At time 2.99187s server received 512 bytes from 192.168.4.1
+At time 2.99885s client sent 512 bytes
+At time 3.00006s server received 512 bytes from 192.168.4.1
+At time 3.00704s client sent 512 bytes
+At time 3.00826s server received 512 bytes from 192.168.4.1
+At time 3.01523s client sent 512 bytes
+At time 3.01645s server received 512 bytes from 192.168.4.1
+At time 3.02342s client sent 512 bytes
+At time 3.02464s server received 512 bytes from 192.168.4.1
+At time 3.03162s client sent 512 bytes
+At time 3.03283s server received 512 bytes from 192.168.4.1
+At time 3.03981s client sent 512 bytes
+At time 3.04102s server received 512 bytes from 192.168.4.1
+At time 3.048s client sent 512 bytes
+At time 3.04922s server received 512 bytes from 192.168.4.1
+At time 3.05619s client sent 512 bytes
+At time 3.05741s server received 512 bytes from 192.168.4.1
+At time 3.06438s client sent 512 bytes
+At time 3.0656s server received 512 bytes from 192.168.4.1
+At time 3.07258s client sent 512 bytes
+At time 3.07379s server received 512 bytes from 192.168.4.1
+At time 3.08077s client sent 512 bytes
+At time 3.08198s server received 512 bytes from 192.168.4.1
+At time 3.08896s client sent 512 bytes
+At time 3.09018s server received 512 bytes from 192.168.4.1
+At time 3.09715s client sent 512 bytes
+At time 3.09837s server received 512 bytes from 192.168.4.1
+At time 3.10534s client sent 512 bytes
+At time 3.10656s server received 512 bytes from 192.168.4.1
+At time 3.11354s client sent 512 bytes
+At time 3.11475s server received 512 bytes from 192.168.4.1
+At time 3.12173s client sent 512 bytes
+At time 3.12294s server received 512 bytes from 192.168.4.1
+At time 3.12992s client sent 512 bytes
+At time 3.13114s server received 512 bytes from 192.168.4.1
+At time 3.13811s client sent 512 bytes
+At time 3.13933s server received 512 bytes from 192.168.4.1
+At time 3.1463s client sent 512 bytes
+At time 3.14752s server received 512 bytes from 192.168.4.1
+At time 3.1545s client sent 512 bytes
+At time 3.15571s server received 512 bytes from 192.168.4.1
+At time 3.16269s client sent 512 bytes
+At time 3.1639s server received 512 bytes from 192.168.4.1
+At time 3.17088s client sent 512 bytes
+At time 3.1721s server received 512 bytes from 192.168.4.1
+At time 3.17907s client sent 512 bytes
+At time 3.18029s server received 512 bytes from 192.168.4.1
+At time 3.18726s client sent 512 bytes
+At time 3.18848s server received 512 bytes from 192.168.4.1
+At time 3.19546s client sent 512 bytes
+At time 3.19667s server received 512 bytes from 192.168.4.1
+At time 3.20365s client sent 512 bytes
+At time 3.20486s server received 512 bytes from 192.168.4.1
+At time 3.21184s client sent 512 bytes
+At time 3.21306s server received 512 bytes from 192.168.4.1
+At time 3.22003s client sent 512 bytes
+At time 3.22125s server received 512 bytes from 192.168.4.1
+At time 3.22822s client sent 512 bytes
+At time 3.22944s server received 512 bytes from 192.168.4.1
+At time 3.23642s client sent 512 bytes
+At time 3.23763s server received 512 bytes from 192.168.4.1
+At time 3.24461s client sent 512 bytes
+At time 3.24582s server received 512 bytes from 192.168.4.1
+At time 3.2528s client sent 512 bytes
+At time 3.25402s server received 512 bytes from 192.168.4.1
+At time 3.26099s client sent 512 bytes
+At time 3.26221s server received 512 bytes from 192.168.4.1
+At time 3.26918s client sent 512 bytes
+At time 3.2704s server received 512 bytes from 192.168.4.1
+At time 3.27738s client sent 512 bytes
+At time 3.27859s server received 512 bytes from 192.168.4.1
+At time 3.28557s client sent 512 bytes
+At time 3.28678s server received 512 bytes from 192.168.4.1
+At time 3.29376s client sent 512 bytes
+At time 3.29498s server received 512 bytes from 192.168.4.1
+At time 3.30195s client sent 512 bytes
+At time 3.30317s server received 512 bytes from 192.168.4.1
+At time 3.31014s client sent 512 bytes
+At time 3.31136s server received 512 bytes from 192.168.4.1
+At time 3.31834s client sent 512 bytes
+At time 3.31955s server received 512 bytes from 192.168.4.1
+At time 3.32653s client sent 512 bytes
+At time 3.32774s server received 512 bytes from 192.168.4.1
+At time 3.33472s client sent 512 bytes
+At time 3.33594s server received 512 bytes from 192.168.4.1
+At time 3.34291s client sent 512 bytes
+At time 3.34413s server received 512 bytes from 192.168.4.1
+At time 3.3511s client sent 512 bytes
+At time 3.35232s server received 512 bytes from 192.168.4.1
+At time 3.3593s client sent 512 bytes
+At time 3.36051s server received 512 bytes from 192.168.4.1
+At time 3.36749s client sent 512 bytes
+At time 3.3687s server received 512 bytes from 192.168.4.1
+At time 3.37568s client sent 512 bytes
+At time 3.3769s server received 512 bytes from 192.168.4.1
+At time 3.38387s client sent 512 bytes
+At time 3.38509s server received 512 bytes from 192.168.4.1
+At time 3.39206s client sent 512 bytes
+At time 3.39328s server received 512 bytes from 192.168.4.1
+At time 3.40026s client sent 512 bytes
+At time 3.40147s server received 512 bytes from 192.168.4.1
+At time 3.40845s client sent 512 bytes
+At time 3.40966s server received 512 bytes from 192.168.4.1
+At time 3.41664s client sent 512 bytes
+At time 3.41786s server received 512 bytes from 192.168.4.1
+At time 3.42483s client sent 512 bytes
+At time 3.42605s server received 512 bytes from 192.168.4.1
+At time 3.43302s client sent 512 bytes
+At time 3.43424s server received 512 bytes from 192.168.4.1
+At time 3.44122s client sent 512 bytes
+At time 3.44243s server received 512 bytes from 192.168.4.1
+At time 3.44941s client sent 512 bytes
+At time 3.45062s server received 512 bytes from 192.168.4.1
+At time 3.4576s client sent 512 bytes
+At time 3.45882s server received 512 bytes from 192.168.4.1
+At time 3.46579s client sent 512 bytes
+At time 3.46701s server received 512 bytes from 192.168.4.1
+At time 3.47398s client sent 512 bytes
+At time 3.4752s server received 512 bytes from 192.168.4.1
+At time 3.48218s client sent 512 bytes
+At time 3.48339s server received 512 bytes from 192.168.4.1
+At time 3.49037s client sent 512 bytes
+At time 3.49158s server received 512 bytes from 192.168.4.1
+At time 3.49856s client sent 512 bytes
+At time 3.49978s server received 512 bytes from 192.168.4.1
+At time 3.50675s client sent 512 bytes
+At time 3.50797s server received 512 bytes from 192.168.4.1
+At time 3.51494s client sent 512 bytes
+At time 3.51616s server received 512 bytes from 192.168.4.1
+At time 3.52314s client sent 512 bytes
+At time 3.52435s server received 512 bytes from 192.168.4.1
+At time 3.53133s client sent 512 bytes
+At time 3.53254s server received 512 bytes from 192.168.4.1
+At time 3.53952s client sent 512 bytes
+At time 3.54074s server received 512 bytes from 192.168.4.1
+At time 3.54771s client sent 512 bytes
+At time 3.54893s server received 512 bytes from 192.168.4.1
+At time 3.5559s client sent 512 bytes
+At time 3.55712s server received 512 bytes from 192.168.4.1
+At time 3.5641s client sent 512 bytes
+At time 3.56531s server received 512 bytes from 192.168.4.1
+At time 3.57229s client sent 512 bytes
+At time 3.5735s server received 512 bytes from 192.168.4.1
+At time 3.58048s client sent 512 bytes
+At time 3.5817s server received 512 bytes from 192.168.4.1
+At time 3.58867s client sent 512 bytes
+At time 3.58989s server received 512 bytes from 192.168.4.1
+At time 3.59686s client sent 512 bytes
+At time 3.59808s server received 512 bytes from 192.168.4.1
+At time 3.60506s client sent 512 bytes
+At time 3.60627s server received 512 bytes from 192.168.4.1
+At time 3.61325s client sent 512 bytes
+At time 3.61446s server received 512 bytes from 192.168.4.1
+At time 3.62144s client sent 512 bytes
+At time 3.62266s server received 512 bytes from 192.168.4.1
+At time 3.62963s client sent 512 bytes
+At time 3.63085s server received 512 bytes from 192.168.4.1
+At time 3.63782s client sent 512 bytes
+At time 3.63904s server received 512 bytes from 192.168.4.1
+At time 3.64602s client sent 512 bytes
+At time 3.64723s server received 512 bytes from 192.168.4.1
+At time 3.65421s client sent 512 bytes
+At time 3.65542s server received 512 bytes from 192.168.4.1
+At time 3.6624s client sent 512 bytes
+At time 3.66362s server received 512 bytes from 192.168.4.1
+At time 3.67059s client sent 512 bytes
+At time 3.67181s server received 512 bytes from 192.168.4.1
+At time 3.67878s client sent 512 bytes
+At time 3.68s server received 512 bytes from 192.168.4.1
+At time 3.68698s client sent 512 bytes
+At time 3.68819s server received 512 bytes from 192.168.4.1
+At time 3.69517s client sent 512 bytes
+At time 3.69638s server received 512 bytes from 192.168.4.1
+At time 3.70336s client sent 512 bytes
+At time 3.70458s server received 512 bytes from 192.168.4.1
+At time 3.71155s client sent 512 bytes
+At time 3.71277s server received 512 bytes from 192.168.4.1
+At time 3.71974s client sent 512 bytes
+At time 3.72096s server received 512 bytes from 192.168.4.1
+At time 3.72794s client sent 512 bytes
+At time 3.72915s server received 512 bytes from 192.168.4.1
+At time 3.73613s client sent 512 bytes
+At time 3.73734s server received 512 bytes from 192.168.4.1
+At time 3.74432s client sent 512 bytes
+At time 3.74554s server received 512 bytes from 192.168.4.1
+At time 3.75251s client sent 512 bytes
+At time 3.75373s server received 512 bytes from 192.168.4.1
+At time 3.7607s client sent 512 bytes
+At time 3.76192s server received 512 bytes from 192.168.4.1
+At time 3.7689s client sent 512 bytes
+At time 3.77011s server received 512 bytes from 192.168.4.1
+At time 3.77709s client sent 512 bytes
+At time 3.7783s server received 512 bytes from 192.168.4.1
+At time 3.78528s client sent 512 bytes
+At time 3.7865s server received 512 bytes from 192.168.4.1
+At time 3.79347s client sent 512 bytes
+At time 3.79469s server received 512 bytes from 192.168.4.1
+At time 3.80166s client sent 512 bytes
+At time 3.80288s server received 512 bytes from 192.168.4.1
+At time 3.80986s client sent 512 bytes
+At time 3.81107s server received 512 bytes from 192.168.4.1
+At time 3.81805s client sent 512 bytes
+At time 3.81926s server received 512 bytes from 192.168.4.1
+At time 3.82624s client sent 512 bytes
+At time 3.82746s server received 512 bytes from 192.168.4.1
+At time 3.83443s client sent 512 bytes
+At time 3.83565s server received 512 bytes from 192.168.4.1
+At time 3.84262s client sent 512 bytes
+At time 3.84384s server received 512 bytes from 192.168.4.1
+At time 3.85082s client sent 512 bytes
+At time 3.85203s server received 512 bytes from 192.168.4.1
+At time 3.85901s client sent 512 bytes
+At time 3.86022s server received 512 bytes from 192.168.4.1
+At time 3.8672s client sent 512 bytes
+At time 3.86842s server received 512 bytes from 192.168.4.1
+At time 3.87539s client sent 512 bytes
+At time 3.87661s server received 512 bytes from 192.168.4.1
+At time 3.88358s client sent 512 bytes
+At time 3.8848s server received 512 bytes from 192.168.4.1
+At time 3.89178s client sent 512 bytes
+At time 3.89299s server received 512 bytes from 192.168.4.1
+At time 3.89997s client sent 512 bytes
+At time 3.90118s server received 512 bytes from 192.168.4.1
+At time 3.90816s client sent 512 bytes
+At time 3.90938s server received 512 bytes from 192.168.4.1
+At time 3.91635s client sent 512 bytes
+At time 3.91757s server received 512 bytes from 192.168.4.1
+At time 3.92454s client sent 512 bytes
+At time 3.92576s server received 512 bytes from 192.168.4.1
+At time 3.93274s client sent 512 bytes
+At time 3.93395s server received 512 bytes from 192.168.4.1
+At time 3.94093s client sent 512 bytes
+At time 3.94214s server received 512 bytes from 192.168.4.1
+At time 3.94912s client sent 512 bytes
+At time 3.95034s server received 512 bytes from 192.168.4.1
+At time 3.95731s client sent 512 bytes
+At time 3.95853s server received 512 bytes from 192.168.4.1
+At time 3.9655s client sent 512 bytes
+At time 3.96672s server received 512 bytes from 192.168.4.1
+At time 3.9737s client sent 512 bytes
+At time 3.97491s server received 512 bytes from 192.168.4.1
+At time 3.98189s client sent 512 bytes
+At time 3.9831s server received 512 bytes from 192.168.4.1
+At time 3.99008s client sent 512 bytes
+At time 3.9913s server received 512 bytes from 192.168.4.1
+At time 3.99827s client sent 512 bytes
+At time 3.99949s server received 512 bytes from 192.168.4.1
+At time 4.00646s client sent 512 bytes
+At time 4.00768s server received 512 bytes from 192.168.4.1
+At time 4.01466s client sent 512 bytes
+At time 4.01587s server received 512 bytes from 192.168.4.1
+At time 4.02285s client sent 512 bytes
+At time 4.02406s server received 512 bytes from 192.168.4.1
+At time 4.03104s client sent 512 bytes
+At time 4.03226s server received 512 bytes from 192.168.4.1
+At time 4.03923s client sent 512 bytes
+At time 4.04045s server received 512 bytes from 192.168.4.1
+At time 4.04742s client sent 512 bytes
+At time 4.04864s server received 512 bytes from 192.168.4.1
+At time 4.05562s client sent 512 bytes
+At time 4.05683s server received 512 bytes from 192.168.4.1
+At time 4.06381s client sent 512 bytes
+At time 4.06502s server received 512 bytes from 192.168.4.1
+At time 4.072s client sent 512 bytes
+At time 4.07322s server received 512 bytes from 192.168.4.1
+At time 4.08019s client sent 512 bytes
+At time 4.08141s server received 512 bytes from 192.168.4.1
+At time 4.08838s client sent 512 bytes
+At time 4.0896s server received 512 bytes from 192.168.4.1
+At time 4.09658s client sent 512 bytes
+At time 4.09779s server received 512 bytes from 192.168.4.1
+At time 4.10477s client sent 512 bytes
+At time 4.10598s server received 512 bytes from 192.168.4.1
+At time 4.11296s client sent 512 bytes
+At time 4.11418s server received 512 bytes from 192.168.4.1
+At time 4.12115s client sent 512 bytes
+At time 4.12237s server received 512 bytes from 192.168.4.1
+At time 4.12934s client sent 512 bytes
+At time 4.13056s server received 512 bytes from 192.168.4.1
+At time 4.13754s client sent 512 bytes
+At time 4.13875s server received 512 bytes from 192.168.4.1
+At time 4.14573s client sent 512 bytes
+At time 4.14694s server received 512 bytes from 192.168.4.1
+At time 4.15392s client sent 512 bytes
+At time 4.15514s server received 512 bytes from 192.168.4.1
+At time 4.16211s client sent 512 bytes
+At time 4.16333s server received 512 bytes from 192.168.4.1
+At time 4.1703s client sent 512 bytes
+At time 4.17152s server received 512 bytes from 192.168.4.1
+At time 4.1785s client sent 512 bytes
+At time 4.17971s server received 512 bytes from 192.168.4.1
+At time 4.18669s client sent 512 bytes
+At time 4.1879s server received 512 bytes from 192.168.4.1
+At time 4.19488s client sent 512 bytes
+At time 4.1961s server received 512 bytes from 192.168.4.1
+At time 4.20307s client sent 512 bytes
+At time 4.20429s server received 512 bytes from 192.168.4.1
+At time 4.21126s client sent 512 bytes
+At time 4.21248s server received 512 bytes from 192.168.4.1
+At time 4.21946s client sent 512 bytes
+At time 4.22067s server received 512 bytes from 192.168.4.1
+At time 4.22765s client sent 512 bytes
+At time 4.22886s server received 512 bytes from 192.168.4.1
+At time 4.23584s client sent 512 bytes
+At time 4.23706s server received 512 bytes from 192.168.4.1
+At time 4.24403s client sent 512 bytes
+At time 4.24525s server received 512 bytes from 192.168.4.1
+At time 4.25222s client sent 512 bytes
+At time 4.25344s server received 512 bytes from 192.168.4.1
+At time 4.26042s client sent 512 bytes
+At time 4.26163s server received 512 bytes from 192.168.4.1
+At time 4.26861s client sent 512 bytes
+At time 4.26982s server received 512 bytes from 192.168.4.1
+At time 4.2768s client sent 512 bytes
+At time 4.27802s server received 512 bytes from 192.168.4.1
+At time 4.28499s client sent 512 bytes
+At time 4.28621s server received 512 bytes from 192.168.4.1
+At time 4.29318s client sent 512 bytes
+At time 4.2944s server received 512 bytes from 192.168.4.1
+At time 4.30138s client sent 512 bytes
+At time 4.30259s server received 512 bytes from 192.168.4.1
+At time 4.30957s client sent 512 bytes
+At time 4.31078s server received 512 bytes from 192.168.4.1
+At time 4.31776s client sent 512 bytes
+At time 4.31898s server received 512 bytes from 192.168.4.1
+At time 4.32595s client sent 512 bytes
+At time 4.32717s server received 512 bytes from 192.168.4.1
+At time 4.33414s client sent 512 bytes
+At time 4.33536s server received 512 bytes from 192.168.4.1
+At time 4.34234s client sent 512 bytes
+At time 4.34355s server received 512 bytes from 192.168.4.1
+At time 4.35053s client sent 512 bytes
+At time 4.35174s server received 512 bytes from 192.168.4.1
+At time 4.35872s client sent 512 bytes
+At time 4.35994s server received 512 bytes from 192.168.4.1
+At time 4.36691s client sent 512 bytes
+At time 4.36813s server received 512 bytes from 192.168.4.1
+At time 4.3751s client sent 512 bytes
+At time 4.37632s server received 512 bytes from 192.168.4.1
+At time 4.3833s client sent 512 bytes
+At time 4.38451s server received 512 bytes from 192.168.4.1
+At time 4.39149s client sent 512 bytes
+At time 4.3927s server received 512 bytes from 192.168.4.1
+At time 4.39968s client sent 512 bytes
+At time 4.4009s server received 512 bytes from 192.168.4.1
+At time 4.40787s client sent 512 bytes
+At time 4.40909s server received 512 bytes from 192.168.4.1
+At time 4.41606s client sent 512 bytes
+At time 4.41728s server received 512 bytes from 192.168.4.1
+At time 4.42426s client sent 512 bytes
+At time 4.42547s server received 512 bytes from 192.168.4.1
+At time 4.43245s client sent 512 bytes
+At time 4.43366s server received 512 bytes from 192.168.4.1
+At time 4.44064s client sent 512 bytes
+At time 4.44186s server received 512 bytes from 192.168.4.1
+At time 4.44883s client sent 512 bytes
+At time 4.45005s server received 512 bytes from 192.168.4.1
+At time 4.45702s client sent 512 bytes
+At time 4.45824s server received 512 bytes from 192.168.4.1
+At time 4.46522s client sent 512 bytes
+At time 4.46643s server received 512 bytes from 192.168.4.1
+At time 4.47341s client sent 512 bytes
+At time 4.47462s server received 512 bytes from 192.168.4.1
+At time 4.4816s client sent 512 bytes
+At time 4.48282s server received 512 bytes from 192.168.4.1
+At time 4.48979s client sent 512 bytes
+At time 4.49101s server received 512 bytes from 192.168.4.1
+At time 4.49798s client sent 512 bytes
+At time 4.4992s server received 512 bytes from 192.168.4.1
+At time 4.50618s client sent 512 bytes
+At time 4.50739s server received 512 bytes from 192.168.4.1
+At time 4.51437s client sent 512 bytes
+At time 4.51558s server received 512 bytes from 192.168.4.1
+At time 4.52256s client sent 512 bytes
+At time 4.52378s server received 512 bytes from 192.168.4.1
+At time 4.53075s client sent 512 bytes
+At time 4.53197s server received 512 bytes from 192.168.4.1
+At time 4.53894s client sent 512 bytes
+At time 4.54016s server received 512 bytes from 192.168.4.1
+At time 4.54714s client sent 512 bytes
+At time 4.54835s server received 512 bytes from 192.168.4.1
+At time 4.55533s client sent 512 bytes
+At time 4.55654s server received 512 bytes from 192.168.4.1
+At time 4.56352s client sent 512 bytes
+At time 4.56474s server received 512 bytes from 192.168.4.1
+At time 4.57171s client sent 512 bytes
+At time 4.57293s server received 512 bytes from 192.168.4.1
+At time 4.5799s client sent 512 bytes
+At time 4.58112s server received 512 bytes from 192.168.4.1
+At time 4.5881s client sent 512 bytes
+At time 4.58931s server received 512 bytes from 192.168.4.1
+At time 4.59629s client sent 512 bytes
+At time 4.5975s server received 512 bytes from 192.168.4.1
+At time 4.60448s client sent 512 bytes
+At time 4.6057s server received 512 bytes from 192.168.4.1
+At time 4.61267s client sent 512 bytes
+At time 4.61389s server received 512 bytes from 192.168.4.1
+At time 4.62086s client sent 512 bytes
+At time 4.62208s server received 512 bytes from 192.168.4.1
+At time 4.62906s client sent 512 bytes
+At time 4.63027s server received 512 bytes from 192.168.4.1
+At time 4.63725s client sent 512 bytes
+At time 4.63846s server received 512 bytes from 192.168.4.1
+At time 4.64544s client sent 512 bytes
+At time 4.64666s server received 512 bytes from 192.168.4.1
+At time 4.65363s client sent 512 bytes
+At time 4.65485s server received 512 bytes from 192.168.4.1
+At time 4.66182s client sent 512 bytes
+At time 4.66304s server received 512 bytes from 192.168.4.1
+At time 4.67002s client sent 512 bytes
+At time 4.67123s server received 512 bytes from 192.168.4.1
+At time 4.67821s client sent 512 bytes
+At time 4.67942s server received 512 bytes from 192.168.4.1
+At time 4.6864s client sent 512 bytes
+At time 4.68762s server received 512 bytes from 192.168.4.1
+At time 4.69459s client sent 512 bytes
+At time 4.69581s server received 512 bytes from 192.168.4.1
+At time 4.70278s client sent 512 bytes
+At time 4.704s server received 512 bytes from 192.168.4.1
+At time 4.71098s client sent 512 bytes
+At time 4.71219s server received 512 bytes from 192.168.4.1
+At time 4.71917s client sent 512 bytes
+At time 4.72038s server received 512 bytes from 192.168.4.1
+At time 4.72736s client sent 512 bytes
+At time 4.72858s server received 512 bytes from 192.168.4.1
+At time 4.73555s client sent 512 bytes
+At time 4.73677s server received 512 bytes from 192.168.4.1
+At time 4.74374s client sent 512 bytes
+At time 4.74496s server received 512 bytes from 192.168.4.1
+At time 4.75194s client sent 512 bytes
+At time 4.75315s server received 512 bytes from 192.168.4.1
+At time 4.76013s client sent 512 bytes
+At time 4.76134s server received 512 bytes from 192.168.4.1
+At time 4.76832s client sent 512 bytes
+At time 4.76954s server received 512 bytes from 192.168.4.1
+At time 4.77651s client sent 512 bytes
+At time 4.77773s server received 512 bytes from 192.168.4.1
+At time 4.7847s client sent 512 bytes
+At time 4.78592s server received 512 bytes from 192.168.4.1
+At time 4.7929s client sent 512 bytes
+At time 4.79411s server received 512 bytes from 192.168.4.1
+At time 4.80109s client sent 512 bytes
+At time 4.8023s server received 512 bytes from 192.168.4.1
+At time 4.80928s client sent 512 bytes
+At time 4.8105s server received 512 bytes from 192.168.4.1
+At time 4.81747s client sent 512 bytes
+At time 4.81869s server received 512 bytes from 192.168.4.1
+At time 4.82566s client sent 512 bytes
+At time 4.82688s server received 512 bytes from 192.168.4.1
+At time 4.83386s client sent 512 bytes
+At time 4.83507s server received 512 bytes from 192.168.4.1
+At time 4.84205s client sent 512 bytes
+At time 4.84326s server received 512 bytes from 192.168.4.1
+At time 4.85024s client sent 512 bytes
+At time 4.85146s server received 512 bytes from 192.168.4.1
+At time 4.85843s client sent 512 bytes
+At time 4.85965s server received 512 bytes from 192.168.4.1
+At time 4.86662s client sent 512 bytes
+At time 4.86784s server received 512 bytes from 192.168.4.1
+At time 4.87482s client sent 512 bytes
+At time 4.87603s server received 512 bytes from 192.168.4.1
+At time 4.88301s client sent 512 bytes
+At time 4.88422s server received 512 bytes from 192.168.4.1
+At time 4.8912s client sent 512 bytes
+At time 4.89242s server received 512 bytes from 192.168.4.1
+At time 4.89939s client sent 512 bytes
+At time 4.90061s server received 512 bytes from 192.168.4.1
+At time 4.90758s client sent 512 bytes
+At time 4.9088s server received 512 bytes from 192.168.4.1
+At time 4.91578s client sent 512 bytes
+At time 4.91699s server received 512 bytes from 192.168.4.1
+At time 4.92397s client sent 512 bytes
+At time 4.92518s server received 512 bytes from 192.168.4.1
+At time 4.93216s client sent 512 bytes
+At time 4.93338s server received 512 bytes from 192.168.4.1
+At time 4.94035s client sent 512 bytes
+At time 4.94157s server received 512 bytes from 192.168.4.1
+At time 4.94854s client sent 512 bytes
+At time 4.94976s server received 512 bytes from 192.168.4.1
+At time 4.95674s client sent 512 bytes
+At time 4.95795s server received 512 bytes from 192.168.4.1
+At time 4.96493s client sent 512 bytes
+At time 4.96614s server received 512 bytes from 192.168.4.1
+At time 4.97312s client sent 512 bytes
+At time 4.97434s server received 512 bytes from 192.168.4.1
+At time 4.98131s client sent 512 bytes
+At time 4.98253s server received 512 bytes from 192.168.4.1
+At time 4.9895s client sent 512 bytes
+At time 4.99072s server received 512 bytes from 192.168.4.1
+At time 4.9977s client sent 512 bytes
+At time 4.99891s server received 512 bytes from 192.168.4.1
+At time 5.00589s client sent 512 bytes
+At time 5.0071s server received 512 bytes from 192.168.4.1
+At time 5.01408s client sent 512 bytes
+At time 5.0153s server received 512 bytes from 192.168.4.1
+At time 5.02227s client sent 512 bytes
+At time 5.02349s server received 512 bytes from 192.168.4.1
+At time 5.03046s client sent 512 bytes
+At time 5.03168s server received 512 bytes from 192.168.4.1
+At time 5.03866s client sent 512 bytes
+At time 5.03987s server received 512 bytes from 192.168.4.1
+At time 5.04685s client sent 512 bytes
+At time 5.04806s server received 512 bytes from 192.168.4.1
+At time 5.05504s client sent 512 bytes
+At time 5.05626s server received 512 bytes from 192.168.4.1
+At time 5.06323s client sent 512 bytes
+At time 5.06445s server received 512 bytes from 192.168.4.1
+At time 5.07142s client sent 512 bytes
+At time 5.07264s server received 512 bytes from 192.168.4.1
+At time 5.07962s client sent 512 bytes
+At time 5.08083s server received 512 bytes from 192.168.4.1
+At time 5.08781s client sent 512 bytes
+At time 5.08902s server received 512 bytes from 192.168.4.1
+At time 5.096s client sent 512 bytes
+At time 5.09722s server received 512 bytes from 192.168.4.1
+At time 5.10419s client sent 512 bytes
+At time 5.10541s server received 512 bytes from 192.168.4.1
+At time 5.11238s client sent 512 bytes
+At time 5.1136s server received 512 bytes from 192.168.4.1
+At time 5.12058s client sent 512 bytes
+At time 5.12179s server received 512 bytes from 192.168.4.1
+At time 5.12877s client sent 512 bytes
+At time 5.12998s server received 512 bytes from 192.168.4.1
+At time 5.13696s client sent 512 bytes
+At time 5.13818s server received 512 bytes from 192.168.4.1
+At time 5.14515s client sent 512 bytes
+At time 5.14637s server received 512 bytes from 192.168.4.1
+At time 5.15334s client sent 512 bytes
+At time 5.15456s server received 512 bytes from 192.168.4.1
+At time 5.16154s client sent 512 bytes
+At time 5.16275s server received 512 bytes from 192.168.4.1
+At time 5.16973s client sent 512 bytes
+At time 5.17094s server received 512 bytes from 192.168.4.1
+At time 5.17792s client sent 512 bytes
+At time 5.17914s server received 512 bytes from 192.168.4.1
+At time 5.18611s client sent 512 bytes
+At time 5.18733s server received 512 bytes from 192.168.4.1
+At time 5.1943s client sent 512 bytes
+At time 5.19552s server received 512 bytes from 192.168.4.1
+At time 5.2025s client sent 512 bytes
+At time 5.20371s server received 512 bytes from 192.168.4.1
+At time 5.21069s client sent 512 bytes
+At time 5.2119s server received 512 bytes from 192.168.4.1
+At time 5.21888s client sent 512 bytes
+At time 5.2201s server received 512 bytes from 192.168.4.1
+At time 5.22707s client sent 512 bytes
+At time 5.22829s server received 512 bytes from 192.168.4.1
+At time 5.23526s client sent 512 bytes
+At time 5.23648s server received 512 bytes from 192.168.4.1
+At time 5.24346s client sent 512 bytes
+At time 5.24467s server received 512 bytes from 192.168.4.1
+At time 5.25165s client sent 512 bytes
+At time 5.25286s server received 512 bytes from 192.168.4.1
+At time 5.25984s client sent 512 bytes
+At time 5.26106s server received 512 bytes from 192.168.4.1
+At time 5.26803s client sent 512 bytes
+At time 5.26925s server received 512 bytes from 192.168.4.1
+At time 5.27622s client sent 512 bytes
+At time 5.27744s server received 512 bytes from 192.168.4.1
+At time 5.28442s client sent 512 bytes
+At time 5.28563s server received 512 bytes from 192.168.4.1
+At time 5.29261s client sent 512 bytes
+At time 5.29382s server received 512 bytes from 192.168.4.1
+At time 5.3008s client sent 512 bytes
+At time 5.30202s server received 512 bytes from 192.168.4.1
+At time 5.30899s client sent 512 bytes
+At time 5.31021s server received 512 bytes from 192.168.4.1
+At time 5.31718s client sent 512 bytes
+At time 5.3184s server received 512 bytes from 192.168.4.1
+At time 5.32538s client sent 512 bytes
+At time 5.32659s server received 512 bytes from 192.168.4.1
+At time 5.33357s client sent 512 bytes
+At time 5.33478s server received 512 bytes from 192.168.4.1
+At time 5.34176s client sent 512 bytes
+At time 5.34298s server received 512 bytes from 192.168.4.1
+At time 5.34995s client sent 512 bytes
+At time 5.35117s server received 512 bytes from 192.168.4.1
+At time 5.35814s client sent 512 bytes
+At time 5.35936s server received 512 bytes from 192.168.4.1
+At time 5.36634s client sent 512 bytes
+At time 5.36755s server received 512 bytes from 192.168.4.1
+At time 5.37453s client sent 512 bytes
+At time 5.37574s server received 512 bytes from 192.168.4.1
+At time 5.38272s client sent 512 bytes
+At time 5.38394s server received 512 bytes from 192.168.4.1
+At time 5.39091s client sent 512 bytes
+At time 5.39213s server received 512 bytes from 192.168.4.1
+At time 5.3991s client sent 512 bytes
+At time 5.40032s server received 512 bytes from 192.168.4.1
+At time 5.4073s client sent 512 bytes
+At time 5.40851s server received 512 bytes from 192.168.4.1
+At time 5.41549s client sent 512 bytes
+At time 5.4167s server received 512 bytes from 192.168.4.1
+At time 5.42368s client sent 512 bytes
+At time 5.4249s server received 512 bytes from 192.168.4.1
+At time 5.43187s client sent 512 bytes
+At time 5.43309s server received 512 bytes from 192.168.4.1
+At time 5.44006s client sent 512 bytes
+At time 5.44128s server received 512 bytes from 192.168.4.1
+At time 5.44826s client sent 512 bytes
+At time 5.44947s server received 512 bytes from 192.168.4.1
+At time 5.45645s client sent 512 bytes
+At time 5.45766s server received 512 bytes from 192.168.4.1
+At time 5.46464s client sent 512 bytes
+At time 5.46586s server received 512 bytes from 192.168.4.1
+At time 5.47283s client sent 512 bytes
+At time 5.47405s server received 512 bytes from 192.168.4.1
+At time 5.48102s client sent 512 bytes
+At time 5.48224s server received 512 bytes from 192.168.4.1
+At time 5.48922s client sent 512 bytes
+At time 5.49043s server received 512 bytes from 192.168.4.1
+At time 5.49741s client sent 512 bytes
+At time 5.49862s server received 512 bytes from 192.168.4.1
+At time 5.5056s client sent 512 bytes
+At time 5.50682s server received 512 bytes from 192.168.4.1
+At time 5.51379s client sent 512 bytes
+At time 5.51501s server received 512 bytes from 192.168.4.1
+At time 5.52198s client sent 512 bytes
+At time 5.5232s server received 512 bytes from 192.168.4.1
+At time 5.53018s client sent 512 bytes
+At time 5.53139s server received 512 bytes from 192.168.4.1
+At time 5.53837s client sent 512 bytes
+At time 5.53958s server received 512 bytes from 192.168.4.1
+At time 5.54656s client sent 512 bytes
+At time 5.54778s server received 512 bytes from 192.168.4.1
+At time 5.55475s client sent 512 bytes
+At time 5.55597s server received 512 bytes from 192.168.4.1
+At time 5.56294s client sent 512 bytes
+At time 5.56416s server received 512 bytes from 192.168.4.1
+At time 5.57114s client sent 512 bytes
+At time 5.57235s server received 512 bytes from 192.168.4.1
+At time 5.57933s client sent 512 bytes
+At time 5.58054s server received 512 bytes from 192.168.4.1
+At time 5.58752s client sent 512 bytes
+At time 5.58874s server received 512 bytes from 192.168.4.1
+At time 5.59571s client sent 512 bytes
+At time 5.59693s server received 512 bytes from 192.168.4.1
+At time 5.6039s client sent 512 bytes
+At time 5.60512s server received 512 bytes from 192.168.4.1
+At time 5.6121s client sent 512 bytes
+At time 5.61331s server received 512 bytes from 192.168.4.1
+At time 5.62029s client sent 512 bytes
+At time 5.6215s server received 512 bytes from 192.168.4.1
+At time 5.62848s client sent 512 bytes
+At time 5.6297s server received 512 bytes from 192.168.4.1
+At time 5.63667s client sent 512 bytes
+At time 5.63789s server received 512 bytes from 192.168.4.1
+At time 5.64486s client sent 512 bytes
+At time 5.64608s server received 512 bytes from 192.168.4.1
+At time 5.65306s client sent 512 bytes
+At time 5.65427s server received 512 bytes from 192.168.4.1
+At time 5.66125s client sent 512 bytes
+At time 5.66246s server received 512 bytes from 192.168.4.1
+At time 5.66944s client sent 512 bytes
+At time 5.67066s server received 512 bytes from 192.168.4.1
+At time 5.67763s client sent 512 bytes
+At time 5.67885s server received 512 bytes from 192.168.4.1
+At time 5.68582s client sent 512 bytes
+At time 5.68704s server received 512 bytes from 192.168.4.1
+At time 5.69402s client sent 512 bytes
+At time 5.69523s server received 512 bytes from 192.168.4.1
+At time 5.70221s client sent 512 bytes
+At time 5.70342s server received 512 bytes from 192.168.4.1
+At time 5.7104s client sent 512 bytes
+At time 5.71162s server received 512 bytes from 192.168.4.1
+At time 5.71859s client sent 512 bytes
+At time 5.71981s server received 512 bytes from 192.168.4.1
+At time 5.72678s client sent 512 bytes
+At time 5.728s server received 512 bytes from 192.168.4.1
+At time 5.73498s client sent 512 bytes
+At time 5.73619s server received 512 bytes from 192.168.4.1
+At time 5.74317s client sent 512 bytes
+At time 5.74438s server received 512 bytes from 192.168.4.1
+At time 5.75136s client sent 512 bytes
+At time 5.75258s server received 512 bytes from 192.168.4.1
+At time 5.75955s client sent 512 bytes
+At time 5.76077s server received 512 bytes from 192.168.4.1
+At time 5.76774s client sent 512 bytes
+At time 5.76896s server received 512 bytes from 192.168.4.1
+At time 5.77594s client sent 512 bytes
+At time 5.77715s server received 512 bytes from 192.168.4.1
+At time 5.78413s client sent 512 bytes
+At time 5.78534s server received 512 bytes from 192.168.4.1
+At time 5.79232s client sent 512 bytes
+At time 5.79354s server received 512 bytes from 192.168.4.1
+At time 5.80051s client sent 512 bytes
+At time 5.80173s server received 512 bytes from 192.168.4.1
+At time 5.8087s client sent 512 bytes
+At time 5.80992s server received 512 bytes from 192.168.4.1
+At time 5.8169s client sent 512 bytes
+At time 5.81811s server received 512 bytes from 192.168.4.1
+At time 5.82509s client sent 512 bytes
+At time 5.8263s server received 512 bytes from 192.168.4.1
+At time 5.83328s client sent 512 bytes
+At time 5.8345s server received 512 bytes from 192.168.4.1
+At time 5.84147s client sent 512 bytes
+At time 5.84269s server received 512 bytes from 192.168.4.1
+At time 5.84966s client sent 512 bytes
+At time 5.85088s server received 512 bytes from 192.168.4.1
+At time 5.85786s client sent 512 bytes
+At time 5.85907s server received 512 bytes from 192.168.4.1
+At time 5.86605s client sent 512 bytes
+At time 5.86726s server received 512 bytes from 192.168.4.1
+At time 5.87424s client sent 512 bytes
+At time 5.87546s server received 512 bytes from 192.168.4.1
+At time 5.88243s client sent 512 bytes
+At time 5.88365s server received 512 bytes from 192.168.4.1
+At time 5.89062s client sent 512 bytes
+At time 5.89184s server received 512 bytes from 192.168.4.1
+At time 5.89882s client sent 512 bytes
+At time 5.90003s server received 512 bytes from 192.168.4.1
+At time 5.90701s client sent 512 bytes
+At time 5.90822s server received 512 bytes from 192.168.4.1
+At time 5.9152s client sent 512 bytes
+At time 5.91642s server received 512 bytes from 192.168.4.1
+At time 5.92339s client sent 512 bytes
+At time 5.92461s server received 512 bytes from 192.168.4.1
+At time 5.93158s client sent 512 bytes
+At time 5.9328s server received 512 bytes from 192.168.4.1
+At time 5.93978s client sent 512 bytes
+At time 5.94099s server received 512 bytes from 192.168.4.1
+At time 5.94797s client sent 512 bytes
+At time 5.94918s server received 512 bytes from 192.168.4.1
+At time 5.95616s client sent 512 bytes
+At time 5.95738s server received 512 bytes from 192.168.4.1
+At time 5.96435s client sent 512 bytes
+At time 5.96557s server received 512 bytes from 192.168.4.1
+At time 5.97254s client sent 512 bytes
+At time 5.97376s server received 512 bytes from 192.168.4.1
+At time 5.98074s client sent 512 bytes
+At time 5.98195s server received 512 bytes from 192.168.4.1
+At time 5.98893s client sent 512 bytes
+At time 5.99014s server received 512 bytes from 192.168.4.1
+At time 5.99712s client sent 512 bytes
+At time 5.99834s server received 512 bytes from 192.168.4.1
+>>> At time 6s: AS1-AS4 direct link FAILS <<<
+At time 6.00531s client sent 512 bytes
+At time 6.0135s client sent 512 bytes
+At time 6.01712s server received 512 bytes from 192.168.1.1
+At time 6.0217s client sent 512 bytes
+At time 6.02531s server received 512 bytes from 192.168.1.1
+At time 6.02989s client sent 512 bytes
+At time 6.0335s server received 512 bytes from 192.168.1.1
+At time 6.03808s client sent 512 bytes
+At time 6.04169s server received 512 bytes from 192.168.1.1
+At time 6.04627s client sent 512 bytes
+At time 6.04989s server received 512 bytes from 192.168.1.1
+At time 6.05446s client sent 512 bytes
+At time 6.05808s server received 512 bytes from 192.168.1.1
+At time 6.06266s client sent 512 bytes
+At time 6.06627s server received 512 bytes from 192.168.1.1
+At time 6.07085s client sent 512 bytes
+At time 6.07446s server received 512 bytes from 192.168.1.1
+At time 6.07904s client sent 512 bytes
+At time 6.08265s server received 512 bytes from 192.168.1.1
+At time 6.08723s client sent 512 bytes
+At time 6.09085s server received 512 bytes from 192.168.1.1
+At time 6.09542s client sent 512 bytes
+At time 6.09904s server received 512 bytes from 192.168.1.1
+At time 6.10362s client sent 512 bytes
+At time 6.10723s server received 512 bytes from 192.168.1.1
+At time 6.11181s client sent 512 bytes
+At time 6.11542s server received 512 bytes from 192.168.1.1
+At time 6.12s client sent 512 bytes
+At time 6.12361s server received 512 bytes from 192.168.1.1
+At time 6.12819s client sent 512 bytes
+At time 6.13181s server received 512 bytes from 192.168.1.1
+At time 6.13638s client sent 512 bytes
+At time 6.14s server received 512 bytes from 192.168.1.1
+At time 6.14458s client sent 512 bytes
+At time 6.14819s server received 512 bytes from 192.168.1.1
+At time 6.15277s client sent 512 bytes
+At time 6.15638s server received 512 bytes from 192.168.1.1
+At time 6.16096s client sent 512 bytes
+At time 6.16457s server received 512 bytes from 192.168.1.1
+At time 6.16915s client sent 512 bytes
+At time 6.17277s server received 512 bytes from 192.168.1.1
+At time 6.17734s client sent 512 bytes
+At time 6.18096s server received 512 bytes from 192.168.1.1
+At time 6.18554s client sent 512 bytes
+At time 6.18915s server received 512 bytes from 192.168.1.1
+At time 6.19373s client sent 512 bytes
+At time 6.19734s server received 512 bytes from 192.168.1.1
+At time 6.20192s client sent 512 bytes
+At time 6.20553s server received 512 bytes from 192.168.1.1
+At time 6.21011s client sent 512 bytes
+At time 6.21373s server received 512 bytes from 192.168.1.1
+At time 6.2183s client sent 512 bytes
+At time 6.22192s server received 512 bytes from 192.168.1.1
+At time 6.2265s client sent 512 bytes
+At time 6.23011s server received 512 bytes from 192.168.1.1
+At time 6.23469s client sent 512 bytes
+At time 6.2383s server received 512 bytes from 192.168.1.1
+At time 6.24288s client sent 512 bytes
+At time 6.24649s server received 512 bytes from 192.168.1.1
+At time 6.25107s client sent 512 bytes
+At time 6.25469s server received 512 bytes from 192.168.1.1
+At time 6.25926s client sent 512 bytes
+At time 6.26288s server received 512 bytes from 192.168.1.1
+At time 6.26746s client sent 512 bytes
+At time 6.27107s server received 512 bytes from 192.168.1.1
+At time 6.27565s client sent 512 bytes
+At time 6.27926s server received 512 bytes from 192.168.1.1
+At time 6.28384s client sent 512 bytes
+At time 6.28745s server received 512 bytes from 192.168.1.1
+At time 6.29203s client sent 512 bytes
+At time 6.29565s server received 512 bytes from 192.168.1.1
+At time 6.30022s client sent 512 bytes
+At time 6.30384s server received 512 bytes from 192.168.1.1
+At time 6.30842s client sent 512 bytes
+At time 6.31203s server received 512 bytes from 192.168.1.1
+At time 6.31661s client sent 512 bytes
+At time 6.32022s server received 512 bytes from 192.168.1.1
+At time 6.3248s client sent 512 bytes
+At time 6.32841s server received 512 bytes from 192.168.1.1
+At time 6.33299s client sent 512 bytes
+At time 6.33661s server received 512 bytes from 192.168.1.1
+At time 6.34118s client sent 512 bytes
+At time 6.3448s server received 512 bytes from 192.168.1.1
+At time 6.34938s client sent 512 bytes
+At time 6.35299s server received 512 bytes from 192.168.1.1
+At time 6.35757s client sent 512 bytes
+At time 6.36118s server received 512 bytes from 192.168.1.1
+At time 6.36576s client sent 512 bytes
+At time 6.36937s server received 512 bytes from 192.168.1.1
+At time 6.37395s client sent 512 bytes
+At time 6.37757s server received 512 bytes from 192.168.1.1
+At time 6.38214s client sent 512 bytes
+At time 6.38576s server received 512 bytes from 192.168.1.1
+At time 6.39034s client sent 512 bytes
+At time 6.39395s server received 512 bytes from 192.168.1.1
+At time 6.39853s client sent 512 bytes
+At time 6.40214s server received 512 bytes from 192.168.1.1
+At time 6.40672s client sent 512 bytes
+At time 6.41033s server received 512 bytes from 192.168.1.1
+At time 6.41491s client sent 512 bytes
+At time 6.41853s server received 512 bytes from 192.168.1.1
+At time 6.4231s client sent 512 bytes
+At time 6.42672s server received 512 bytes from 192.168.1.1
+At time 6.4313s client sent 512 bytes
+At time 6.43491s server received 512 bytes from 192.168.1.1
+At time 6.43949s client sent 512 bytes
+At time 6.4431s server received 512 bytes from 192.168.1.1
+At time 6.44768s client sent 512 bytes
+At time 6.45129s server received 512 bytes from 192.168.1.1
+At time 6.45587s client sent 512 bytes
+At time 6.45949s server received 512 bytes from 192.168.1.1
+At time 6.46406s client sent 512 bytes
+At time 6.46768s server received 512 bytes from 192.168.1.1
+At time 6.47226s client sent 512 bytes
+At time 6.47587s server received 512 bytes from 192.168.1.1
+At time 6.48045s client sent 512 bytes
+At time 6.48406s server received 512 bytes from 192.168.1.1
+At time 6.48864s client sent 512 bytes
+At time 6.49225s server received 512 bytes from 192.168.1.1
+At time 6.49683s client sent 512 bytes
+At time 6.50045s server received 512 bytes from 192.168.1.1
+At time 6.50502s client sent 512 bytes
+At time 6.50864s server received 512 bytes from 192.168.1.1
+At time 6.51322s client sent 512 bytes
+At time 6.51683s server received 512 bytes from 192.168.1.1
+At time 6.52141s client sent 512 bytes
+At time 6.52502s server received 512 bytes from 192.168.1.1
+At time 6.5296s client sent 512 bytes
+At time 6.53321s server received 512 bytes from 192.168.1.1
+At time 6.53779s client sent 512 bytes
+At time 6.54141s server received 512 bytes from 192.168.1.1
+At time 6.54598s client sent 512 bytes
+At time 6.5496s server received 512 bytes from 192.168.1.1
+At time 6.55418s client sent 512 bytes
+At time 6.55779s server received 512 bytes from 192.168.1.1
+At time 6.56237s client sent 512 bytes
+At time 6.56598s server received 512 bytes from 192.168.1.1
+At time 6.57056s client sent 512 bytes
+At time 6.57417s server received 512 bytes from 192.168.1.1
+At time 6.57875s client sent 512 bytes
+At time 6.58237s server received 512 bytes from 192.168.1.1
+At time 6.58694s client sent 512 bytes
+At time 6.59056s server received 512 bytes from 192.168.1.1
+At time 6.59514s client sent 512 bytes
+At time 6.59875s server received 512 bytes from 192.168.1.1
+At time 6.60333s client sent 512 bytes
+At time 6.60694s server received 512 bytes from 192.168.1.1
+At time 6.61152s client sent 512 bytes
+At time 6.61513s server received 512 bytes from 192.168.1.1
+At time 6.61971s client sent 512 bytes
+At time 6.62333s server received 512 bytes from 192.168.1.1
+At time 6.6279s client sent 512 bytes
+At time 6.63152s server received 512 bytes from 192.168.1.1
+At time 6.6361s client sent 512 bytes
+At time 6.63971s server received 512 bytes from 192.168.1.1
+At time 6.64429s client sent 512 bytes
+At time 6.6479s server received 512 bytes from 192.168.1.1
+At time 6.65248s client sent 512 bytes
+At time 6.65609s server received 512 bytes from 192.168.1.1
+At time 6.66067s client sent 512 bytes
+At time 6.66429s server received 512 bytes from 192.168.1.1
+At time 6.66886s client sent 512 bytes
+At time 6.67248s server received 512 bytes from 192.168.1.1
+At time 6.67706s client sent 512 bytes
+At time 6.68067s server received 512 bytes from 192.168.1.1
+At time 6.68525s client sent 512 bytes
+At time 6.68886s server received 512 bytes from 192.168.1.1
+At time 6.69344s client sent 512 bytes
+At time 6.69705s server received 512 bytes from 192.168.1.1
+At time 6.70163s client sent 512 bytes
+At time 6.70525s server received 512 bytes from 192.168.1.1
+At time 6.70982s client sent 512 bytes
+At time 6.71344s server received 512 bytes from 192.168.1.1
+At time 6.71802s client sent 512 bytes
+At time 6.72163s server received 512 bytes from 192.168.1.1
+At time 6.72621s client sent 512 bytes
+At time 6.72982s server received 512 bytes from 192.168.1.1
+At time 6.7344s client sent 512 bytes
+At time 6.73801s server received 512 bytes from 192.168.1.1
+At time 6.74259s client sent 512 bytes
+At time 6.74621s server received 512 bytes from 192.168.1.1
+At time 6.75078s client sent 512 bytes
+At time 6.7544s server received 512 bytes from 192.168.1.1
+At time 6.75898s client sent 512 bytes
+At time 6.76259s server received 512 bytes from 192.168.1.1
+At time 6.76717s client sent 512 bytes
+At time 6.77078s server received 512 bytes from 192.168.1.1
+At time 6.77536s client sent 512 bytes
+At time 6.77897s server received 512 bytes from 192.168.1.1
+At time 6.78355s client sent 512 bytes
+At time 6.78717s server received 512 bytes from 192.168.1.1
+At time 6.79174s client sent 512 bytes
+At time 6.79536s server received 512 bytes from 192.168.1.1
+At time 6.79994s client sent 512 bytes
+At time 6.80355s server received 512 bytes from 192.168.1.1
+At time 6.80813s client sent 512 bytes
+At time 6.81174s server received 512 bytes from 192.168.1.1
+At time 6.81632s client sent 512 bytes
+At time 6.81993s server received 512 bytes from 192.168.1.1
+At time 6.82451s client sent 512 bytes
+At time 6.82813s server received 512 bytes from 192.168.1.1
+At time 6.8327s client sent 512 bytes
+At time 6.83632s server received 512 bytes from 192.168.1.1
+At time 6.8409s client sent 512 bytes
+At time 6.84451s server received 512 bytes from 192.168.1.1
+At time 6.84909s client sent 512 bytes
+At time 6.8527s server received 512 bytes from 192.168.1.1
+At time 6.85728s client sent 512 bytes
+At time 6.86089s server received 512 bytes from 192.168.1.1
+At time 6.86547s client sent 512 bytes
+At time 6.86909s server received 512 bytes from 192.168.1.1
+At time 6.87366s client sent 512 bytes
+At time 6.87728s server received 512 bytes from 192.168.1.1
+At time 6.88186s client sent 512 bytes
+At time 6.88547s server received 512 bytes from 192.168.1.1
+At time 6.89005s client sent 512 bytes
+At time 6.89366s server received 512 bytes from 192.168.1.1
+At time 6.89824s client sent 512 bytes
+At time 6.90185s server received 512 bytes from 192.168.1.1
+At time 6.90643s client sent 512 bytes
+At time 6.91005s server received 512 bytes from 192.168.1.1
+At time 6.91462s client sent 512 bytes
+At time 6.91824s server received 512 bytes from 192.168.1.1
+At time 6.92282s client sent 512 bytes
+At time 6.92643s server received 512 bytes from 192.168.1.1
+At time 6.93101s client sent 512 bytes
+At time 6.93462s server received 512 bytes from 192.168.1.1
+At time 6.9392s client sent 512 bytes
+At time 6.94281s server received 512 bytes from 192.168.1.1
+At time 6.94739s client sent 512 bytes
+At time 6.95101s server received 512 bytes from 192.168.1.1
+At time 6.95558s client sent 512 bytes
+At time 6.9592s server received 512 bytes from 192.168.1.1
+At time 6.96378s client sent 512 bytes
+At time 6.96739s server received 512 bytes from 192.168.1.1
+At time 6.97197s client sent 512 bytes
+At time 6.97558s server received 512 bytes from 192.168.1.1
+At time 6.98016s client sent 512 bytes
+At time 6.98377s server received 512 bytes from 192.168.1.1
+At time 6.98835s client sent 512 bytes
+At time 6.99197s server received 512 bytes from 192.168.1.1
+At time 6.99654s client sent 512 bytes
+At time 7.00016s server received 512 bytes from 192.168.1.1
+At time 7.00474s client sent 512 bytes
+At time 7.00835s server received 512 bytes from 192.168.1.1
+At time 7.01293s client sent 512 bytes
+At time 7.01654s server received 512 bytes from 192.168.1.1
+At time 7.02112s client sent 512 bytes
+At time 7.02473s server received 512 bytes from 192.168.1.1
+At time 7.02931s client sent 512 bytes
+At time 7.03293s server received 512 bytes from 192.168.1.1
+At time 7.0375s client sent 512 bytes
+At time 7.04112s server received 512 bytes from 192.168.1.1
+At time 7.0457s client sent 512 bytes
+At time 7.04931s server received 512 bytes from 192.168.1.1
+At time 7.05389s client sent 512 bytes
+At time 7.0575s server received 512 bytes from 192.168.1.1
+At time 7.06208s client sent 512 bytes
+At time 7.06569s server received 512 bytes from 192.168.1.1
+At time 7.07027s client sent 512 bytes
+At time 7.07389s server received 512 bytes from 192.168.1.1
+At time 7.07846s client sent 512 bytes
+At time 7.08208s server received 512 bytes from 192.168.1.1
+At time 7.08666s client sent 512 bytes
+At time 7.09027s server received 512 bytes from 192.168.1.1
+At time 7.09485s client sent 512 bytes
+At time 7.09846s server received 512 bytes from 192.168.1.1
+At time 7.10304s client sent 512 bytes
+At time 7.10665s server received 512 bytes from 192.168.1.1
+At time 7.11123s client sent 512 bytes
+At time 7.11485s server received 512 bytes from 192.168.1.1
+At time 7.11942s client sent 512 bytes
+At time 7.12304s server received 512 bytes from 192.168.1.1
+At time 7.12762s client sent 512 bytes
+At time 7.13123s server received 512 bytes from 192.168.1.1
+At time 7.13581s client sent 512 bytes
+At time 7.13942s server received 512 bytes from 192.168.1.1
+At time 7.144s client sent 512 bytes
+At time 7.14761s server received 512 bytes from 192.168.1.1
+At time 7.15219s client sent 512 bytes
+At time 7.15581s server received 512 bytes from 192.168.1.1
+At time 7.16038s client sent 512 bytes
+At time 7.164s server received 512 bytes from 192.168.1.1
+At time 7.16858s client sent 512 bytes
+At time 7.17219s server received 512 bytes from 192.168.1.1
+At time 7.17677s client sent 512 bytes
+At time 7.18038s server received 512 bytes from 192.168.1.1
+At time 7.18496s client sent 512 bytes
+At time 7.18857s server received 512 bytes from 192.168.1.1
+At time 7.19315s client sent 512 bytes
+At time 7.19677s server received 512 bytes from 192.168.1.1
+At time 7.20134s client sent 512 bytes
+At time 7.20496s server received 512 bytes from 192.168.1.1
+At time 7.20954s client sent 512 bytes
+At time 7.21315s server received 512 bytes from 192.168.1.1
+At time 7.21773s client sent 512 bytes
+At time 7.22134s server received 512 bytes from 192.168.1.1
+At time 7.22592s client sent 512 bytes
+At time 7.22953s server received 512 bytes from 192.168.1.1
+At time 7.23411s client sent 512 bytes
+At time 7.23773s server received 512 bytes from 192.168.1.1
+At time 7.2423s client sent 512 bytes
+At time 7.24592s server received 512 bytes from 192.168.1.1
+At time 7.2505s client sent 512 bytes
+At time 7.25411s server received 512 bytes from 192.168.1.1
+At time 7.25869s client sent 512 bytes
+At time 7.2623s server received 512 bytes from 192.168.1.1
+At time 7.26688s client sent 512 bytes
+At time 7.27049s server received 512 bytes from 192.168.1.1
+At time 7.27507s client sent 512 bytes
+At time 7.27869s server received 512 bytes from 192.168.1.1
+At time 7.28326s client sent 512 bytes
+At time 7.28688s server received 512 bytes from 192.168.1.1
+At time 7.29146s client sent 512 bytes
+At time 7.29507s server received 512 bytes from 192.168.1.1
+At time 7.29965s client sent 512 bytes
+At time 7.30326s server received 512 bytes from 192.168.1.1
+At time 7.30784s client sent 512 bytes
+At time 7.31145s server received 512 bytes from 192.168.1.1
+At time 7.31603s client sent 512 bytes
+At time 7.31965s server received 512 bytes from 192.168.1.1
+At time 7.32422s client sent 512 bytes
+At time 7.32784s server received 512 bytes from 192.168.1.1
+At time 7.33242s client sent 512 bytes
+At time 7.33603s server received 512 bytes from 192.168.1.1
+At time 7.34061s client sent 512 bytes
+At time 7.34422s server received 512 bytes from 192.168.1.1
+At time 7.3488s client sent 512 bytes
+At time 7.35241s server received 512 bytes from 192.168.1.1
+At time 7.35699s client sent 512 bytes
+At time 7.36061s server received 512 bytes from 192.168.1.1
+At time 7.36518s client sent 512 bytes
+At time 7.3688s server received 512 bytes from 192.168.1.1
+At time 7.37338s client sent 512 bytes
+At time 7.37699s server received 512 bytes from 192.168.1.1
+At time 7.38157s client sent 512 bytes
+At time 7.38518s server received 512 bytes from 192.168.1.1
+At time 7.38976s client sent 512 bytes
+At time 7.39337s server received 512 bytes from 192.168.1.1
+At time 7.39795s client sent 512 bytes
+At time 7.40157s server received 512 bytes from 192.168.1.1
+At time 7.40614s client sent 512 bytes
+At time 7.40976s server received 512 bytes from 192.168.1.1
+At time 7.41434s client sent 512 bytes
+At time 7.41795s server received 512 bytes from 192.168.1.1
+At time 7.42253s client sent 512 bytes
+At time 7.42614s server received 512 bytes from 192.168.1.1
+At time 7.43072s client sent 512 bytes
+At time 7.43433s server received 512 bytes from 192.168.1.1
+At time 7.43891s client sent 512 bytes
+At time 7.44253s server received 512 bytes from 192.168.1.1
+At time 7.4471s client sent 512 bytes
+At time 7.45072s server received 512 bytes from 192.168.1.1
+At time 7.4553s client sent 512 bytes
+At time 7.45891s server received 512 bytes from 192.168.1.1
+At time 7.46349s client sent 512 bytes
+At time 7.4671s server received 512 bytes from 192.168.1.1
+At time 7.47168s client sent 512 bytes
+At time 7.47529s server received 512 bytes from 192.168.1.1
+At time 7.47987s client sent 512 bytes
+At time 7.48349s server received 512 bytes from 192.168.1.1
+At time 7.48806s client sent 512 bytes
+At time 7.49168s server received 512 bytes from 192.168.1.1
+At time 7.49626s client sent 512 bytes
+At time 7.49987s server received 512 bytes from 192.168.1.1
+At time 7.50445s client sent 512 bytes
+At time 7.50806s server received 512 bytes from 192.168.1.1
+At time 7.51264s client sent 512 bytes
+At time 7.51625s server received 512 bytes from 192.168.1.1
+At time 7.52083s client sent 512 bytes
+At time 7.52445s server received 512 bytes from 192.168.1.1
+At time 7.52902s client sent 512 bytes
+At time 7.53264s server received 512 bytes from 192.168.1.1
+At time 7.53722s client sent 512 bytes
+At time 7.54083s server received 512 bytes from 192.168.1.1
+At time 7.54541s client sent 512 bytes
+At time 7.54902s server received 512 bytes from 192.168.1.1
+At time 7.5536s client sent 512 bytes
+At time 7.55721s server received 512 bytes from 192.168.1.1
+At time 7.56179s client sent 512 bytes
+At time 7.56541s server received 512 bytes from 192.168.1.1
+At time 7.56998s client sent 512 bytes
+At time 7.5736s server received 512 bytes from 192.168.1.1
+At time 7.57818s client sent 512 bytes
+At time 7.58179s server received 512 bytes from 192.168.1.1
+At time 7.58637s client sent 512 bytes
+At time 7.58998s server received 512 bytes from 192.168.1.1
+At time 7.59456s client sent 512 bytes
+At time 7.59817s server received 512 bytes from 192.168.1.1
+At time 7.60275s client sent 512 bytes
+At time 7.60637s server received 512 bytes from 192.168.1.1
+At time 7.61094s client sent 512 bytes
+At time 7.61456s server received 512 bytes from 192.168.1.1
+At time 7.61914s client sent 512 bytes
+At time 7.62275s server received 512 bytes from 192.168.1.1
+At time 7.62733s client sent 512 bytes
+At time 7.63094s server received 512 bytes from 192.168.1.1
+At time 7.63552s client sent 512 bytes
+At time 7.63913s server received 512 bytes from 192.168.1.1
+At time 7.64371s client sent 512 bytes
+At time 7.64733s server received 512 bytes from 192.168.1.1
+At time 7.6519s client sent 512 bytes
+At time 7.65552s server received 512 bytes from 192.168.1.1
+At time 7.6601s client sent 512 bytes
+At time 7.66371s server received 512 bytes from 192.168.1.1
+At time 7.66829s client sent 512 bytes
+At time 7.6719s server received 512 bytes from 192.168.1.1
+At time 7.67648s client sent 512 bytes
+At time 7.68009s server received 512 bytes from 192.168.1.1
+At time 7.68467s client sent 512 bytes
+At time 7.68829s server received 512 bytes from 192.168.1.1
+At time 7.69286s client sent 512 bytes
+At time 7.69648s server received 512 bytes from 192.168.1.1
+At time 7.70106s client sent 512 bytes
+At time 7.70467s server received 512 bytes from 192.168.1.1
+At time 7.70925s client sent 512 bytes
+At time 7.71286s server received 512 bytes from 192.168.1.1
+At time 7.71744s client sent 512 bytes
+At time 7.72105s server received 512 bytes from 192.168.1.1
+At time 7.72563s client sent 512 bytes
+At time 7.72925s server received 512 bytes from 192.168.1.1
+At time 7.73382s client sent 512 bytes
+At time 7.73744s server received 512 bytes from 192.168.1.1
+At time 7.74202s client sent 512 bytes
+At time 7.74563s server received 512 bytes from 192.168.1.1
+At time 7.75021s client sent 512 bytes
+At time 7.75382s server received 512 bytes from 192.168.1.1
+At time 7.7584s client sent 512 bytes
+At time 7.76201s server received 512 bytes from 192.168.1.1
+At time 7.76659s client sent 512 bytes
+At time 7.77021s server received 512 bytes from 192.168.1.1
+At time 7.77478s client sent 512 bytes
+At time 7.7784s server received 512 bytes from 192.168.1.1
+At time 7.78298s client sent 512 bytes
+At time 7.78659s server received 512 bytes from 192.168.1.1
+At time 7.79117s client sent 512 bytes
+At time 7.79478s server received 512 bytes from 192.168.1.1
+At time 7.79936s client sent 512 bytes
+At time 7.80297s server received 512 bytes from 192.168.1.1
+At time 7.80755s client sent 512 bytes
+At time 7.81117s server received 512 bytes from 192.168.1.1
+At time 7.81574s client sent 512 bytes
+At time 7.81936s server received 512 bytes from 192.168.1.1
+At time 7.82394s client sent 512 bytes
+At time 7.82755s server received 512 bytes from 192.168.1.1
+At time 7.83213s client sent 512 bytes
+At time 7.83574s server received 512 bytes from 192.168.1.1
+At time 7.84032s client sent 512 bytes
+At time 7.84393s server received 512 bytes from 192.168.1.1
+At time 7.84851s client sent 512 bytes
+At time 7.85213s server received 512 bytes from 192.168.1.1
+At time 7.8567s client sent 512 bytes
+At time 7.86032s server received 512 bytes from 192.168.1.1
+At time 7.8649s client sent 512 bytes
+At time 7.86851s server received 512 bytes from 192.168.1.1
+At time 7.87309s client sent 512 bytes
+At time 7.8767s server received 512 bytes from 192.168.1.1
+At time 7.88128s client sent 512 bytes
+At time 7.88489s server received 512 bytes from 192.168.1.1
+At time 7.88947s client sent 512 bytes
+At time 7.89309s server received 512 bytes from 192.168.1.1
+At time 7.89766s client sent 512 bytes
+At time 7.90128s server received 512 bytes from 192.168.1.1
+At time 7.90586s client sent 512 bytes
+At time 7.90947s server received 512 bytes from 192.168.1.1
+At time 7.91405s client sent 512 bytes
+At time 7.91766s server received 512 bytes from 192.168.1.1
+At time 7.92224s client sent 512 bytes
+At time 7.92585s server received 512 bytes from 192.168.1.1
+At time 7.93043s client sent 512 bytes
+At time 7.93405s server received 512 bytes from 192.168.1.1
+At time 7.93862s client sent 512 bytes
+At time 7.94224s server received 512 bytes from 192.168.1.1
+At time 7.94682s client sent 512 bytes
+At time 7.95043s server received 512 bytes from 192.168.1.1
+At time 7.95501s client sent 512 bytes
+At time 7.95862s server received 512 bytes from 192.168.1.1
+At time 7.9632s client sent 512 bytes
+At time 7.96681s server received 512 bytes from 192.168.1.1
+At time 7.97139s client sent 512 bytes
+At time 7.97501s server received 512 bytes from 192.168.1.1
+At time 7.97958s client sent 512 bytes
+At time 7.9832s server received 512 bytes from 192.168.1.1
+At time 7.98778s client sent 512 bytes
+At time 7.99139s server received 512 bytes from 192.168.1.1
+At time 7.99597s client sent 512 bytes
+At time 7.99958s server received 512 bytes from 192.168.1.1
+At time 8.00416s client sent 512 bytes
+At time 8.00777s server received 512 bytes from 192.168.1.1
+At time 8.01235s client sent 512 bytes
+At time 8.01597s server received 512 bytes from 192.168.1.1
+At time 8.02054s client sent 512 bytes
+At time 8.02416s server received 512 bytes from 192.168.1.1
+At time 8.02874s client sent 512 bytes
+At time 8.03235s server received 512 bytes from 192.168.1.1
+At time 8.03693s client sent 512 bytes
+At time 8.04054s server received 512 bytes from 192.168.1.1
+At time 8.04512s client sent 512 bytes
+At time 8.04873s server received 512 bytes from 192.168.1.1
+At time 8.05331s client sent 512 bytes
+At time 8.05693s server received 512 bytes from 192.168.1.1
+At time 8.0615s client sent 512 bytes
+At time 8.06512s server received 512 bytes from 192.168.1.1
+At time 8.0697s client sent 512 bytes
+At time 8.07331s server received 512 bytes from 192.168.1.1
+At time 8.07789s client sent 512 bytes
+At time 8.0815s server received 512 bytes from 192.168.1.1
+At time 8.08608s client sent 512 bytes
+At time 8.08969s server received 512 bytes from 192.168.1.1
+At time 8.09427s client sent 512 bytes
+At time 8.09789s server received 512 bytes from 192.168.1.1
+At time 8.10246s client sent 512 bytes
+At time 8.10608s server received 512 bytes from 192.168.1.1
+At time 8.11066s client sent 512 bytes
+At time 8.11427s server received 512 bytes from 192.168.1.1
+At time 8.11885s client sent 512 bytes
+At time 8.12246s server received 512 bytes from 192.168.1.1
+At time 8.12704s client sent 512 bytes
+At time 8.13065s server received 512 bytes from 192.168.1.1
+At time 8.13523s client sent 512 bytes
+At time 8.13885s server received 512 bytes from 192.168.1.1
+At time 8.14342s client sent 512 bytes
+At time 8.14704s server received 512 bytes from 192.168.1.1
+At time 8.15162s client sent 512 bytes
+At time 8.15523s server received 512 bytes from 192.168.1.1
+At time 8.15981s client sent 512 bytes
+At time 8.16342s server received 512 bytes from 192.168.1.1
+At time 8.168s client sent 512 bytes
+At time 8.17161s server received 512 bytes from 192.168.1.1
+At time 8.17619s client sent 512 bytes
+At time 8.17981s server received 512 bytes from 192.168.1.1
+At time 8.18438s client sent 512 bytes
+At time 8.188s server received 512 bytes from 192.168.1.1
+At time 8.19258s client sent 512 bytes
+At time 8.19619s server received 512 bytes from 192.168.1.1
+At time 8.20077s client sent 512 bytes
+At time 8.20438s server received 512 bytes from 192.168.1.1
+At time 8.20896s client sent 512 bytes
+At time 8.21257s server received 512 bytes from 192.168.1.1
+At time 8.21715s client sent 512 bytes
+At time 8.22077s server received 512 bytes from 192.168.1.1
+At time 8.22534s client sent 512 bytes
+At time 8.22896s server received 512 bytes from 192.168.1.1
+At time 8.23354s client sent 512 bytes
+At time 8.23715s server received 512 bytes from 192.168.1.1
+At time 8.24173s client sent 512 bytes
+At time 8.24534s server received 512 bytes from 192.168.1.1
+At time 8.24992s client sent 512 bytes
+At time 8.25353s server received 512 bytes from 192.168.1.1
+At time 8.25811s client sent 512 bytes
+At time 8.26173s server received 512 bytes from 192.168.1.1
+At time 8.2663s client sent 512 bytes
+At time 8.26992s server received 512 bytes from 192.168.1.1
+At time 8.2745s client sent 512 bytes
+At time 8.27811s server received 512 bytes from 192.168.1.1
+At time 8.28269s client sent 512 bytes
+At time 8.2863s server received 512 bytes from 192.168.1.1
+At time 8.29088s client sent 512 bytes
+At time 8.29449s server received 512 bytes from 192.168.1.1
+At time 8.29907s client sent 512 bytes
+At time 8.30269s server received 512 bytes from 192.168.1.1
+At time 8.30726s client sent 512 bytes
+At time 8.31088s server received 512 bytes from 192.168.1.1
+At time 8.31546s client sent 512 bytes
+At time 8.31907s server received 512 bytes from 192.168.1.1
+At time 8.32365s client sent 512 bytes
+At time 8.32726s server received 512 bytes from 192.168.1.1
+At time 8.33184s client sent 512 bytes
+At time 8.33545s server received 512 bytes from 192.168.1.1
+At time 8.34003s client sent 512 bytes
+At time 8.34365s server received 512 bytes from 192.168.1.1
+At time 8.34822s client sent 512 bytes
+At time 8.35184s server received 512 bytes from 192.168.1.1
+At time 8.35642s client sent 512 bytes
+At time 8.36003s server received 512 bytes from 192.168.1.1
+At time 8.36461s client sent 512 bytes
+At time 8.36822s server received 512 bytes from 192.168.1.1
+At time 8.3728s client sent 512 bytes
+At time 8.37641s server received 512 bytes from 192.168.1.1
+At time 8.38099s client sent 512 bytes
+At time 8.38461s server received 512 bytes from 192.168.1.1
+At time 8.38918s client sent 512 bytes
+At time 8.3928s server received 512 bytes from 192.168.1.1
+At time 8.39738s client sent 512 bytes
+At time 8.40099s server received 512 bytes from 192.168.1.1
+At time 8.40557s client sent 512 bytes
+At time 8.40918s server received 512 bytes from 192.168.1.1
+At time 8.41376s client sent 512 bytes
+At time 8.41737s server received 512 bytes from 192.168.1.1
+At time 8.42195s client sent 512 bytes
+At time 8.42557s server received 512 bytes from 192.168.1.1
+At time 8.43014s client sent 512 bytes
+At time 8.43376s server received 512 bytes from 192.168.1.1
+At time 8.43834s client sent 512 bytes
+At time 8.44195s server received 512 bytes from 192.168.1.1
+At time 8.44653s client sent 512 bytes
+At time 8.45014s server received 512 bytes from 192.168.1.1
+At time 8.45472s client sent 512 bytes
+At time 8.45833s server received 512 bytes from 192.168.1.1
+At time 8.46291s client sent 512 bytes
+At time 8.46653s server received 512 bytes from 192.168.1.1
+At time 8.4711s client sent 512 bytes
+At time 8.47472s server received 512 bytes from 192.168.1.1
+At time 8.4793s client sent 512 bytes
+At time 8.48291s server received 512 bytes from 192.168.1.1
+At time 8.48749s client sent 512 bytes
+At time 8.4911s server received 512 bytes from 192.168.1.1
+At time 8.49568s client sent 512 bytes
+At time 8.49929s server received 512 bytes from 192.168.1.1
+At time 8.50387s client sent 512 bytes
+At time 8.50749s server received 512 bytes from 192.168.1.1
+At time 8.51206s client sent 512 bytes
+At time 8.51568s server received 512 bytes from 192.168.1.1
+At time 8.52026s client sent 512 bytes
+At time 8.52387s server received 512 bytes from 192.168.1.1
+At time 8.52845s client sent 512 bytes
+At time 8.53206s server received 512 bytes from 192.168.1.1
+At time 8.53664s client sent 512 bytes
+At time 8.54025s server received 512 bytes from 192.168.1.1
+At time 8.54483s client sent 512 bytes
+At time 8.54845s server received 512 bytes from 192.168.1.1
+At time 8.55302s client sent 512 bytes
+At time 8.55664s server received 512 bytes from 192.168.1.1
+At time 8.56122s client sent 512 bytes
+At time 8.56483s server received 512 bytes from 192.168.1.1
+At time 8.56941s client sent 512 bytes
+At time 8.57302s server received 512 bytes from 192.168.1.1
+At time 8.5776s client sent 512 bytes
+At time 8.58121s server received 512 bytes from 192.168.1.1
+At time 8.58579s client sent 512 bytes
+At time 8.58941s server received 512 bytes from 192.168.1.1
+At time 8.59398s client sent 512 bytes
+At time 8.5976s server received 512 bytes from 192.168.1.1
+At time 8.60218s client sent 512 bytes
+At time 8.60579s server received 512 bytes from 192.168.1.1
+At time 8.61037s client sent 512 bytes
+At time 8.61398s server received 512 bytes from 192.168.1.1
+At time 8.61856s client sent 512 bytes
+At time 8.62217s server received 512 bytes from 192.168.1.1
+At time 8.62675s client sent 512 bytes
+At time 8.63037s server received 512 bytes from 192.168.1.1
+At time 8.63494s client sent 512 bytes
+At time 8.63856s server received 512 bytes from 192.168.1.1
+At time 8.64314s client sent 512 bytes
+At time 8.64675s server received 512 bytes from 192.168.1.1
+At time 8.65133s client sent 512 bytes
+At time 8.65494s server received 512 bytes from 192.168.1.1
+At time 8.65952s client sent 512 bytes
+At time 8.66313s server received 512 bytes from 192.168.1.1
+At time 8.66771s client sent 512 bytes
+At time 8.67133s server received 512 bytes from 192.168.1.1
+At time 8.6759s client sent 512 bytes
+At time 8.67952s server received 512 bytes from 192.168.1.1
+At time 8.6841s client sent 512 bytes
+At time 8.68771s server received 512 bytes from 192.168.1.1
+At time 8.69229s client sent 512 bytes
+At time 8.6959s server received 512 bytes from 192.168.1.1
+At time 8.70048s client sent 512 bytes
+At time 8.70409s server received 512 bytes from 192.168.1.1
+At time 8.70867s client sent 512 bytes
+At time 8.71229s server received 512 bytes from 192.168.1.1
+At time 8.71686s client sent 512 bytes
+At time 8.72048s server received 512 bytes from 192.168.1.1
+At time 8.72506s client sent 512 bytes
+At time 8.72867s server received 512 bytes from 192.168.1.1
+At time 8.73325s client sent 512 bytes
+At time 8.73686s server received 512 bytes from 192.168.1.1
+At time 8.74144s client sent 512 bytes
+At time 8.74505s server received 512 bytes from 192.168.1.1
+At time 8.74963s client sent 512 bytes
+At time 8.75325s server received 512 bytes from 192.168.1.1
+At time 8.75782s client sent 512 bytes
+At time 8.76144s server received 512 bytes from 192.168.1.1
+At time 8.76602s client sent 512 bytes
+At time 8.76963s server received 512 bytes from 192.168.1.1
+At time 8.77421s client sent 512 bytes
+At time 8.77782s server received 512 bytes from 192.168.1.1
+At time 8.7824s client sent 512 bytes
+At time 8.78601s server received 512 bytes from 192.168.1.1
+At time 8.79059s client sent 512 bytes
+At time 8.79421s server received 512 bytes from 192.168.1.1
+At time 8.79878s client sent 512 bytes
+At time 8.8024s server received 512 bytes from 192.168.1.1
+At time 8.80698s client sent 512 bytes
+At time 8.81059s server received 512 bytes from 192.168.1.1
+At time 8.81517s client sent 512 bytes
+At time 8.81878s server received 512 bytes from 192.168.1.1
+At time 8.82336s client sent 512 bytes
+At time 8.82697s server received 512 bytes from 192.168.1.1
+At time 8.83155s client sent 512 bytes
+At time 8.83517s server received 512 bytes from 192.168.1.1
+At time 8.83974s client sent 512 bytes
+At time 8.84336s server received 512 bytes from 192.168.1.1
+At time 8.84794s client sent 512 bytes
+At time 8.85155s server received 512 bytes from 192.168.1.1
+At time 8.85613s client sent 512 bytes
+At time 8.85974s server received 512 bytes from 192.168.1.1
+At time 8.86432s client sent 512 bytes
+At time 8.86793s server received 512 bytes from 192.168.1.1
+At time 8.87251s client sent 512 bytes
+At time 8.87613s server received 512 bytes from 192.168.1.1
+At time 8.8807s client sent 512 bytes
+At time 8.88432s server received 512 bytes from 192.168.1.1
+At time 8.8889s client sent 512 bytes
+At time 8.89251s server received 512 bytes from 192.168.1.1
+At time 8.89709s client sent 512 bytes
+At time 8.9007s server received 512 bytes from 192.168.1.1
+At time 8.90528s client sent 512 bytes
+At time 8.90889s server received 512 bytes from 192.168.1.1
+At time 8.91347s client sent 512 bytes
+At time 8.91709s server received 512 bytes from 192.168.1.1
+At time 8.92166s client sent 512 bytes
+At time 8.92528s server received 512 bytes from 192.168.1.1
+At time 8.92986s client sent 512 bytes
+At time 8.93347s server received 512 bytes from 192.168.1.1
+At time 8.93805s client sent 512 bytes
+At time 8.94166s server received 512 bytes from 192.168.1.1
+At time 8.94624s client sent 512 bytes
+At time 8.94985s server received 512 bytes from 192.168.1.1
+At time 8.95443s client sent 512 bytes
+At time 8.95805s server received 512 bytes from 192.168.1.1
+At time 8.96262s client sent 512 bytes
+At time 8.96624s server received 512 bytes from 192.168.1.1
+At time 8.97082s client sent 512 bytes
+At time 8.97443s server received 512 bytes from 192.168.1.1
+At time 8.97901s client sent 512 bytes
+At time 8.98262s server received 512 bytes from 192.168.1.1
+At time 8.9872s client sent 512 bytes
+At time 8.99081s server received 512 bytes from 192.168.1.1
+At time 8.99539s client sent 512 bytes
+At time 8.99901s server received 512 bytes from 192.168.1.1
+>>> At time 9s: AS1-AS4 direct link RESTORED <<<
+At time 9.00358s client sent 512 bytes
+At time 9.0048s server received 512 bytes from 192.168.4.1
+At time 9.0072s server received 512 bytes from 192.168.1.1
+At time 9.01178s client sent 512 bytes
+At time 9.01299s server received 512 bytes from 192.168.4.1
+At time 9.01997s client sent 512 bytes
+At time 9.02118s server received 512 bytes from 192.168.4.1
+At time 9.02816s client sent 512 bytes
+At time 9.02938s server received 512 bytes from 192.168.4.1
+At time 9.03635s client sent 512 bytes
+At time 9.03757s server received 512 bytes from 192.168.4.1
+At time 9.04454s client sent 512 bytes
+At time 9.04576s server received 512 bytes from 192.168.4.1
+At time 9.05274s client sent 512 bytes
+At time 9.05395s server received 512 bytes from 192.168.4.1
+At time 9.06093s client sent 512 bytes
+At time 9.06214s server received 512 bytes from 192.168.4.1
+At time 9.06912s client sent 512 bytes
+At time 9.07034s server received 512 bytes from 192.168.4.1
+At time 9.07731s client sent 512 bytes
+At time 9.07853s server received 512 bytes from 192.168.4.1
+At time 9.0855s client sent 512 bytes
+At time 9.08672s server received 512 bytes from 192.168.4.1
+At time 9.0937s client sent 512 bytes
+At time 9.09491s server received 512 bytes from 192.168.4.1
+At time 9.10189s client sent 512 bytes
+At time 9.1031s server received 512 bytes from 192.168.4.1
+At time 9.11008s client sent 512 bytes
+At time 9.1113s server received 512 bytes from 192.168.4.1
+At time 9.11827s client sent 512 bytes
+At time 9.11949s server received 512 bytes from 192.168.4.1
+At time 9.12646s client sent 512 bytes
+At time 9.12768s server received 512 bytes from 192.168.4.1
+At time 9.13466s client sent 512 bytes
+At time 9.13587s server received 512 bytes from 192.168.4.1
+At time 9.14285s client sent 512 bytes
+At time 9.14406s server received 512 bytes from 192.168.4.1
+At time 9.15104s client sent 512 bytes
+At time 9.15226s server received 512 bytes from 192.168.4.1
+At time 9.15923s client sent 512 bytes
+At time 9.16045s server received 512 bytes from 192.168.4.1
+At time 9.16742s client sent 512 bytes
+At time 9.16864s server received 512 bytes from 192.168.4.1
+At time 9.17562s client sent 512 bytes
+At time 9.17683s server received 512 bytes from 192.168.4.1
+At time 9.18381s client sent 512 bytes
+At time 9.18502s server received 512 bytes from 192.168.4.1
+At time 9.192s client sent 512 bytes
+At time 9.19322s server received 512 bytes from 192.168.4.1
+At time 9.20019s client sent 512 bytes
+At time 9.20141s server received 512 bytes from 192.168.4.1
+At time 9.20838s client sent 512 bytes
+At time 9.2096s server received 512 bytes from 192.168.4.1
+At time 9.21658s client sent 512 bytes
+At time 9.21779s server received 512 bytes from 192.168.4.1
+At time 9.22477s client sent 512 bytes
+At time 9.22598s server received 512 bytes from 192.168.4.1
+At time 9.23296s client sent 512 bytes
+At time 9.23418s server received 512 bytes from 192.168.4.1
+At time 9.24115s client sent 512 bytes
+At time 9.24237s server received 512 bytes from 192.168.4.1
+At time 9.24934s client sent 512 bytes
+At time 9.25056s server received 512 bytes from 192.168.4.1
+At time 9.25754s client sent 512 bytes
+At time 9.25875s server received 512 bytes from 192.168.4.1
+At time 9.26573s client sent 512 bytes
+At time 9.26694s server received 512 bytes from 192.168.4.1
+At time 9.27392s client sent 512 bytes
+At time 9.27514s server received 512 bytes from 192.168.4.1
+At time 9.28211s client sent 512 bytes
+At time 9.28333s server received 512 bytes from 192.168.4.1
+At time 9.2903s client sent 512 bytes
+At time 9.29152s server received 512 bytes from 192.168.4.1
+At time 9.2985s client sent 512 bytes
+At time 9.29971s server received 512 bytes from 192.168.4.1
+At time 9.30669s client sent 512 bytes
+At time 9.3079s server received 512 bytes from 192.168.4.1
+At time 9.31488s client sent 512 bytes
+At time 9.3161s server received 512 bytes from 192.168.4.1
+At time 9.32307s client sent 512 bytes
+At time 9.32429s server received 512 bytes from 192.168.4.1
+At time 9.33126s client sent 512 bytes
+At time 9.33248s server received 512 bytes from 192.168.4.1
+At time 9.33946s client sent 512 bytes
+At time 9.34067s server received 512 bytes from 192.168.4.1
+At time 9.34765s client sent 512 bytes
+At time 9.34886s server received 512 bytes from 192.168.4.1
+At time 9.35584s client sent 512 bytes
+At time 9.35706s server received 512 bytes from 192.168.4.1
+At time 9.36403s client sent 512 bytes
+At time 9.36525s server received 512 bytes from 192.168.4.1
+At time 9.37222s client sent 512 bytes
+At time 9.37344s server received 512 bytes from 192.168.4.1
+At time 9.38042s client sent 512 bytes
+At time 9.38163s server received 512 bytes from 192.168.4.1
+At time 9.38861s client sent 512 bytes
+At time 9.38982s server received 512 bytes from 192.168.4.1
+At time 9.3968s client sent 512 bytes
+At time 9.39802s server received 512 bytes from 192.168.4.1
+At time 9.40499s client sent 512 bytes
+At time 9.40621s server received 512 bytes from 192.168.4.1
+At time 9.41318s client sent 512 bytes
+At time 9.4144s server received 512 bytes from 192.168.4.1
+At time 9.42138s client sent 512 bytes
+At time 9.42259s server received 512 bytes from 192.168.4.1
+At time 9.42957s client sent 512 bytes
+At time 9.43078s server received 512 bytes from 192.168.4.1
+At time 9.43776s client sent 512 bytes
+At time 9.43898s server received 512 bytes from 192.168.4.1
+At time 9.44595s client sent 512 bytes
+At time 9.44717s server received 512 bytes from 192.168.4.1
+At time 9.45414s client sent 512 bytes
+At time 9.45536s server received 512 bytes from 192.168.4.1
+At time 9.46234s client sent 512 bytes
+At time 9.46355s server received 512 bytes from 192.168.4.1
+At time 9.47053s client sent 512 bytes
+At time 9.47174s server received 512 bytes from 192.168.4.1
+At time 9.47872s client sent 512 bytes
+At time 9.47994s server received 512 bytes from 192.168.4.1
+At time 9.48691s client sent 512 bytes
+At time 9.48813s server received 512 bytes from 192.168.4.1
+At time 9.4951s client sent 512 bytes
+At time 9.49632s server received 512 bytes from 192.168.4.1
+At time 9.5033s client sent 512 bytes
+At time 9.50451s server received 512 bytes from 192.168.4.1
+At time 9.51149s client sent 512 bytes
+At time 9.5127s server received 512 bytes from 192.168.4.1
+At time 9.51968s client sent 512 bytes
+At time 9.5209s server received 512 bytes from 192.168.4.1
+At time 9.52787s client sent 512 bytes
+At time 9.52909s server received 512 bytes from 192.168.4.1
+At time 9.53606s client sent 512 bytes
+At time 9.53728s server received 512 bytes from 192.168.4.1
+At time 9.54426s client sent 512 bytes
+At time 9.54547s server received 512 bytes from 192.168.4.1
+At time 9.55245s client sent 512 bytes
+At time 9.55366s server received 512 bytes from 192.168.4.1
+At time 9.56064s client sent 512 bytes
+At time 9.56186s server received 512 bytes from 192.168.4.1
+At time 9.56883s client sent 512 bytes
+At time 9.57005s server received 512 bytes from 192.168.4.1
+At time 9.57702s client sent 512 bytes
+At time 9.57824s server received 512 bytes from 192.168.4.1
+At time 9.58522s client sent 512 bytes
+At time 9.58643s server received 512 bytes from 192.168.4.1
+At time 9.59341s client sent 512 bytes
+At time 9.59462s server received 512 bytes from 192.168.4.1
+At time 9.6016s client sent 512 bytes
+At time 9.60282s server received 512 bytes from 192.168.4.1
+At time 9.60979s client sent 512 bytes
+At time 9.61101s server received 512 bytes from 192.168.4.1
+At time 9.61798s client sent 512 bytes
+At time 9.6192s server received 512 bytes from 192.168.4.1
+At time 9.62618s client sent 512 bytes
+At time 9.62739s server received 512 bytes from 192.168.4.1
+At time 9.63437s client sent 512 bytes
+At time 9.63558s server received 512 bytes from 192.168.4.1
+At time 9.64256s client sent 512 bytes
+At time 9.64378s server received 512 bytes from 192.168.4.1
+At time 9.65075s client sent 512 bytes
+At time 9.65197s server received 512 bytes from 192.168.4.1
+At time 9.65894s client sent 512 bytes
+At time 9.66016s server received 512 bytes from 192.168.4.1
+At time 9.66714s client sent 512 bytes
+At time 9.66835s server received 512 bytes from 192.168.4.1
+At time 9.67533s client sent 512 bytes
+At time 9.67654s server received 512 bytes from 192.168.4.1
+At time 9.68352s client sent 512 bytes
+At time 9.68474s server received 512 bytes from 192.168.4.1
+At time 9.69171s client sent 512 bytes
+At time 9.69293s server received 512 bytes from 192.168.4.1
+At time 9.6999s client sent 512 bytes
+At time 9.70112s server received 512 bytes from 192.168.4.1
+At time 9.7081s client sent 512 bytes
+At time 9.70931s server received 512 bytes from 192.168.4.1
+At time 9.71629s client sent 512 bytes
+At time 9.7175s server received 512 bytes from 192.168.4.1
+At time 9.72448s client sent 512 bytes
+At time 9.7257s server received 512 bytes from 192.168.4.1
+At time 9.73267s client sent 512 bytes
+At time 9.73389s server received 512 bytes from 192.168.4.1
+At time 9.74086s client sent 512 bytes
+At time 9.74208s server received 512 bytes from 192.168.4.1
+At time 9.74906s client sent 512 bytes
+At time 9.75027s server received 512 bytes from 192.168.4.1
+At time 9.75725s client sent 512 bytes
+At time 9.75846s server received 512 bytes from 192.168.4.1
+At time 9.76544s client sent 512 bytes
+At time 9.76666s server received 512 bytes from 192.168.4.1
+At time 9.77363s client sent 512 bytes
+At time 9.77485s server received 512 bytes from 192.168.4.1
+At time 9.78182s client sent 512 bytes
+At time 9.78304s server received 512 bytes from 192.168.4.1
+At time 9.79002s client sent 512 bytes
+At time 9.79123s server received 512 bytes from 192.168.4.1
+At time 9.79821s client sent 512 bytes
+At time 9.79942s server received 512 bytes from 192.168.4.1
+At time 9.8064s client sent 512 bytes
+At time 9.80762s server received 512 bytes from 192.168.4.1
+At time 9.81459s client sent 512 bytes
+At time 9.81581s server received 512 bytes from 192.168.4.1
+At time 9.82278s client sent 512 bytes
+At time 9.824s server received 512 bytes from 192.168.4.1
+At time 9.83098s client sent 512 bytes
+At time 9.83219s server received 512 bytes from 192.168.4.1
+At time 9.83917s client sent 512 bytes
+At time 9.84038s server received 512 bytes from 192.168.4.1
+At time 9.84736s client sent 512 bytes
+At time 9.84858s server received 512 bytes from 192.168.4.1
+At time 9.85555s client sent 512 bytes
+At time 9.85677s server received 512 bytes from 192.168.4.1
+At time 9.86374s client sent 512 bytes
+At time 9.86496s server received 512 bytes from 192.168.4.1
+At time 9.87194s client sent 512 bytes
+At time 9.87315s server received 512 bytes from 192.168.4.1
+At time 9.88013s client sent 512 bytes
+At time 9.88134s server received 512 bytes from 192.168.4.1
+At time 9.88832s client sent 512 bytes
+At time 9.88954s server received 512 bytes from 192.168.4.1
+At time 9.89651s client sent 512 bytes
+At time 9.89773s server received 512 bytes from 192.168.4.1
+At time 9.9047s client sent 512 bytes
+At time 9.90592s server received 512 bytes from 192.168.4.1
+At time 9.9129s client sent 512 bytes
+At time 9.91411s server received 512 bytes from 192.168.4.1
+At time 9.92109s client sent 512 bytes
+At time 9.9223s server received 512 bytes from 192.168.4.1
+At time 9.92928s client sent 512 bytes
+At time 9.9305s server received 512 bytes from 192.168.4.1
+At time 9.93747s client sent 512 bytes
+At time 9.93869s server received 512 bytes from 192.168.4.1
+At time 9.94566s client sent 512 bytes
+At time 9.94688s server received 512 bytes from 192.168.4.1
+At time 9.95386s client sent 512 bytes
+At time 9.95507s server received 512 bytes from 192.168.4.1
+At time 9.96205s client sent 512 bytes
+At time 9.96326s server received 512 bytes from 192.168.4.1
+At time 9.97024s client sent 512 bytes
+At time 9.97146s server received 512 bytes from 192.168.4.1
+At time 9.97843s client sent 512 bytes
+At time 9.97965s server received 512 bytes from 192.168.4.1
+At time 9.98662s client sent 512 bytes
+At time 9.98784s server received 512 bytes from 192.168.4.1
+At time 9.99482s client sent 512 bytes
+At time 9.99603s server received 512 bytes from 192.168.4.1
+At time 10.003s client sent 512 bytes
+At time 10.0042s server received 512 bytes from 192.168.4.1
+At time 10.0112s client sent 512 bytes
+At time 10.0124s server received 512 bytes from 192.168.4.1
+At time 10.0194s client sent 512 bytes
+At time 10.0206s server received 512 bytes from 192.168.4.1
+At time 10.0276s client sent 512 bytes
+At time 10.0288s server received 512 bytes from 192.168.4.1
+At time 10.0358s client sent 512 bytes
+At time 10.037s server received 512 bytes from 192.168.4.1
+At time 10.044s client sent 512 bytes
+At time 10.0452s server received 512 bytes from 192.168.4.1
+At time 10.0522s client sent 512 bytes
+At time 10.0534s server received 512 bytes from 192.168.4.1
+At time 10.0604s client sent 512 bytes
+At time 10.0616s server received 512 bytes from 192.168.4.1
+At time 10.0685s client sent 512 bytes
+At time 10.0698s server received 512 bytes from 192.168.4.1
+At time 10.0767s client sent 512 bytes
+At time 10.078s server received 512 bytes from 192.168.4.1
+At time 10.0849s client sent 512 bytes
+At time 10.0861s server received 512 bytes from 192.168.4.1
+At time 10.0931s client sent 512 bytes
+At time 10.0943s server received 512 bytes from 192.168.4.1
+At time 10.1013s client sent 512 bytes
+At time 10.1025s server received 512 bytes from 192.168.4.1
+At time 10.1095s client sent 512 bytes
+At time 10.1107s server received 512 bytes from 192.168.4.1
+At time 10.1177s client sent 512 bytes
+At time 10.1189s server received 512 bytes from 192.168.4.1
+At time 10.1259s client sent 512 bytes
+At time 10.1271s server received 512 bytes from 192.168.4.1
+At time 10.1341s client sent 512 bytes
+At time 10.1353s server received 512 bytes from 192.168.4.1
+At time 10.1423s client sent 512 bytes
+At time 10.1435s server received 512 bytes from 192.168.4.1
+At time 10.1505s client sent 512 bytes
+At time 10.1517s server received 512 bytes from 192.168.4.1
+At time 10.1587s client sent 512 bytes
+At time 10.1599s server received 512 bytes from 192.168.4.1
+At time 10.1668s client sent 512 bytes
+At time 10.1681s server received 512 bytes from 192.168.4.1
+At time 10.175s client sent 512 bytes
+At time 10.1763s server received 512 bytes from 192.168.4.1
+At time 10.1832s client sent 512 bytes
+At time 10.1844s server received 512 bytes from 192.168.4.1
+At time 10.1914s client sent 512 bytes
+At time 10.1926s server received 512 bytes from 192.168.4.1
+At time 10.1996s client sent 512 bytes
+At time 10.2008s server received 512 bytes from 192.168.4.1
+At time 10.2078s client sent 512 bytes
+At time 10.209s server received 512 bytes from 192.168.4.1
+At time 10.216s client sent 512 bytes
+At time 10.2172s server received 512 bytes from 192.168.4.1
+At time 10.2242s client sent 512 bytes
+At time 10.2254s server received 512 bytes from 192.168.4.1
+At time 10.2324s client sent 512 bytes
+At time 10.2336s server received 512 bytes from 192.168.4.1
+At time 10.2406s client sent 512 bytes
+At time 10.2418s server received 512 bytes from 192.168.4.1
+At time 10.2488s client sent 512 bytes
+At time 10.25s server received 512 bytes from 192.168.4.1
+At time 10.257s client sent 512 bytes
+At time 10.2582s server received 512 bytes from 192.168.4.1
+At time 10.2652s client sent 512 bytes
+At time 10.2664s server received 512 bytes from 192.168.4.1
+At time 10.2733s client sent 512 bytes
+At time 10.2746s server received 512 bytes from 192.168.4.1
+At time 10.2815s client sent 512 bytes
+At time 10.2828s server received 512 bytes from 192.168.4.1
+At time 10.2897s client sent 512 bytes
+At time 10.2909s server received 512 bytes from 192.168.4.1
+At time 10.2979s client sent 512 bytes
+At time 10.2991s server received 512 bytes from 192.168.4.1
+At time 10.3061s client sent 512 bytes
+At time 10.3073s server received 512 bytes from 192.168.4.1
+At time 10.3143s client sent 512 bytes
+At time 10.3155s server received 512 bytes from 192.168.4.1
+At time 10.3225s client sent 512 bytes
+At time 10.3237s server received 512 bytes from 192.168.4.1
+At time 10.3307s client sent 512 bytes
+At time 10.3319s server received 512 bytes from 192.168.4.1
+At time 10.3389s client sent 512 bytes
+At time 10.3401s server received 512 bytes from 192.168.4.1
+At time 10.3471s client sent 512 bytes
+At time 10.3483s server received 512 bytes from 192.168.4.1
+At time 10.3553s client sent 512 bytes
+At time 10.3565s server received 512 bytes from 192.168.4.1
+At time 10.3635s client sent 512 bytes
+At time 10.3647s server received 512 bytes from 192.168.4.1
+At time 10.3716s client sent 512 bytes
+At time 10.3729s server received 512 bytes from 192.168.4.1
+At time 10.3798s client sent 512 bytes
+At time 10.3811s server received 512 bytes from 192.168.4.1
+At time 10.388s client sent 512 bytes
+At time 10.3892s server received 512 bytes from 192.168.4.1
+At time 10.3962s client sent 512 bytes
+At time 10.3974s server received 512 bytes from 192.168.4.1
+At time 10.4044s client sent 512 bytes
+At time 10.4056s server received 512 bytes from 192.168.4.1
+At time 10.4126s client sent 512 bytes
+At time 10.4138s server received 512 bytes from 192.168.4.1
+At time 10.4208s client sent 512 bytes
+At time 10.422s server received 512 bytes from 192.168.4.1
+At time 10.429s client sent 512 bytes
+At time 10.4302s server received 512 bytes from 192.168.4.1
+At time 10.4372s client sent 512 bytes
+At time 10.4384s server received 512 bytes from 192.168.4.1
+At time 10.4454s client sent 512 bytes
+At time 10.4466s server received 512 bytes from 192.168.4.1
+At time 10.4536s client sent 512 bytes
+At time 10.4548s server received 512 bytes from 192.168.4.1
+At time 10.4618s client sent 512 bytes
+At time 10.463s server received 512 bytes from 192.168.4.1
+At time 10.47s client sent 512 bytes
+At time 10.4712s server received 512 bytes from 192.168.4.1
+At time 10.4781s client sent 512 bytes
+At time 10.4794s server received 512 bytes from 192.168.4.1
+At time 10.4863s client sent 512 bytes
+At time 10.4876s server received 512 bytes from 192.168.4.1
+At time 10.4945s client sent 512 bytes
+At time 10.4957s server received 512 bytes from 192.168.4.1
+At time 10.5027s client sent 512 bytes
+At time 10.5039s server received 512 bytes from 192.168.4.1
+At time 10.5109s client sent 512 bytes
+At time 10.5121s server received 512 bytes from 192.168.4.1
+At time 10.5191s client sent 512 bytes
+At time 10.5203s server received 512 bytes from 192.168.4.1
+At time 10.5273s client sent 512 bytes
+At time 10.5285s server received 512 bytes from 192.168.4.1
+At time 10.5355s client sent 512 bytes
+At time 10.5367s server received 512 bytes from 192.168.4.1
+At time 10.5437s client sent 512 bytes
+At time 10.5449s server received 512 bytes from 192.168.4.1
+At time 10.5519s client sent 512 bytes
+At time 10.5531s server received 512 bytes from 192.168.4.1
+At time 10.5601s client sent 512 bytes
+At time 10.5613s server received 512 bytes from 192.168.4.1
+At time 10.5683s client sent 512 bytes
+At time 10.5695s server received 512 bytes from 192.168.4.1
+At time 10.5764s client sent 512 bytes
+At time 10.5777s server received 512 bytes from 192.168.4.1
+At time 10.5846s client sent 512 bytes
+At time 10.5859s server received 512 bytes from 192.168.4.1
+At time 10.5928s client sent 512 bytes
+At time 10.594s server received 512 bytes from 192.168.4.1
+At time 10.601s client sent 512 bytes
+At time 10.6022s server received 512 bytes from 192.168.4.1
+At time 10.6092s client sent 512 bytes
+At time 10.6104s server received 512 bytes from 192.168.4.1
+At time 10.6174s client sent 512 bytes
+At time 10.6186s server received 512 bytes from 192.168.4.1
+At time 10.6256s client sent 512 bytes
+At time 10.6268s server received 512 bytes from 192.168.4.1
+At time 10.6338s client sent 512 bytes
+At time 10.635s server received 512 bytes from 192.168.4.1
+At time 10.642s client sent 512 bytes
+At time 10.6432s server received 512 bytes from 192.168.4.1
+At time 10.6502s client sent 512 bytes
+At time 10.6514s server received 512 bytes from 192.168.4.1
+At time 10.6584s client sent 512 bytes
+At time 10.6596s server received 512 bytes from 192.168.4.1
+At time 10.6666s client sent 512 bytes
+At time 10.6678s server received 512 bytes from 192.168.4.1
+At time 10.6748s client sent 512 bytes
+At time 10.676s server received 512 bytes from 192.168.4.1
+At time 10.6829s client sent 512 bytes
+At time 10.6842s server received 512 bytes from 192.168.4.1
+At time 10.6911s client sent 512 bytes
+At time 10.6924s server received 512 bytes from 192.168.4.1
+At time 10.6993s client sent 512 bytes
+At time 10.7005s server received 512 bytes from 192.168.4.1
+At time 10.7075s client sent 512 bytes
+At time 10.7087s server received 512 bytes from 192.168.4.1
+At time 10.7157s client sent 512 bytes
+At time 10.7169s server received 512 bytes from 192.168.4.1
+At time 10.7239s client sent 512 bytes
+At time 10.7251s server received 512 bytes from 192.168.4.1
+At time 10.7321s client sent 512 bytes
+At time 10.7333s server received 512 bytes from 192.168.4.1
+At time 10.7403s client sent 512 bytes
+At time 10.7415s server received 512 bytes from 192.168.4.1
+At time 10.7485s client sent 512 bytes
+At time 10.7497s server received 512 bytes from 192.168.4.1
+At time 10.7567s client sent 512 bytes
+At time 10.7579s server received 512 bytes from 192.168.4.1
+At time 10.7649s client sent 512 bytes
+At time 10.7661s server received 512 bytes from 192.168.4.1
+At time 10.7731s client sent 512 bytes
+At time 10.7743s server received 512 bytes from 192.168.4.1
+At time 10.7812s client sent 512 bytes
+At time 10.7825s server received 512 bytes from 192.168.4.1
+At time 10.7894s client sent 512 bytes
+At time 10.7907s server received 512 bytes from 192.168.4.1
+At time 10.7976s client sent 512 bytes
+At time 10.7988s server received 512 bytes from 192.168.4.1
+At time 10.8058s client sent 512 bytes
+At time 10.807s server received 512 bytes from 192.168.4.1
+At time 10.814s client sent 512 bytes
+At time 10.8152s server received 512 bytes from 192.168.4.1
+At time 10.8222s client sent 512 bytes
+At time 10.8234s server received 512 bytes from 192.168.4.1
+At time 10.8304s client sent 512 bytes
+At time 10.8316s server received 512 bytes from 192.168.4.1
+At time 10.8386s client sent 512 bytes
+At time 10.8398s server received 512 bytes from 192.168.4.1
+At time 10.8468s client sent 512 bytes
+At time 10.848s server received 512 bytes from 192.168.4.1
+At time 10.855s client sent 512 bytes
+At time 10.8562s server received 512 bytes from 192.168.4.1
+At time 10.8632s client sent 512 bytes
+At time 10.8644s server received 512 bytes from 192.168.4.1
+At time 10.8714s client sent 512 bytes
+At time 10.8726s server received 512 bytes from 192.168.4.1
+At time 10.8796s client sent 512 bytes
+At time 10.8808s server received 512 bytes from 192.168.4.1
+At time 10.8877s client sent 512 bytes
+At time 10.889s server received 512 bytes from 192.168.4.1
+At time 10.8959s client sent 512 bytes
+At time 10.8972s server received 512 bytes from 192.168.4.1
+At time 10.9041s client sent 512 bytes
+At time 10.9053s server received 512 bytes from 192.168.4.1
+At time 10.9123s client sent 512 bytes
+At time 10.9135s server received 512 bytes from 192.168.4.1
+At time 10.9205s client sent 512 bytes
+At time 10.9217s server received 512 bytes from 192.168.4.1
+At time 10.9287s client sent 512 bytes
+At time 10.9299s server received 512 bytes from 192.168.4.1
+At time 10.9369s client sent 512 bytes
+At time 10.9381s server received 512 bytes from 192.168.4.1
+At time 10.9451s client sent 512 bytes
+At time 10.9463s server received 512 bytes from 192.168.4.1
+At time 10.9533s client sent 512 bytes
+At time 10.9545s server received 512 bytes from 192.168.4.1
+At time 10.9615s client sent 512 bytes
+At time 10.9627s server received 512 bytes from 192.168.4.1
+At time 10.9697s client sent 512 bytes
+At time 10.9709s server received 512 bytes from 192.168.4.1
+At time 10.9779s client sent 512 bytes
+At time 10.9791s server received 512 bytes from 192.168.4.1
+At time 10.986s client sent 512 bytes
+At time 10.9873s server received 512 bytes from 192.168.4.1
+At time 10.9942s client sent 512 bytes
+At time 10.9955s server received 512 bytes from 192.168.4.1
+At time 11.0024s client sent 512 bytes
+At time 11.0036s server received 512 bytes from 192.168.4.1
+At time 11.0106s client sent 512 bytes
+At time 11.0118s server received 512 bytes from 192.168.4.1
+At time 11.0188s client sent 512 bytes
+At time 11.02s server received 512 bytes from 192.168.4.1
+At time 11.027s client sent 512 bytes
+At time 11.0282s server received 512 bytes from 192.168.4.1
+At time 11.0352s client sent 512 bytes
+At time 11.0364s server received 512 bytes from 192.168.4.1
+At time 11.0434s client sent 512 bytes
+At time 11.0446s server received 512 bytes from 192.168.4.1
+At time 11.0516s client sent 512 bytes
+At time 11.0528s server received 512 bytes from 192.168.4.1
+At time 11.0598s client sent 512 bytes
+At time 11.061s server received 512 bytes from 192.168.4.1
+At time 11.068s client sent 512 bytes
+At time 11.0692s server received 512 bytes from 192.168.4.1
+At time 11.0762s client sent 512 bytes
+At time 11.0774s server received 512 bytes from 192.168.4.1
+At time 11.0844s client sent 512 bytes
+At time 11.0856s server received 512 bytes from 192.168.4.1
+At time 11.0925s client sent 512 bytes
+At time 11.0938s server received 512 bytes from 192.168.4.1
+At time 11.1007s client sent 512 bytes
+At time 11.102s server received 512 bytes from 192.168.4.1
+At time 11.1089s client sent 512 bytes
+At time 11.1101s server received 512 bytes from 192.168.4.1
+At time 11.1171s client sent 512 bytes
+At time 11.1183s server received 512 bytes from 192.168.4.1
+At time 11.1253s client sent 512 bytes
+At time 11.1265s server received 512 bytes from 192.168.4.1
+At time 11.1335s client sent 512 bytes
+At time 11.1347s server received 512 bytes from 192.168.4.1
+At time 11.1417s client sent 512 bytes
+At time 11.1429s server received 512 bytes from 192.168.4.1
+At time 11.1499s client sent 512 bytes
+At time 11.1511s server received 512 bytes from 192.168.4.1
+At time 11.1581s client sent 512 bytes
+At time 11.1593s server received 512 bytes from 192.168.4.1
+At time 11.1663s client sent 512 bytes
+At time 11.1675s server received 512 bytes from 192.168.4.1
+At time 11.1745s client sent 512 bytes
+At time 11.1757s server received 512 bytes from 192.168.4.1
+At time 11.1827s client sent 512 bytes
+At time 11.1839s server received 512 bytes from 192.168.4.1
+At time 11.1908s client sent 512 bytes
+At time 11.1921s server received 512 bytes from 192.168.4.1
+At time 11.199s client sent 512 bytes
+At time 11.2003s server received 512 bytes from 192.168.4.1
+At time 11.2072s client sent 512 bytes
+At time 11.2084s server received 512 bytes from 192.168.4.1
+At time 11.2154s client sent 512 bytes
+At time 11.2166s server received 512 bytes from 192.168.4.1
+At time 11.2236s client sent 512 bytes
+At time 11.2248s server received 512 bytes from 192.168.4.1
+At time 11.2318s client sent 512 bytes
+At time 11.233s server received 512 bytes from 192.168.4.1
+At time 11.24s client sent 512 bytes
+At time 11.2412s server received 512 bytes from 192.168.4.1
+At time 11.2482s client sent 512 bytes
+At time 11.2494s server received 512 bytes from 192.168.4.1
+At time 11.2564s client sent 512 bytes
+At time 11.2576s server received 512 bytes from 192.168.4.1
+At time 11.2646s client sent 512 bytes
+At time 11.2658s server received 512 bytes from 192.168.4.1
+At time 11.2728s client sent 512 bytes
+At time 11.274s server received 512 bytes from 192.168.4.1
+At time 11.281s client sent 512 bytes
+At time 11.2822s server received 512 bytes from 192.168.4.1
+At time 11.2892s client sent 512 bytes
+At time 11.2904s server received 512 bytes from 192.168.4.1
+At time 11.2973s client sent 512 bytes
+At time 11.2986s server received 512 bytes from 192.168.4.1
+At time 11.3055s client sent 512 bytes
+At time 11.3068s server received 512 bytes from 192.168.4.1
+At time 11.3137s client sent 512 bytes
+At time 11.3149s server received 512 bytes from 192.168.4.1
+At time 11.3219s client sent 512 bytes
+At time 11.3231s server received 512 bytes from 192.168.4.1
+At time 11.3301s client sent 512 bytes
+At time 11.3313s server received 512 bytes from 192.168.4.1
+At time 11.3383s client sent 512 bytes
+At time 11.3395s server received 512 bytes from 192.168.4.1
+At time 11.3465s client sent 512 bytes
+At time 11.3477s server received 512 bytes from 192.168.4.1
+At time 11.3547s client sent 512 bytes
+At time 11.3559s server received 512 bytes from 192.168.4.1
+At time 11.3629s client sent 512 bytes
+At time 11.3641s server received 512 bytes from 192.168.4.1
+At time 11.3711s client sent 512 bytes
+At time 11.3723s server received 512 bytes from 192.168.4.1
+At time 11.3793s client sent 512 bytes
+At time 11.3805s server received 512 bytes from 192.168.4.1
+At time 11.3875s client sent 512 bytes
+At time 11.3887s server received 512 bytes from 192.168.4.1
+At time 11.3956s client sent 512 bytes
+At time 11.3969s server received 512 bytes from 192.168.4.1
+At time 11.4038s client sent 512 bytes
+At time 11.4051s server received 512 bytes from 192.168.4.1
+At time 11.412s client sent 512 bytes
+At time 11.4132s server received 512 bytes from 192.168.4.1
+At time 11.4202s client sent 512 bytes
+At time 11.4214s server received 512 bytes from 192.168.4.1
+At time 11.4284s client sent 512 bytes
+At time 11.4296s server received 512 bytes from 192.168.4.1
+At time 11.4366s client sent 512 bytes
+At time 11.4378s server received 512 bytes from 192.168.4.1
+At time 11.4448s client sent 512 bytes
+At time 11.446s server received 512 bytes from 192.168.4.1
+At time 11.453s client sent 512 bytes
+At time 11.4542s server received 512 bytes from 192.168.4.1
+At time 11.4612s client sent 512 bytes
+At time 11.4624s server received 512 bytes from 192.168.4.1
+At time 11.4694s client sent 512 bytes
+At time 11.4706s server received 512 bytes from 192.168.4.1
+At time 11.4776s client sent 512 bytes
+At time 11.4788s server received 512 bytes from 192.168.4.1
+At time 11.4858s client sent 512 bytes
+At time 11.487s server received 512 bytes from 192.168.4.1
+At time 11.494s client sent 512 bytes
+At time 11.4952s server received 512 bytes from 192.168.4.1
+At time 11.5021s client sent 512 bytes
+At time 11.5034s server received 512 bytes from 192.168.4.1
+At time 11.5103s client sent 512 bytes
+At time 11.5116s server received 512 bytes from 192.168.4.1
+At time 11.5185s client sent 512 bytes
+At time 11.5197s server received 512 bytes from 192.168.4.1
+At time 11.5267s client sent 512 bytes
+At time 11.5279s server received 512 bytes from 192.168.4.1
+At time 11.5349s client sent 512 bytes
+At time 11.5361s server received 512 bytes from 192.168.4.1
+At time 11.5431s client sent 512 bytes
+At time 11.5443s server received 512 bytes from 192.168.4.1
+At time 11.5513s client sent 512 bytes
+At time 11.5525s server received 512 bytes from 192.168.4.1
+At time 11.5595s client sent 512 bytes
+At time 11.5607s server received 512 bytes from 192.168.4.1
+At time 11.5677s client sent 512 bytes
+At time 11.5689s server received 512 bytes from 192.168.4.1
+At time 11.5759s client sent 512 bytes
+At time 11.5771s server received 512 bytes from 192.168.4.1
+At time 11.5841s client sent 512 bytes
+At time 11.5853s server received 512 bytes from 192.168.4.1
+At time 11.5923s client sent 512 bytes
+At time 11.5935s server received 512 bytes from 192.168.4.1
+At time 11.6004s client sent 512 bytes
+At time 11.6017s server received 512 bytes from 192.168.4.1
+At time 11.6086s client sent 512 bytes
+At time 11.6099s server received 512 bytes from 192.168.4.1
+At time 11.6168s client sent 512 bytes
+At time 11.618s server received 512 bytes from 192.168.4.1
+At time 11.625s client sent 512 bytes
+At time 11.6262s server received 512 bytes from 192.168.4.1
+At time 11.6332s client sent 512 bytes
+At time 11.6344s server received 512 bytes from 192.168.4.1
+At time 11.6414s client sent 512 bytes
+At time 11.6426s server received 512 bytes from 192.168.4.1
+At time 11.6496s client sent 512 bytes
+At time 11.6508s server received 512 bytes from 192.168.4.1
+At time 11.6578s client sent 512 bytes
+At time 11.659s server received 512 bytes from 192.168.4.1
+At time 11.666s client sent 512 bytes
+At time 11.6672s server received 512 bytes from 192.168.4.1
+At time 11.6742s client sent 512 bytes
+At time 11.6754s server received 512 bytes from 192.168.4.1
+At time 11.6824s client sent 512 bytes
+At time 11.6836s server received 512 bytes from 192.168.4.1
+At time 11.6906s client sent 512 bytes
+At time 11.6918s server received 512 bytes from 192.168.4.1
+At time 11.6988s client sent 512 bytes
+At time 11.7s server received 512 bytes from 192.168.4.1
+At time 11.7069s client sent 512 bytes
+At time 11.7082s server received 512 bytes from 192.168.4.1
+At time 11.7151s client sent 512 bytes
+At time 11.7164s server received 512 bytes from 192.168.4.1
+At time 11.7233s client sent 512 bytes
+At time 11.7245s server received 512 bytes from 192.168.4.1
+At time 11.7315s client sent 512 bytes
+At time 11.7327s server received 512 bytes from 192.168.4.1
+At time 11.7397s client sent 512 bytes
+At time 11.7409s server received 512 bytes from 192.168.4.1
+At time 11.7479s client sent 512 bytes
+At time 11.7491s server received 512 bytes from 192.168.4.1
+At time 11.7561s client sent 512 bytes
+At time 11.7573s server received 512 bytes from 192.168.4.1
+At time 11.7643s client sent 512 bytes
+At time 11.7655s server received 512 bytes from 192.168.4.1
+At time 11.7725s client sent 512 bytes
+At time 11.7737s server received 512 bytes from 192.168.4.1
+At time 11.7807s client sent 512 bytes
+At time 11.7819s server received 512 bytes from 192.168.4.1
+At time 11.7889s client sent 512 bytes
+At time 11.7901s server received 512 bytes from 192.168.4.1
+At time 11.7971s client sent 512 bytes
+At time 11.7983s server received 512 bytes from 192.168.4.1
+At time 11.8052s client sent 512 bytes
+At time 11.8065s server received 512 bytes from 192.168.4.1
+At time 11.8134s client sent 512 bytes
+At time 11.8147s server received 512 bytes from 192.168.4.1
+At time 11.8216s client sent 512 bytes
+At time 11.8228s server received 512 bytes from 192.168.4.1
+At time 11.8298s client sent 512 bytes
+At time 11.831s server received 512 bytes from 192.168.4.1
+At time 11.838s client sent 512 bytes
+At time 11.8392s server received 512 bytes from 192.168.4.1
+At time 11.8462s client sent 512 bytes
+At time 11.8474s server received 512 bytes from 192.168.4.1
+At time 11.8544s client sent 512 bytes
+At time 11.8556s server received 512 bytes from 192.168.4.1
+At time 11.8626s client sent 512 bytes
+At time 11.8638s server received 512 bytes from 192.168.4.1
+At time 11.8708s client sent 512 bytes
+At time 11.872s server received 512 bytes from 192.168.4.1
+At time 11.879s client sent 512 bytes
+At time 11.8802s server received 512 bytes from 192.168.4.1
+At time 11.8872s client sent 512 bytes
+At time 11.8884s server received 512 bytes from 192.168.4.1
+At time 11.8954s client sent 512 bytes
+At time 11.8966s server received 512 bytes from 192.168.4.1
+At time 11.9036s client sent 512 bytes
+At time 11.9048s server received 512 bytes from 192.168.4.1
+At time 11.9117s client sent 512 bytes
+At time 11.913s server received 512 bytes from 192.168.4.1
+At time 11.9199s client sent 512 bytes
+At time 11.9212s server received 512 bytes from 192.168.4.1
+At time 11.9281s client sent 512 bytes
+At time 11.9293s server received 512 bytes from 192.168.4.1
+At time 11.9363s client sent 512 bytes
+At time 11.9375s server received 512 bytes from 192.168.4.1
+At time 11.9445s client sent 512 bytes
+At time 11.9457s server received 512 bytes from 192.168.4.1
+At time 11.9527s client sent 512 bytes
+At time 11.9539s server received 512 bytes from 192.168.4.1
+At time 11.9609s client sent 512 bytes
+At time 11.9621s server received 512 bytes from 192.168.4.1
+At time 11.9691s client sent 512 bytes
+At time 11.9703s server received 512 bytes from 192.168.4.1
+At time 11.9773s client sent 512 bytes
+At time 11.9785s server received 512 bytes from 192.168.4.1
+At time 11.9855s client sent 512 bytes
+At time 11.9867s server received 512 bytes from 192.168.4.1
+At time 11.9937s client sent 512 bytes
+At time 11.9949s server received 512 bytes from 192.168.4.1
+At time 12.0019s client sent 512 bytes
+At time 12.0031s server received 512 bytes from 192.168.4.1
+At time 12.01s client sent 512 bytes
+At time 12.0113s server received 512 bytes from 192.168.4.1
+At time 12.0182s client sent 512 bytes
+At time 12.0195s server received 512 bytes from 192.168.4.1
+At time 12.0264s client sent 512 bytes
+At time 12.0276s server received 512 bytes from 192.168.4.1
+At time 12.0346s client sent 512 bytes
+At time 12.0358s server received 512 bytes from 192.168.4.1
+At time 12.0428s client sent 512 bytes
+At time 12.044s server received 512 bytes from 192.168.4.1
+At time 12.051s client sent 512 bytes
+At time 12.0522s server received 512 bytes from 192.168.4.1
+At time 12.0592s client sent 512 bytes
+At time 12.0604s server received 512 bytes from 192.168.4.1
+At time 12.0674s client sent 512 bytes
+At time 12.0686s server received 512 bytes from 192.168.4.1
+At time 12.0756s client sent 512 bytes
+At time 12.0768s server received 512 bytes from 192.168.4.1
+At time 12.0838s client sent 512 bytes
+At time 12.085s server received 512 bytes from 192.168.4.1
+At time 12.092s client sent 512 bytes
+At time 12.0932s server received 512 bytes from 192.168.4.1
+At time 12.1002s client sent 512 bytes
+At time 12.1014s server received 512 bytes from 192.168.4.1
+At time 12.1084s client sent 512 bytes
+At time 12.1096s server received 512 bytes from 192.168.4.1
+At time 12.1165s client sent 512 bytes
+At time 12.1178s server received 512 bytes from 192.168.4.1
+At time 12.1247s client sent 512 bytes
+At time 12.126s server received 512 bytes from 192.168.4.1
+At time 12.1329s client sent 512 bytes
+At time 12.1341s server received 512 bytes from 192.168.4.1
+At time 12.1411s client sent 512 bytes
+At time 12.1423s server received 512 bytes from 192.168.4.1
+At time 12.1493s client sent 512 bytes
+At time 12.1505s server received 512 bytes from 192.168.4.1
+At time 12.1575s client sent 512 bytes
+At time 12.1587s server received 512 bytes from 192.168.4.1
+At time 12.1657s client sent 512 bytes
+At time 12.1669s server received 512 bytes from 192.168.4.1
+At time 12.1739s client sent 512 bytes
+At time 12.1751s server received 512 bytes from 192.168.4.1
+At time 12.1821s client sent 512 bytes
+At time 12.1833s server received 512 bytes from 192.168.4.1
+At time 12.1903s client sent 512 bytes
+At time 12.1915s server received 512 bytes from 192.168.4.1
+At time 12.1985s client sent 512 bytes
+At time 12.1997s server received 512 bytes from 192.168.4.1
+At time 12.2067s client sent 512 bytes
+At time 12.2079s server received 512 bytes from 192.168.4.1
+At time 12.2148s client sent 512 bytes
+At time 12.2161s server received 512 bytes from 192.168.4.1
+At time 12.223s client sent 512 bytes
+At time 12.2243s server received 512 bytes from 192.168.4.1
+At time 12.2312s client sent 512 bytes
+At time 12.2324s server received 512 bytes from 192.168.4.1
+At time 12.2394s client sent 512 bytes
+At time 12.2406s server received 512 bytes from 192.168.4.1
+At time 12.2476s client sent 512 bytes
+At time 12.2488s server received 512 bytes from 192.168.4.1
+At time 12.2558s client sent 512 bytes
+At time 12.257s server received 512 bytes from 192.168.4.1
+At time 12.264s client sent 512 bytes
+At time 12.2652s server received 512 bytes from 192.168.4.1
+At time 12.2722s client sent 512 bytes
+At time 12.2734s server received 512 bytes from 192.168.4.1
+At time 12.2804s client sent 512 bytes
+At time 12.2816s server received 512 bytes from 192.168.4.1
+At time 12.2886s client sent 512 bytes
+At time 12.2898s server received 512 bytes from 192.168.4.1
+At time 12.2968s client sent 512 bytes
+At time 12.298s server received 512 bytes from 192.168.4.1
+At time 12.305s client sent 512 bytes
+At time 12.3062s server received 512 bytes from 192.168.4.1
+At time 12.3132s client sent 512 bytes
+At time 12.3144s server received 512 bytes from 192.168.4.1
+At time 12.3213s client sent 512 bytes
+At time 12.3226s server received 512 bytes from 192.168.4.1
+At time 12.3295s client sent 512 bytes
+At time 12.3308s server received 512 bytes from 192.168.4.1
+At time 12.3377s client sent 512 bytes
+At time 12.3389s server received 512 bytes from 192.168.4.1
+At time 12.3459s client sent 512 bytes
+At time 12.3471s server received 512 bytes from 192.168.4.1
+At time 12.3541s client sent 512 bytes
+At time 12.3553s server received 512 bytes from 192.168.4.1
+At time 12.3623s client sent 512 bytes
+At time 12.3635s server received 512 bytes from 192.168.4.1
+At time 12.3705s client sent 512 bytes
+At time 12.3717s server received 512 bytes from 192.168.4.1
+At time 12.3787s client sent 512 bytes
+At time 12.3799s server received 512 bytes from 192.168.4.1
+At time 12.3869s client sent 512 bytes
+At time 12.3881s server received 512 bytes from 192.168.4.1
+At time 12.3951s client sent 512 bytes
+At time 12.3963s server received 512 bytes from 192.168.4.1
+At time 12.4033s client sent 512 bytes
+At time 12.4045s server received 512 bytes from 192.168.4.1
+At time 12.4115s client sent 512 bytes
+At time 12.4127s server received 512 bytes from 192.168.4.1
+At time 12.4196s client sent 512 bytes
+At time 12.4209s server received 512 bytes from 192.168.4.1
+At time 12.4278s client sent 512 bytes
+At time 12.4291s server received 512 bytes from 192.168.4.1
+At time 12.436s client sent 512 bytes
+At time 12.4372s server received 512 bytes from 192.168.4.1
+At time 12.4442s client sent 512 bytes
+At time 12.4454s server received 512 bytes from 192.168.4.1
+At time 12.4524s client sent 512 bytes
+At time 12.4536s server received 512 bytes from 192.168.4.1
+At time 12.4606s client sent 512 bytes
+At time 12.4618s server received 512 bytes from 192.168.4.1
+At time 12.4688s client sent 512 bytes
+At time 12.47s server received 512 bytes from 192.168.4.1
+At time 12.477s client sent 512 bytes
+At time 12.4782s server received 512 bytes from 192.168.4.1
+At time 12.4852s client sent 512 bytes
+At time 12.4864s server received 512 bytes from 192.168.4.1
+At time 12.4934s client sent 512 bytes
+At time 12.4946s server received 512 bytes from 192.168.4.1
+At time 12.5016s client sent 512 bytes
+At time 12.5028s server received 512 bytes from 192.168.4.1
+At time 12.5098s client sent 512 bytes
+At time 12.511s server received 512 bytes from 192.168.4.1
+At time 12.518s client sent 512 bytes
+At time 12.5192s server received 512 bytes from 192.168.4.1
+At time 12.5261s client sent 512 bytes
+At time 12.5274s server received 512 bytes from 192.168.4.1
+At time 12.5343s client sent 512 bytes
+At time 12.5356s server received 512 bytes from 192.168.4.1
+At time 12.5425s client sent 512 bytes
+At time 12.5437s server received 512 bytes from 192.168.4.1
+At time 12.5507s client sent 512 bytes
+At time 12.5519s server received 512 bytes from 192.168.4.1
+At time 12.5589s client sent 512 bytes
+At time 12.5601s server received 512 bytes from 192.168.4.1
+At time 12.5671s client sent 512 bytes
+At time 12.5683s server received 512 bytes from 192.168.4.1
+At time 12.5753s client sent 512 bytes
+At time 12.5765s server received 512 bytes from 192.168.4.1
+At time 12.5835s client sent 512 bytes
+At time 12.5847s server received 512 bytes from 192.168.4.1
+At time 12.5917s client sent 512 bytes
+At time 12.5929s server received 512 bytes from 192.168.4.1
+At time 12.5999s client sent 512 bytes
+At time 12.6011s server received 512 bytes from 192.168.4.1
+At time 12.6081s client sent 512 bytes
+At time 12.6093s server received 512 bytes from 192.168.4.1
+At time 12.6163s client sent 512 bytes
+At time 12.6175s server received 512 bytes from 192.168.4.1
+At time 12.6244s client sent 512 bytes
+At time 12.6257s server received 512 bytes from 192.168.4.1
+At time 12.6326s client sent 512 bytes
+At time 12.6339s server received 512 bytes from 192.168.4.1
+At time 12.6408s client sent 512 bytes
+At time 12.642s server received 512 bytes from 192.168.4.1
+At time 12.649s client sent 512 bytes
+At time 12.6502s server received 512 bytes from 192.168.4.1
+At time 12.6572s client sent 512 bytes
+At time 12.6584s server received 512 bytes from 192.168.4.1
+At time 12.6654s client sent 512 bytes
+At time 12.6666s server received 512 bytes from 192.168.4.1
+At time 12.6736s client sent 512 bytes
+At time 12.6748s server received 512 bytes from 192.168.4.1
+At time 12.6818s client sent 512 bytes
+At time 12.683s server received 512 bytes from 192.168.4.1
+At time 12.69s client sent 512 bytes
+At time 12.6912s server received 512 bytes from 192.168.4.1
+At time 12.6982s client sent 512 bytes
+At time 12.6994s server received 512 bytes from 192.168.4.1
+At time 12.7064s client sent 512 bytes
+At time 12.7076s server received 512 bytes from 192.168.4.1
+At time 12.7146s client sent 512 bytes
+At time 12.7158s server received 512 bytes from 192.168.4.1
+At time 12.7228s client sent 512 bytes
+At time 12.724s server received 512 bytes from 192.168.4.1
+At time 12.7309s client sent 512 bytes
+At time 12.7322s server received 512 bytes from 192.168.4.1
+At time 12.7391s client sent 512 bytes
+At time 12.7404s server received 512 bytes from 192.168.4.1
+At time 12.7473s client sent 512 bytes
+At time 12.7485s server received 512 bytes from 192.168.4.1
+At time 12.7555s client sent 512 bytes
+At time 12.7567s server received 512 bytes from 192.168.4.1
+At time 12.7637s client sent 512 bytes
+At time 12.7649s server received 512 bytes from 192.168.4.1
+At time 12.7719s client sent 512 bytes
+At time 12.7731s server received 512 bytes from 192.168.4.1
+At time 12.7801s client sent 512 bytes
+At time 12.7813s server received 512 bytes from 192.168.4.1
+At time 12.7883s client sent 512 bytes
+At time 12.7895s server received 512 bytes from 192.168.4.1
+At time 12.7965s client sent 512 bytes
+At time 12.7977s server received 512 bytes from 192.168.4.1
+At time 12.8047s client sent 512 bytes
+At time 12.8059s server received 512 bytes from 192.168.4.1
+At time 12.8129s client sent 512 bytes
+At time 12.8141s server received 512 bytes from 192.168.4.1
+At time 12.8211s client sent 512 bytes
+At time 12.8223s server received 512 bytes from 192.168.4.1
+At time 12.8292s client sent 512 bytes
+At time 12.8305s server received 512 bytes from 192.168.4.1
+At time 12.8374s client sent 512 bytes
+At time 12.8387s server received 512 bytes from 192.168.4.1
+At time 12.8456s client sent 512 bytes
+At time 12.8468s server received 512 bytes from 192.168.4.1
+At time 12.8538s client sent 512 bytes
+At time 12.855s server received 512 bytes from 192.168.4.1
+At time 12.862s client sent 512 bytes
+At time 12.8632s server received 512 bytes from 192.168.4.1
+At time 12.8702s client sent 512 bytes
+At time 12.8714s server received 512 bytes from 192.168.4.1
+At time 12.8784s client sent 512 bytes
+At time 12.8796s server received 512 bytes from 192.168.4.1
+At time 12.8866s client sent 512 bytes
+At time 12.8878s server received 512 bytes from 192.168.4.1
+At time 12.8948s client sent 512 bytes
+At time 12.896s server received 512 bytes from 192.168.4.1
+At time 12.903s client sent 512 bytes
+At time 12.9042s server received 512 bytes from 192.168.4.1
+At time 12.9112s client sent 512 bytes
+At time 12.9124s server received 512 bytes from 192.168.4.1
+At time 12.9194s client sent 512 bytes
+At time 12.9206s server received 512 bytes from 192.168.4.1
+At time 12.9276s client sent 512 bytes
+At time 12.9288s server received 512 bytes from 192.168.4.1
+At time 12.9357s client sent 512 bytes
+At time 12.937s server received 512 bytes from 192.168.4.1
+At time 12.9439s client sent 512 bytes
+At time 12.9452s server received 512 bytes from 192.168.4.1
+At time 12.9521s client sent 512 bytes
+At time 12.9533s server received 512 bytes from 192.168.4.1
+At time 12.9603s client sent 512 bytes
+At time 12.9615s server received 512 bytes from 192.168.4.1
+At time 12.9685s client sent 512 bytes
+At time 12.9697s server received 512 bytes from 192.168.4.1
+At time 12.9767s client sent 512 bytes
+At time 12.9779s server received 512 bytes from 192.168.4.1
+At time 12.9849s client sent 512 bytes
+At time 12.9861s server received 512 bytes from 192.168.4.1
+At time 12.9931s client sent 512 bytes
+At time 12.9943s server received 512 bytes from 192.168.4.1
+At time 13.0013s client sent 512 bytes
+At time 13.0025s server received 512 bytes from 192.168.4.1
+At time 13.0095s client sent 512 bytes
+At time 13.0107s server received 512 bytes from 192.168.4.1
+At time 13.0177s client sent 512 bytes
+At time 13.0189s server received 512 bytes from 192.168.4.1
+At time 13.0259s client sent 512 bytes
+At time 13.0271s server received 512 bytes from 192.168.4.1
+At time 13.034s client sent 512 bytes
+At time 13.0353s server received 512 bytes from 192.168.4.1
+At time 13.0422s client sent 512 bytes
+At time 13.0435s server received 512 bytes from 192.168.4.1
+At time 13.0504s client sent 512 bytes
+At time 13.0516s server received 512 bytes from 192.168.4.1
+At time 13.0586s client sent 512 bytes
+At time 13.0598s server received 512 bytes from 192.168.4.1
+At time 13.0668s client sent 512 bytes
+At time 13.068s server received 512 bytes from 192.168.4.1
+At time 13.075s client sent 512 bytes
+At time 13.0762s server received 512 bytes from 192.168.4.1
+At time 13.0832s client sent 512 bytes
+At time 13.0844s server received 512 bytes from 192.168.4.1
+At time 13.0914s client sent 512 bytes
+At time 13.0926s server received 512 bytes from 192.168.4.1
+At time 13.0996s client sent 512 bytes
+At time 13.1008s server received 512 bytes from 192.168.4.1
+At time 13.1078s client sent 512 bytes
+At time 13.109s server received 512 bytes from 192.168.4.1
+At time 13.116s client sent 512 bytes
+At time 13.1172s server received 512 bytes from 192.168.4.1
+At time 13.1242s client sent 512 bytes
+At time 13.1254s server received 512 bytes from 192.168.4.1
+At time 13.1324s client sent 512 bytes
+At time 13.1336s server received 512 bytes from 192.168.4.1
+At time 13.1405s client sent 512 bytes
+At time 13.1418s server received 512 bytes from 192.168.4.1
+At time 13.1487s client sent 512 bytes
+At time 13.15s server received 512 bytes from 192.168.4.1
+At time 13.1569s client sent 512 bytes
+At time 13.1581s server received 512 bytes from 192.168.4.1
+At time 13.1651s client sent 512 bytes
+At time 13.1663s server received 512 bytes from 192.168.4.1
+At time 13.1733s client sent 512 bytes
+At time 13.1745s server received 512 bytes from 192.168.4.1
+At time 13.1815s client sent 512 bytes
+At time 13.1827s server received 512 bytes from 192.168.4.1
+At time 13.1897s client sent 512 bytes
+At time 13.1909s server received 512 bytes from 192.168.4.1
+At time 13.1979s client sent 512 bytes
+At time 13.1991s server received 512 bytes from 192.168.4.1
+At time 13.2061s client sent 512 bytes
+At time 13.2073s server received 512 bytes from 192.168.4.1
+At time 13.2143s client sent 512 bytes
+At time 13.2155s server received 512 bytes from 192.168.4.1
+At time 13.2225s client sent 512 bytes
+At time 13.2237s server received 512 bytes from 192.168.4.1
+At time 13.2307s client sent 512 bytes
+At time 13.2319s server received 512 bytes from 192.168.4.1
+At time 13.2388s client sent 512 bytes
+At time 13.2401s server received 512 bytes from 192.168.4.1
+At time 13.247s client sent 512 bytes
+At time 13.2483s server received 512 bytes from 192.168.4.1
+At time 13.2552s client sent 512 bytes
+At time 13.2564s server received 512 bytes from 192.168.4.1
+At time 13.2634s client sent 512 bytes
+At time 13.2646s server received 512 bytes from 192.168.4.1
+At time 13.2716s client sent 512 bytes
+At time 13.2728s server received 512 bytes from 192.168.4.1
+At time 13.2798s client sent 512 bytes
+At time 13.281s server received 512 bytes from 192.168.4.1
+At time 13.288s client sent 512 bytes
+At time 13.2892s server received 512 bytes from 192.168.4.1
+At time 13.2962s client sent 512 bytes
+At time 13.2974s server received 512 bytes from 192.168.4.1
+At time 13.3044s client sent 512 bytes
+At time 13.3056s server received 512 bytes from 192.168.4.1
+At time 13.3126s client sent 512 bytes
+At time 13.3138s server received 512 bytes from 192.168.4.1
+At time 13.3208s client sent 512 bytes
+At time 13.322s server received 512 bytes from 192.168.4.1
+At time 13.329s client sent 512 bytes
+At time 13.3302s server received 512 bytes from 192.168.4.1
+At time 13.3372s client sent 512 bytes
+At time 13.3384s server received 512 bytes from 192.168.4.1
+At time 13.3453s client sent 512 bytes
+At time 13.3466s server received 512 bytes from 192.168.4.1
+At time 13.3535s client sent 512 bytes
+At time 13.3548s server received 512 bytes from 192.168.4.1
+At time 13.3617s client sent 512 bytes
+At time 13.3629s server received 512 bytes from 192.168.4.1
+At time 13.3699s client sent 512 bytes
+At time 13.3711s server received 512 bytes from 192.168.4.1
+At time 13.3781s client sent 512 bytes
+At time 13.3793s server received 512 bytes from 192.168.4.1
+At time 13.3863s client sent 512 bytes
+At time 13.3875s server received 512 bytes from 192.168.4.1
+At time 13.3945s client sent 512 bytes
+At time 13.3957s server received 512 bytes from 192.168.4.1
+At time 13.4027s client sent 512 bytes
+At time 13.4039s server received 512 bytes from 192.168.4.1
+At time 13.4109s client sent 512 bytes
+At time 13.4121s server received 512 bytes from 192.168.4.1
+At time 13.4191s client sent 512 bytes
+At time 13.4203s server received 512 bytes from 192.168.4.1
+At time 13.4273s client sent 512 bytes
+At time 13.4285s server received 512 bytes from 192.168.4.1
+At time 13.4355s client sent 512 bytes
+At time 13.4367s server received 512 bytes from 192.168.4.1
+At time 13.4436s client sent 512 bytes
+At time 13.4449s server received 512 bytes from 192.168.4.1
+At time 13.4518s client sent 512 bytes
+At time 13.4531s server received 512 bytes from 192.168.4.1
+At time 13.46s client sent 512 bytes
+At time 13.4612s server received 512 bytes from 192.168.4.1
+At time 13.4682s client sent 512 bytes
+At time 13.4694s server received 512 bytes from 192.168.4.1
+At time 13.4764s client sent 512 bytes
+At time 13.4776s server received 512 bytes from 192.168.4.1
+At time 13.4846s client sent 512 bytes
+At time 13.4858s server received 512 bytes from 192.168.4.1
+At time 13.4928s client sent 512 bytes
+At time 13.494s server received 512 bytes from 192.168.4.1
+At time 13.501s client sent 512 bytes
+At time 13.5022s server received 512 bytes from 192.168.4.1
+At time 13.5092s client sent 512 bytes
+At time 13.5104s server received 512 bytes from 192.168.4.1
+At time 13.5174s client sent 512 bytes
+At time 13.5186s server received 512 bytes from 192.168.4.1
+At time 13.5256s client sent 512 bytes
+At time 13.5268s server received 512 bytes from 192.168.4.1
+At time 13.5338s client sent 512 bytes
+At time 13.535s server received 512 bytes from 192.168.4.1
+At time 13.542s client sent 512 bytes
+At time 13.5432s server received 512 bytes from 192.168.4.1
+At time 13.5501s client sent 512 bytes
+At time 13.5514s server received 512 bytes from 192.168.4.1
+At time 13.5583s client sent 512 bytes
+At time 13.5596s server received 512 bytes from 192.168.4.1
+At time 13.5665s client sent 512 bytes
+At time 13.5677s server received 512 bytes from 192.168.4.1
+At time 13.5747s client sent 512 bytes
+At time 13.5759s server received 512 bytes from 192.168.4.1
+At time 13.5829s client sent 512 bytes
+At time 13.5841s server received 512 bytes from 192.168.4.1
+At time 13.5911s client sent 512 bytes
+At time 13.5923s server received 512 bytes from 192.168.4.1
+At time 13.5993s client sent 512 bytes
+At time 13.6005s server received 512 bytes from 192.168.4.1
+At time 13.6075s client sent 512 bytes
+At time 13.6087s server received 512 bytes from 192.168.4.1
+At time 13.6157s client sent 512 bytes
+At time 13.6169s server received 512 bytes from 192.168.4.1
+At time 13.6239s client sent 512 bytes
+At time 13.6251s server received 512 bytes from 192.168.4.1
+At time 13.6321s client sent 512 bytes
+At time 13.6333s server received 512 bytes from 192.168.4.1
+At time 13.6403s client sent 512 bytes
+At time 13.6415s server received 512 bytes from 192.168.4.1
+At time 13.6484s client sent 512 bytes
+At time 13.6497s server received 512 bytes from 192.168.4.1
+At time 13.6566s client sent 512 bytes
+At time 13.6579s server received 512 bytes from 192.168.4.1
+At time 13.6648s client sent 512 bytes
+At time 13.666s server received 512 bytes from 192.168.4.1
+At time 13.673s client sent 512 bytes
+At time 13.6742s server received 512 bytes from 192.168.4.1
+At time 13.6812s client sent 512 bytes
+At time 13.6824s server received 512 bytes from 192.168.4.1
+At time 13.6894s client sent 512 bytes
+At time 13.6906s server received 512 bytes from 192.168.4.1
+At time 13.6976s client sent 512 bytes
+At time 13.6988s server received 512 bytes from 192.168.4.1
+At time 13.7058s client sent 512 bytes
+At time 13.707s server received 512 bytes from 192.168.4.1
+At time 13.714s client sent 512 bytes
+At time 13.7152s server received 512 bytes from 192.168.4.1
+At time 13.7222s client sent 512 bytes
+At time 13.7234s server received 512 bytes from 192.168.4.1
+At time 13.7304s client sent 512 bytes
+At time 13.7316s server received 512 bytes from 192.168.4.1
+At time 13.7386s client sent 512 bytes
+At time 13.7398s server received 512 bytes from 192.168.4.1
+At time 13.7468s client sent 512 bytes
+At time 13.748s server received 512 bytes from 192.168.4.1
+At time 13.7549s client sent 512 bytes
+At time 13.7562s server received 512 bytes from 192.168.4.1
+At time 13.7631s client sent 512 bytes
+At time 13.7644s server received 512 bytes from 192.168.4.1
+At time 13.7713s client sent 512 bytes
+At time 13.7725s server received 512 bytes from 192.168.4.1
+At time 13.7795s client sent 512 bytes
+At time 13.7807s server received 512 bytes from 192.168.4.1
+At time 13.7877s client sent 512 bytes
+At time 13.7889s server received 512 bytes from 192.168.4.1
+At time 13.7959s client sent 512 bytes
+At time 13.7971s server received 512 bytes from 192.168.4.1
+At time 13.8041s client sent 512 bytes
+At time 13.8053s server received 512 bytes from 192.168.4.1
+At time 13.8123s client sent 512 bytes
+At time 13.8135s server received 512 bytes from 192.168.4.1
+At time 13.8205s client sent 512 bytes
+At time 13.8217s server received 512 bytes from 192.168.4.1
+At time 13.8287s client sent 512 bytes
+At time 13.8299s server received 512 bytes from 192.168.4.1
+At time 13.8369s client sent 512 bytes
+At time 13.8381s server received 512 bytes from 192.168.4.1
+At time 13.8451s client sent 512 bytes
+At time 13.8463s server received 512 bytes from 192.168.4.1
+At time 13.8532s client sent 512 bytes
+At time 13.8545s server received 512 bytes from 192.168.4.1
+At time 13.8614s client sent 512 bytes
+At time 13.8627s server received 512 bytes from 192.168.4.1
+At time 13.8696s client sent 512 bytes
+At time 13.8708s server received 512 bytes from 192.168.4.1
+At time 13.8778s client sent 512 bytes
+At time 13.879s server received 512 bytes from 192.168.4.1
+At time 13.886s client sent 512 bytes
+At time 13.8872s server received 512 bytes from 192.168.4.1
+At time 13.8942s client sent 512 bytes
+At time 13.8954s server received 512 bytes from 192.168.4.1
+At time 13.9024s client sent 512 bytes
+At time 13.9036s server received 512 bytes from 192.168.4.1
+At time 13.9106s client sent 512 bytes
+At time 13.9118s server received 512 bytes from 192.168.4.1
+At time 13.9188s client sent 512 bytes
+At time 13.92s server received 512 bytes from 192.168.4.1
+At time 13.927s client sent 512 bytes
+At time 13.9282s server received 512 bytes from 192.168.4.1
+At time 13.9352s client sent 512 bytes
+At time 13.9364s server received 512 bytes from 192.168.4.1
+At time 13.9434s client sent 512 bytes
+At time 13.9446s server received 512 bytes from 192.168.4.1
+At time 13.9516s client sent 512 bytes
+At time 13.9528s server received 512 bytes from 192.168.4.1
+At time 13.9597s client sent 512 bytes
+At time 13.961s server received 512 bytes from 192.168.4.1
+At time 13.9679s client sent 512 bytes
+At time 13.9692s server received 512 bytes from 192.168.4.1
+At time 13.9761s client sent 512 bytes
+At time 13.9773s server received 512 bytes from 192.168.4.1
+At time 13.9843s client sent 512 bytes
+At time 13.9855s server received 512 bytes from 192.168.4.1
+At time 13.9925s client sent 512 bytes
+At time 13.9937s server received 512 bytes from 192.168.4.1
+At time 14.0007s client sent 512 bytes
+At time 14.0019s server received 512 bytes from 192.168.4.1
+At time 14.0089s client sent 512 bytes
+At time 14.0101s server received 512 bytes from 192.168.4.1
+At time 14.0171s client sent 512 bytes
+At time 14.0183s server received 512 bytes from 192.168.4.1
+At time 14.0253s client sent 512 bytes
+At time 14.0265s server received 512 bytes from 192.168.4.1
+At time 14.0335s client sent 512 bytes
+At time 14.0347s server received 512 bytes from 192.168.4.1
+At time 14.0417s client sent 512 bytes
+At time 14.0429s server received 512 bytes from 192.168.4.1
+At time 14.0499s client sent 512 bytes
+At time 14.0511s server received 512 bytes from 192.168.4.1
+At time 14.058s client sent 512 bytes
+At time 14.0593s server received 512 bytes from 192.168.4.1
+At time 14.0662s client sent 512 bytes
+At time 14.0675s server received 512 bytes from 192.168.4.1
+At time 14.0744s client sent 512 bytes
+At time 14.0756s server received 512 bytes from 192.168.4.1
+At time 14.0826s client sent 512 bytes
+At time 14.0838s server received 512 bytes from 192.168.4.1
+At time 14.0908s client sent 512 bytes
+At time 14.092s server received 512 bytes from 192.168.4.1
+At time 14.099s client sent 512 bytes
+At time 14.1002s server received 512 bytes from 192.168.4.1
+At time 14.1072s client sent 512 bytes
+At time 14.1084s server received 512 bytes from 192.168.4.1
+At time 14.1154s client sent 512 bytes
+At time 14.1166s server received 512 bytes from 192.168.4.1
+At time 14.1236s client sent 512 bytes
+At time 14.1248s server received 512 bytes from 192.168.4.1
+At time 14.1318s client sent 512 bytes
+At time 14.133s server received 512 bytes from 192.168.4.1
+At time 14.14s client sent 512 bytes
+At time 14.1412s server received 512 bytes from 192.168.4.1
+At time 14.1482s client sent 512 bytes
+At time 14.1494s server received 512 bytes from 192.168.4.1
+At time 14.1564s client sent 512 bytes
+At time 14.1576s server received 512 bytes from 192.168.4.1
+At time 14.1645s client sent 512 bytes
+At time 14.1658s server received 512 bytes from 192.168.4.1
+At time 14.1727s client sent 512 bytes
+At time 14.174s server received 512 bytes from 192.168.4.1
+At time 14.1809s client sent 512 bytes
+At time 14.1821s server received 512 bytes from 192.168.4.1
+At time 14.1891s client sent 512 bytes
+At time 14.1903s server received 512 bytes from 192.168.4.1
+At time 14.1973s client sent 512 bytes
+At time 14.1985s server received 512 bytes from 192.168.4.1
+At time 14.2055s client sent 512 bytes
+At time 14.2067s server received 512 bytes from 192.168.4.1
+At time 14.2137s client sent 512 bytes
+At time 14.2149s server received 512 bytes from 192.168.4.1
+At time 14.2219s client sent 512 bytes
+At time 14.2231s server received 512 bytes from 192.168.4.1
+At time 14.2301s client sent 512 bytes
+At time 14.2313s server received 512 bytes from 192.168.4.1
+At time 14.2383s client sent 512 bytes
+At time 14.2395s server received 512 bytes from 192.168.4.1
+At time 14.2465s client sent 512 bytes
+At time 14.2477s server received 512 bytes from 192.168.4.1
+At time 14.2547s client sent 512 bytes
+At time 14.2559s server received 512 bytes from 192.168.4.1
+At time 14.2628s client sent 512 bytes
+At time 14.2641s server received 512 bytes from 192.168.4.1
+At time 14.271s client sent 512 bytes
+At time 14.2723s server received 512 bytes from 192.168.4.1
+At time 14.2792s client sent 512 bytes
+At time 14.2804s server received 512 bytes from 192.168.4.1
+At time 14.2874s client sent 512 bytes
+At time 14.2886s server received 512 bytes from 192.168.4.1
+At time 14.2956s client sent 512 bytes
+At time 14.2968s server received 512 bytes from 192.168.4.1
+At time 14.3038s client sent 512 bytes
+At time 14.305s server received 512 bytes from 192.168.4.1
+At time 14.312s client sent 512 bytes
+At time 14.3132s server received 512 bytes from 192.168.4.1
+At time 14.3202s client sent 512 bytes
+At time 14.3214s server received 512 bytes from 192.168.4.1
+At time 14.3284s client sent 512 bytes
+At time 14.3296s server received 512 bytes from 192.168.4.1
+At time 14.3366s client sent 512 bytes
+At time 14.3378s server received 512 bytes from 192.168.4.1
+At time 14.3448s client sent 512 bytes
+At time 14.346s server received 512 bytes from 192.168.4.1
+At time 14.353s client sent 512 bytes
+At time 14.3542s server received 512 bytes from 192.168.4.1
+At time 14.3612s client sent 512 bytes
+At time 14.3624s server received 512 bytes from 192.168.4.1
+At time 14.3693s client sent 512 bytes
+At time 14.3706s server received 512 bytes from 192.168.4.1
+At time 14.3775s client sent 512 bytes
+At time 14.3788s server received 512 bytes from 192.168.4.1
+At time 14.3857s client sent 512 bytes
+At time 14.3869s server received 512 bytes from 192.168.4.1
+At time 14.3939s client sent 512 bytes
+At time 14.3951s server received 512 bytes from 192.168.4.1
+At time 14.4021s client sent 512 bytes
+At time 14.4033s server received 512 bytes from 192.168.4.1
+At time 14.4103s client sent 512 bytes
+At time 14.4115s server received 512 bytes from 192.168.4.1
+At time 14.4185s client sent 512 bytes
+At time 14.4197s server received 512 bytes from 192.168.4.1
+At time 14.4267s client sent 512 bytes
+At time 14.4279s server received 512 bytes from 192.168.4.1
+At time 14.4349s client sent 512 bytes
+At time 14.4361s server received 512 bytes from 192.168.4.1
+At time 14.4431s client sent 512 bytes
+At time 14.4443s server received 512 bytes from 192.168.4.1
+At time 14.4513s client sent 512 bytes
+At time 14.4525s server received 512 bytes from 192.168.4.1
+At time 14.4595s client sent 512 bytes
+At time 14.4607s server received 512 bytes from 192.168.4.1
+At time 14.4676s client sent 512 bytes
+At time 14.4689s server received 512 bytes from 192.168.4.1
+At time 14.4758s client sent 512 bytes
+At time 14.4771s server received 512 bytes from 192.168.4.1
+At time 14.484s client sent 512 bytes
+At time 14.4852s server received 512 bytes from 192.168.4.1
+At time 14.4922s client sent 512 bytes
+At time 14.4934s server received 512 bytes from 192.168.4.1
+At time 14.5004s client sent 512 bytes
+At time 14.5016s server received 512 bytes from 192.168.4.1
+At time 14.5086s client sent 512 bytes
+At time 14.5098s server received 512 bytes from 192.168.4.1
+At time 14.5168s client sent 512 bytes
+At time 14.518s server received 512 bytes from 192.168.4.1
+At time 14.525s client sent 512 bytes
+At time 14.5262s server received 512 bytes from 192.168.4.1
+At time 14.5332s client sent 512 bytes
+At time 14.5344s server received 512 bytes from 192.168.4.1
+At time 14.5414s client sent 512 bytes
+At time 14.5426s server received 512 bytes from 192.168.4.1
+At time 14.5496s client sent 512 bytes
+At time 14.5508s server received 512 bytes from 192.168.4.1
+At time 14.5578s client sent 512 bytes
+At time 14.559s server received 512 bytes from 192.168.4.1
+At time 14.566s client sent 512 bytes
+At time 14.5672s server received 512 bytes from 192.168.4.1
+At time 14.5741s client sent 512 bytes
+At time 14.5754s server received 512 bytes from 192.168.4.1
+At time 14.5823s client sent 512 bytes
+At time 14.5836s server received 512 bytes from 192.168.4.1
+At time 14.5905s client sent 512 bytes
+At time 14.5917s server received 512 bytes from 192.168.4.1
+At time 14.5987s client sent 512 bytes
+At time 14.5999s server received 512 bytes from 192.168.4.1
+At time 14.6069s client sent 512 bytes
+At time 14.6081s server received 512 bytes from 192.168.4.1
+At time 14.6151s client sent 512 bytes
+At time 14.6163s server received 512 bytes from 192.168.4.1
+At time 14.6233s client sent 512 bytes
+At time 14.6245s server received 512 bytes from 192.168.4.1
+At time 14.6315s client sent 512 bytes
+At time 14.6327s server received 512 bytes from 192.168.4.1
+At time 14.6397s client sent 512 bytes
+At time 14.6409s server received 512 bytes from 192.168.4.1
+At time 14.6479s client sent 512 bytes
+At time 14.6491s server received 512 bytes from 192.168.4.1
+At time 14.6561s client sent 512 bytes
+At time 14.6573s server received 512 bytes from 192.168.4.1
+At time 14.6643s client sent 512 bytes
+At time 14.6655s server received 512 bytes from 192.168.4.1
+At time 14.6724s client sent 512 bytes
+At time 14.6737s server received 512 bytes from 192.168.4.1
+At time 14.6806s client sent 512 bytes
+At time 14.6819s server received 512 bytes from 192.168.4.1
+At time 14.6888s client sent 512 bytes
+At time 14.69s server received 512 bytes from 192.168.4.1
+At time 14.697s client sent 512 bytes
+At time 14.6982s server received 512 bytes from 192.168.4.1
+At time 14.7052s client sent 512 bytes
+At time 14.7064s server received 512 bytes from 192.168.4.1
+At time 14.7134s client sent 512 bytes
+At time 14.7146s server received 512 bytes from 192.168.4.1
+At time 14.7216s client sent 512 bytes
+At time 14.7228s server received 512 bytes from 192.168.4.1
+At time 14.7298s client sent 512 bytes
+At time 14.731s server received 512 bytes from 192.168.4.1
+At time 14.738s client sent 512 bytes
+At time 14.7392s server received 512 bytes from 192.168.4.1
+At time 14.7462s client sent 512 bytes
+At time 14.7474s server received 512 bytes from 192.168.4.1
+At time 14.7544s client sent 512 bytes
+At time 14.7556s server received 512 bytes from 192.168.4.1
+At time 14.7626s client sent 512 bytes
+At time 14.7638s server received 512 bytes from 192.168.4.1
+At time 14.7708s client sent 512 bytes
+At time 14.772s server received 512 bytes from 192.168.4.1
+At time 14.7789s client sent 512 bytes
+At time 14.7802s server received 512 bytes from 192.168.4.1
+At time 14.7871s client sent 512 bytes
+At time 14.7884s server received 512 bytes from 192.168.4.1
+At time 14.7953s client sent 512 bytes
+At time 14.7965s server received 512 bytes from 192.168.4.1
+At time 14.8035s client sent 512 bytes
+At time 14.8047s server received 512 bytes from 192.168.4.1
+At time 14.8117s client sent 512 bytes
+At time 14.8129s server received 512 bytes from 192.168.4.1
+At time 14.8199s client sent 512 bytes
+At time 14.8211s server received 512 bytes from 192.168.4.1
+At time 14.8281s client sent 512 bytes
+At time 14.8293s server received 512 bytes from 192.168.4.1
+At time 14.8363s client sent 512 bytes
+At time 14.8375s server received 512 bytes from 192.168.4.1
+At time 14.8445s client sent 512 bytes
+At time 14.8457s server received 512 bytes from 192.168.4.1
+At time 14.8527s client sent 512 bytes
+At time 14.8539s server received 512 bytes from 192.168.4.1
+At time 14.8609s client sent 512 bytes
+At time 14.8621s server received 512 bytes from 192.168.4.1
+At time 14.8691s client sent 512 bytes
+At time 14.8703s server received 512 bytes from 192.168.4.1
+At time 14.8772s client sent 512 bytes
+At time 14.8785s server received 512 bytes from 192.168.4.1
+At time 14.8854s client sent 512 bytes
+At time 14.8867s server received 512 bytes from 192.168.4.1
+At time 14.8936s client sent 512 bytes
+At time 14.8948s server received 512 bytes from 192.168.4.1
+At time 14.9018s client sent 512 bytes
+At time 14.903s server received 512 bytes from 192.168.4.1
+At time 14.91s client sent 512 bytes
+At time 14.9112s server received 512 bytes from 192.168.4.1
+At time 14.9182s client sent 512 bytes
+At time 14.9194s server received 512 bytes from 192.168.4.1
+At time 14.9264s client sent 512 bytes
+At time 14.9276s server received 512 bytes from 192.168.4.1
+At time 14.9346s client sent 512 bytes
+At time 14.9358s server received 512 bytes from 192.168.4.1
+At time 14.9428s client sent 512 bytes
+At time 14.944s server received 512 bytes from 192.168.4.1
+At time 14.951s client sent 512 bytes
+At time 14.9522s server received 512 bytes from 192.168.4.1
+At time 14.9592s client sent 512 bytes
+At time 14.9604s server received 512 bytes from 192.168.4.1
+At time 14.9674s client sent 512 bytes
+At time 14.9686s server received 512 bytes from 192.168.4.1
+At time 14.9756s client sent 512 bytes
+At time 14.9768s server received 512 bytes from 192.168.4.1
+At time 14.9837s client sent 512 bytes
+At time 14.985s server received 512 bytes from 192.168.4.1
+At time 14.9919s client sent 512 bytes
+At time 14.9932s server received 512 bytes from 192.168.4.1

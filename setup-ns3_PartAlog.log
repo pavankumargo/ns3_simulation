@@ -1,0 +1,190 @@
+
+[1m[36m==> [1/6] Detecting your system[0m
+    Distribution : Ubuntu 26.04 LTS
+    Kernel       : 6.18.33.2-microsoft-standard-WSL2
+    CPU cores    : 8
+    Free disk    : 952G
+    Package tool : apt
+[32m    OK  system detected[0m
+
+[1m[36m==> [2/6] Installing dependencies[0m
+    Needed: C++ compiler, python3, cmake, ninja, git, tcpdump
+[2m    $ sudo apt-get update -qq[0m
+[2m    $ sudo apt-get install -y build-essential python3 cmake ninja-build git tcpdump[0m
+Reading package lists...
+Building dependency tree...
+Reading state information...
+build-essential is already the newest version (12.12ubuntu2.26.04.2).
+python3 is already the newest version (3.14.3-0ubuntu2).
+cmake is already the newest version (4.2.3-2ubuntu2).
+ninja-build is already the newest version (1.13.2-1).
+git is already the newest version (1:2.53.0-1ubuntu1).
+tcpdump is already the newest version (4.99.6-1).
+Solving dependencies...
+0 upgraded, 0 newly installed, 0 to remove and 65 not upgraded.
+[32m    OK  dependencies installed[0m
+
+[1m[36m==> [3/6] Checking tool versions[0m
+    g++     15   (need >= 11.1)
+    cmake   4.2.3   (need >= 3.25)
+    python3 3.14   (need >= 3.10)
+[32m    OK  all version requirements satisfied[0m
+
+[1m[36m==> [4/6] Downloading ns-3.48[0m
+    Found an existing ns-3 at /home/pavan_kumar/ns-3.48 - skipping download.
+[32m    OK  already downloaded[0m
+
+[1m[36m==> [5/6] Configuring and building  [2m(the long step - 0m11s elapsed so far)[0m[0m
+    Building only: core;network;internet;point-to-point;applications;flow-monitor
+    A full ns-3 build is 20-30 minutes; this is typically 3-8 minutes.
+    Do NOT use --build-profile=optimized - it silently disables NS_LOG output.
+
+[2m    $ ./ns3 configure --enable-modules=core;network;internet;point-to-point;applications;flow-monitor --disable-examples --disable-tests[0m
+Warn about uninitialized values.
+-- Using default output directory /home/pavan_kumar/ns-3.48/build
+CMake Warning at build-support/3rd-party/colored-messages.cmake:84 (_message):
+  [33mTo prevent Windows path injection on WSL, append the following to
+  /etc/wsl.conf, then use `wsl --shutdown` to restart the WSL VM:
+
+  [interop]
+
+  appendWindowsPath = false[0m
+Call Stack (most recent call first):
+  build-support/custom-modules/ns3-platform-support.cmake:25 (message)
+  build-support/macros-and-definitions.cmake:41 (include)
+  CMakeLists.txt:119 (include)
+
+
+-- [33mProceeding without cmake-format[0m
+-- [33mPython: development libraries were not found[0m
+-- [33mBoost was not found[0m
+-- [33mdocs: doxygen documentation not enabled due to missing dependencies: doxygen dot dia[0m
+-- Failed to locate sphinx-build executable (missing: SPHINX_EXECUTABLE) 
+-- [33mdocs: sphinx documentation not enabled due to missing dependencies: Sphinx epstopdf pdflatex latexmk convert dvipng dia[0m
+-- Processing src/applications
+-- Processing src/core
+-- Boost Units are an optional feature of length.cc.  Ubuntu ships it within the libboost-dev package.  You may need to clean up the CMake cache after installing it to pass this check.
+-- Processing src/flow-monitor
+-- Processing src/internet
+-- Processing src/network
+-- Processing src/point-to-point
+-- Processing src/bridge
+-- Processing src/stats
+-- Processing src/traffic-control
+-- ---- Summary of ns-3 settings:
+Build profile                 : default
+Build directory               : /home/pavan_kumar/ns-3.48/build
+Build with runtime asserts    : [32mON[0m
+Build with runtime logging    : [32mON[0m
+Build version embedding       : OFF (not requested)
+BRITE Integration             : [31mOFF (missing dependency)[0m
+DES Metrics event collection  : OFF (not requested)
+DPDK NetDevice                : OFF (not requested)
+Emulation FdNetDevice         : [31mOFF (missing dependency)[0m
+Examples                      : OFF (not requested)
+File descriptor NetDevice     : [31mOFF (missing dependency)[0m
+GNU Scientific Library (GSL)  : [31mOFF (GSL was not found)[0m
+GtkConfigStore                : [31mOFF (Harfbuzz is required by GTK3 and was not found)[0m
+LibXml2 support               : [32mON[0m
+MPI Support                   : OFF (not requested)
+ns-3 Click Integration        : [31mOFF (missing dependency)[0m
+ns-3 OpenFlow Integration     : [31mOFF (missing dependency)[0m
+Netmap emulation FdNetDevice  : [31mOFF (missing dependency)[0m
+PyViz visualizer              : [31mOFF (Python Bindings are disabled)[0m
+Python Bindings               : OFF (not requested)
+SQLite support                : [31mOFF (missing dependency)[0m
+Eigen3 support                : [31mOFF (Eigen was not found)[0m
+Tap Bridge                    : [32mON[0m
+Tap FdNetDevice               : [31mOFF (missing dependency)[0m
+Tests                         : OFF (not requested)
+
+
+Modules configured to be built:
+applications              bridge                    core                      
+flow-monitor              internet                  network                   
+point-to-point            stats                     traffic-control           
+
+
+Modules that cannot be built:
+mpi                       
+
+
+-- Configuring done (8.5s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/pavan_kumar/ns-3.48/cmake-cache
+Finished executing the following commands:
+/usr/bin/cmake -S /home/pavan_kumar/ns-3.48 -B /home/pavan_kumar/ns-3.48/cmake-cache -DNS3_EXAMPLES=OFF -DNS3_TESTS=OFF -DNS3_ENABLED_MODULES=core;network;internet;point-to-point;applications;flow-monitor --warn-uninitialized
+
+    Compiling with 8 cores. The [n/m] counters below are your progress bar.
+
+[2m    $ ./ns3 build[0m
+[0/2] Re-checking globbed directories...
+ninja: no work to do.
+Finished executing the following commands:
+/usr/bin/cmake --build /home/pavan_kumar/ns-3.48/cmake-cache -j 7
+[32m    OK  build complete[0m
+
+[1m[36m==> [6/6] Verifying with the provided baseline[0m
+    Using baseline: /mnt/d/iit_delhi/ACN_COL7524/Assignment_1/ACN_assignment1/bgp.cc
+[2m    $ cp /mnt/d/iit_delhi/ACN_COL7524/Assignment_1/ACN_assignment1/bgp.cc /home/pavan_kumar/ns-3.48/scratch/[0m
+
+[2m    $ ./ns3 run scratch/bgp[0m
+[0/2] Re-checking globbed directories...
+[1/3] Building CXX object scratch/CMakeFiles/scratch_bgp.dir/bgp.cc.o
+[2/3] Linking CXX executable /home/pavan_kumar/ns-3.48/build/scratch/ns3.48-bgp-default
+Starting Inter-AS routing simulation with 4 routers (AS1-AS2-AS3-AS4)...
+At time +2s client sent 512 bytes to 192.168.3.2 port 8080
+At time +2.01181s server received 512 bytes from 192.168.1.1 port 49153
+At time +2.01181s server sent 512 bytes to 192.168.1.1 port 49153
+At time +2.02361s client received 512 bytes from 192.168.3.2 port 8080
+At time +2.75s client sent 512 bytes to 192.168.3.2 port 8080
+At time +2.76181s server received 512 bytes from 192.168.1.1 port 49153
+At time +2.76181s server sent 512 bytes to 192.168.1.1 port 49153
+At time +2.77361s client received 512 bytes from 192.168.3.2 port 8080
+At time +3.5s client sent 512 bytes to 192.168.3.2 port 8080
+At time +3.51181s server received 512 bytes from 192.168.1.1 port 49153
+At time +3.51181s server sent 512 bytes to 192.168.1.1 port 49153
+At time +3.52361s client received 512 bytes from 192.168.3.2 port 8080
+At time +4.25s client sent 512 bytes to 192.168.3.2 port 8080
+At time +4.26181s server received 512 bytes from 192.168.1.1 port 49153
+At time +4.26181s server sent 512 bytes to 192.168.1.1 port 49153
+At time +4.27361s client received 512 bytes from 192.168.3.2 port 8080
+At time +5s client sent 512 bytes to 192.168.3.2 port 8080
+At time +5.01181s server received 512 bytes from 192.168.1.1 port 49153
+At time +5.01181s server sent 512 bytes to 192.168.1.1 port 49153
+At time +5.02361s client received 512 bytes from 192.168.3.2 port 8080
+At time +5.75s client sent 512 bytes to 192.168.3.2 port 8080
+At time +5.76181s server received 512 bytes from 192.168.1.1 port 49153
+At time +5.76181s server sent 512 bytes to 192.168.1.1 port 49153
+At time +5.77361s client received 512 bytes from 192.168.3.2 port 8080
+At time +6.5s client sent 512 bytes to 192.168.3.2 port 8080
+At time +6.51181s server received 512 bytes from 192.168.1.1 port 49153
+At time +6.51181s server sent 512 bytes to 192.168.1.1 port 49153
+At time +6.52361s client received 512 bytes from 192.168.3.2 port 8080
+At time +7.25s client sent 512 bytes to 192.168.3.2 port 8080
+At time +7.26181s server received 512 bytes from 192.168.1.1 port 49153
+At time +7.26181s server sent 512 bytes to 192.168.1.1 port 49153
+At time +7.27361s client received 512 bytes from 192.168.3.2 port 8080
+
+[32m    OK  baseline ran and produced interas-baseline-results.xml[0m
+
+[32m[1m================ SETUP COMPLETE (took 0m26s) ================[0m
+
+[1mns-3 is installed at:[0m /home/pavan_kumar/ns-3.48
+
+[1mTo work on the assignment:[0m
+  1. Put your scripts in   /home/pavan_kumar/ns-3.48/scratch/
+  2. Run them from         /home/pavan_kumar/ns-3.48
+
+     cd /home/pavan_kumar/ns-3.48
+     ./ns3 run scratch/bgp_partB
+
+     # with command-line arguments, quote the whole thing:
+     ./ns3 run "scratch/bgp_partB --fastDirect=1"
+
+[1mThings that catch people out:[0m
+  - Output files (.pcap, .xml) land in /home/pavan_kumar/ns-3.48, NOT in scratch/
+  - Interface 0 is always the loopback; interface 1 is the first link
+  - Always run ./ns3 from /home/pavan_kumar/ns-3.48, never from inside scratch/
+
+[2mA full log of this setup was saved to /mnt/d/iit_delhi/ACN_COL7524/Assignment_1/ACN_assignment1/setup-ns3.log[0m
